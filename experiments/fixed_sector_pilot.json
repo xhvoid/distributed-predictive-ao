@@ -1,0 +1,214 @@
+{
+  "profile": "P0_fixed_sector_ground_v1",
+  "donor_commit": "556c3273cc5206e9759ad4b43a2f068912163da2",
+  "main_aperture_m": 39.0,
+  "helper_aperture_m": 0.5,
+  "wind_north_mps": 10.0,
+  "exposure_s": 0.001,
+  "exposure_end_ages_s": [
+    0,
+    0.05,
+    0.5,
+    2.999
+  ],
+  "leads_ms": [
+    10,
+    50,
+    100,
+    250,
+    500
+  ],
+  "basis_extent_m": 95.25,
+  "spline_components": [
+    {
+      "pitch_m": 2,
+      "coefficient_rms_nm": 120
+    },
+    {
+      "pitch_m": 5,
+      "coefficient_rms_nm": 250
+    }
+  ],
+  "main_lenslets_across": 8,
+  "helper_lenslets_across": 1,
+  "main_pupil_samples": 65,
+  "helper_pupil_samples": 9,
+  "min_lenslet_fill_fraction": 0.35,
+  "helper_detected_electrons_per_exposure": 400,
+  "centroid_spot_rms_arcsec": 0.2,
+  "minimum_station_separation_m": 0.55,
+  "test_episodes": 256,
+  "atmosphere_seed": 1301,
+  "main_noise_seed": 1302,
+  "helper_noise_seed": 1303,
+  "paired_bootstrap_draws": 4000,
+  "bootstrap_seed": 1304,
+  "layouts": {
+    "main": [],
+    "ground_null": [
+      {
+        "id": "ring",
+        "radius_m": 65,
+        "telescope_count": 8,
+        "mode": "uniform_ring",
+        "detector_serials": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "in_pupil": [
+      {
+        "id": "ring",
+        "radius_m": 18.5,
+        "telescope_count": 8,
+        "mode": "upwind_sector",
+        "sector_width_deg": 36,
+        "detector_serials": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "uniform": [
+      {
+        "id": "ring",
+        "radius_m": 20.2,
+        "telescope_count": 8,
+        "mode": "uniform_ring",
+        "detector_serials": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "narrow": [
+      {
+        "id": "ring",
+        "radius_m": 20.2,
+        "telescope_count": 8,
+        "mode": "upwind_sector",
+        "sector_width_deg": 36,
+        "detector_serials": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "wide": [
+      {
+        "id": "ring",
+        "radius_m": 20.2,
+        "telescope_count": 8,
+        "mode": "upwind_sector",
+        "sector_width_deg": 110,
+        "detector_serials": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "two_rings": [
+      {
+        "id": "inner",
+        "radius_m": 20.2,
+        "telescope_count": 4,
+        "mode": "upwind_sector",
+        "sector_width_deg": 36,
+        "detector_serials": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "id": "outer",
+        "radius_m": 23.6,
+        "telescope_count": 4,
+        "mode": "upwind_sector",
+        "sector_width_deg": 36,
+        "angular_offset_deg": 8,
+        "detector_serials": [
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "radius_shift": [
+      {
+        "id": "ring",
+        "radius_m": 23.6,
+        "telescope_count": 8,
+        "mode": "upwind_sector",
+        "sector_width_deg": 36,
+        "detector_serials": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "direction_error": [
+      {
+        "id": "ring",
+        "radius_m": 20.2,
+        "telescope_count": 8,
+        "mode": "upwind_sector",
+        "sector_width_deg": 36,
+        "angular_offset_deg": 60,
+        "detector_serials": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ]
+  },
+  "target_quadrature": {
+    "x_sections": 96,
+    "y_points": 32
+  }
+}

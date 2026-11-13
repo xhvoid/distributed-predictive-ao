@@ -1,0 +1,717 @@
+{
+  "inputs": {
+    "lambda_m": 5e-07,
+    "r0_m": 0.13,
+    "L0_m": [
+      "25",
+      "50",
+      "inf"
+    ],
+    "p0_helper_aperture_m": 0.5,
+    "p0_spline_components": [
+      {
+        "pitch_m": 2,
+        "coefficient_rms_nm": 120
+      },
+      {
+        "pitch_m": 5,
+        "coefficient_rms_nm": 250
+      }
+    ],
+    "tilt": "one-axis G-tilt of a filled circular aperture"
+  },
+  "kolmogorov_gtilt_coefficient_check": 0.16687109443164277,
+  "von_karman": {
+    "25": {
+      "0.5 m": {
+        "tilt_rms_arcsec_one_axis": 0.20065376631109313,
+        "share_of_variance_from_periods": {
+          ">1 m": 0.8826523608530559,
+          ">2 m": 0.6334065783273372,
+          ">5 m": 0.31086032931489993,
+          ">10 m": 0.13438194498270395
+        },
+        "median_period_m": 2.850441375339531,
+        "correlation_vs_crosswind_offset": {
+          "0.5 m": {
+            "along_wind_tilt": 0.7060240416971567,
+            "cross_wind_tilt": 0.35057210015014767,
+            "mean": 0.5282980709236522
+          },
+          "1 m": {
+            "along_wind_tilt": 0.4547043713049569,
+            "cross_wind_tilt": 0.11003479197355424,
+            "mean": 0.2823695816392556
+          },
+          "2.3 m": {
+            "along_wind_tilt": 0.20861462652960133,
+            "cross_wind_tilt": -0.03145241780505739,
+            "mean": 0.08858110436227197
+          },
+          "3.4 m": {
+            "along_wind_tilt": 0.1259633160026335,
+            "cross_wind_tilt": -0.05642208356451994,
+            "mean": 0.03477061621905678
+          },
+          "5.7 m": {
+            "along_wind_tilt": 0.05170057996424806,
+            "cross_wind_tilt": -0.054166748817135166,
+            "mean": -0.001233084426443553
+          },
+          "11.5 m": {
+            "along_wind_tilt": 0.007752811946959937,
+            "cross_wind_tilt": -0.019588563329577997,
+            "mean": -0.00591787569130903
+          }
+        }
+      },
+      "1 m": {
+        "tilt_rms_arcsec_one_axis": 0.16221986769636254,
+        "share_of_variance_from_periods": {
+          ">1 m": 0.9911457010869892,
+          ">2 m": 0.8582700954661729,
+          ">5 m": 0.4627193171127406,
+          ">10 m": 0.203815514830539
+        },
+        "median_period_m": 4.590175885502744,
+        "correlation_vs_crosswind_offset": {
+          "0.5 m": {
+            "along_wind_tilt": 0.8732819009664475,
+            "cross_wind_tilt": 0.6652230050168214,
+            "mean": 0.7692524529916345
+          },
+          "1 m": {
+            "along_wind_tilt": 0.6522570568123144,
+            "cross_wind_tilt": 0.23667956013889657,
+            "mean": 0.4444683084756055
+          },
+          "2.3 m": {
+            "along_wind_tilt": 0.31458507959482973,
+            "cross_wind_tilt": -0.03922619028373194,
+            "mean": 0.1376794446555489
+          },
+          "3.4 m": {
+            "along_wind_tilt": 0.19138575415881176,
+            "cross_wind_tilt": -0.08306982696095758,
+            "mean": 0.05415796359892709
+          },
+          "5.7 m": {
+            "along_wind_tilt": 0.07894365588091191,
+            "cross_wind_tilt": -0.08220445845271049,
+            "mean": -0.001630401285899287
+          },
+          "11.5 m": {
+            "along_wind_tilt": 0.011872030405124913,
+            "cross_wind_tilt": -0.029967197928874974,
+            "mean": -0.00904758376187503
+          }
+        }
+      },
+      "2 m": {
+        "tilt_rms_arcsec_one_axis": 0.124831995078957,
+        "share_of_variance_from_periods": {
+          ">1 m": 0.997715443754727,
+          ">2 m": 0.9881783750358024,
+          ">5 m": 0.7017216192369438,
+          ">10 m": 0.33240739362134447
+        },
+        "median_period_m": 7.21715091597198,
+        "correlation_vs_crosswind_offset": {
+          "0.5 m": {
+            "along_wind_tilt": 0.9518204485313532,
+            "cross_wind_tilt": 0.8648165922685955,
+            "mean": 0.9083185203999744
+          },
+          "1 m": {
+            "along_wind_tilt": 0.8403575460166867,
+            "cross_wind_tilt": 0.5807539560317311,
+            "mean": 0.7105557510242089
+          },
+          "2.3 m": {
+            "along_wind_tilt": 0.49908231954649546,
+            "cross_wind_tilt": -0.002599446220389884,
+            "mean": 0.2482414366630528
+          },
+          "3.4 m": {
+            "along_wind_tilt": 0.3139246197600619,
+            "cross_wind_tilt": -0.11759364686453293,
+            "mean": 0.09816548644776449
+          },
+          "5.7 m": {
+            "along_wind_tilt": 0.13221836390623806,
+            "cross_wind_tilt": -0.13419301801979674,
+            "mean": -0.0009873270567793413
+          },
+          "11.5 m": {
+            "along_wind_tilt": 0.020117660283764414,
+            "cross_wind_tilt": -0.05058102982613603,
+            "mean": -0.015231684771185807
+          }
+        }
+      },
+      "4 m": {
+        "tilt_rms_arcsec_one_axis": 0.0883700052777621,
+        "share_of_variance_from_periods": {
+          ">1 m": 0.9993644498241816,
+          ">2 m": 0.9963971058507034,
+          ">5 m": 0.9491346252344282,
+          ">10 m": 0.5779341629105548
+        },
+        "median_period_m": 11.196185421304897,
+        "correlation_vs_crosswind_offset": {
+          "0.5 m": {
+            "along_wind_tilt": 0.9815614272930894,
+            "cross_wind_tilt": 0.9469713040755565,
+            "mean": 0.9642663656843229
+          },
+          "1 m": {
+            "along_wind_tilt": 0.9342598614603921,
+            "cross_wind_tilt": 0.8171232505854705,
+            "mean": 0.8756915560229313
+          },
+          "2.3 m": {
+            "along_wind_tilt": 0.735235435667983,
+            "cross_wind_tilt": 0.3328249355021723,
+            "mean": 0.5340301855850776
+          },
+          "3.4 m": {
+            "along_wind_tilt": 0.5429831895885008,
+            "cross_wind_tilt": -0.026089448997999427,
+            "mean": 0.25844687029525065
+          },
+          "5.7 m": {
+            "along_wind_tilt": 0.2540103827007154,
+            "cross_wind_tilt": -0.2272806708648396,
+            "mean": 0.013364855917937901
+          },
+          "11.5 m": {
+            "along_wind_tilt": 0.04066934130269702,
+            "cross_wind_tilt": -0.10056750147696003,
+            "mean": -0.029949080087131506
+          }
+        }
+      }
+    },
+    "50": {
+      "0.5 m": {
+        "tilt_rms_arcsec_one_axis": 0.21456243753163767,
+        "share_of_variance_from_periods": {
+          ">1 m": 0.8972334455848725,
+          ">2 m": 0.678190895352507,
+          ">5 m": 0.3892362680251986,
+          ">10 m": 0.21727459583368522
+        },
+        "median_period_m": 3.44131492562401,
+        "correlation_vs_crosswind_offset": {
+          "0.5 m": {
+            "along_wind_tilt": 0.7408242214611741,
+            "cross_wind_tilt": 0.4262555241106979,
+            "mean": 0.583539872785936
+          },
+          "1 m": {
+            "along_wind_tilt": 0.5164857625491313,
+            "cross_wind_tilt": 0.20473338558804816,
+            "mean": 0.36060957406858973
+          },
+          "2.3 m": {
+            "along_wind_tilt": 0.28623814550685167,
+            "cross_wind_tilt": 0.04850079503446885,
+            "mean": 0.16736947027066026
+          },
+          "3.4 m": {
+            "along_wind_tilt": 0.2008390088669408,
+            "cross_wind_tilt": 0.0018189957566249419,
+            "mean": 0.10132900231178288
+          },
+          "5.7 m": {
+            "along_wind_tilt": 0.11166343526882874,
+            "cross_wind_tilt": -0.034097972120056406,
+            "mean": 0.038782731574386164
+          },
+          "11.5 m": {
+            "along_wind_tilt": 0.03526601083189266,
+            "cross_wind_tilt": -0.03745794505007971,
+            "mean": -0.0010959671090935257
+          }
+        }
+      },
+      "1 m": {
+        "tilt_rms_arcsec_one_axis": 0.1787621845085897,
+        "share_of_variance_from_periods": {
+          ">1 m": 0.9927014909764311,
+          ">2 m": 0.8826527531106564,
+          ">5 m": 0.5485554989149636,
+          ">10 m": 0.31086073902551475
+        },
+        "median_period_m": 5.7008749765755065,
+        "correlation_vs_crosswind_offset": {
+          "0.5 m": {
+            "along_wind_tilt": 0.8935194172577527,
+            "cross_wind_tilt": 0.7181119970172478,
+            "mean": 0.8058157071375003
+          },
+          "1 m": {
+            "along_wind_tilt": 0.7060240313333769,
+            "cross_wind_tilt": 0.3505720947649891,
+            "mean": 0.5282980630491829
+          },
+          "2.3 m": {
+            "along_wind_tilt": 0.4075234012818666,
+            "cross_wind_tilt": 0.07735524794391453,
+            "mean": 0.24243932461289056
+          },
+          "3.4 m": {
+            "along_wind_tilt": 0.28759688543289275,
+            "cross_wind_tilt": 0.005596169761705027,
+            "mean": 0.14659652759729888
+          },
+          "5.7 m": {
+            "along_wind_tilt": 0.16047936866537915,
+            "cross_wind_tilt": -0.04828384424499571,
+            "mean": 0.05609776221019172
+          },
+          "11.5 m": {
+            "along_wind_tilt": 0.05078133304442833,
+            "cross_wind_tilt": -0.05385802028418375,
+            "mean": -0.0015383436198777127
+          }
+        }
+      },
+      "2 m": {
+        "tilt_rms_arcsec_one_axis": 0.1445214723907557,
+        "share_of_variance_from_periods": {
+          ">1 m": 0.9982937135918406,
+          ">2 m": 0.9911457373754019,
+          ">5 m": 0.7707044488105841,
+          ">10 m": 0.46271990396491885
+        },
+        "median_period_m": 9.180339252066148,
+        "correlation_vs_crosswind_offset": {
+          "0.5 m": {
+            "along_wind_tilt": 0.9620641208316767,
+            "cross_wind_tilt": 0.8932367736419374,
+            "mean": 0.927650447236807
+          },
+          "1 m": {
+            "along_wind_tilt": 0.8732818985110932,
+            "cross_wind_tilt": 0.6652230031465621,
+            "mean": 0.7692524508288276
+          },
+          "2.3 m": {
+            "along_wind_tilt": 0.5932090579223743,
+            "cross_wind_tilt": 0.16640886286711506,
+            "mean": 0.3798089603947447
+          },
+          "3.4 m": {
+            "along_wind_tilt": 0.42924216364609924,
+            "cross_wind_tilt": 0.027153367391389252,
+            "mean": 0.22819776551874424
+          },
+          "5.7 m": {
+            "along_wind_tilt": 0.24314101643032196,
+            "cross_wind_tilt": -0.06869079048456181,
+            "mean": 0.08722511297288008
+          },
+          "11.5 m": {
+            "along_wind_tilt": 0.07754432654698117,
+            "cross_wind_tilt": -0.08175275629513949,
+            "mean": -0.0021042148740791633
+          }
+        }
+      },
+      "4 m": {
+        "tilt_rms_arcsec_one_axis": 0.11121266443177184,
+        "share_of_variance_from_periods": {
+          ">1 m": 0.999598253686563,
+          ">2 m": 0.9977154523475061,
+          ">5 m": 0.9667485147932053,
+          ">10 m": 0.7017223478965734
+        },
+        "median_period_m": 14.434282148368286,
+        "correlation_vs_crosswind_offset": {
+          "0.5 m": {
+            "along_wind_tilt": 0.9866605805916215,
+            "cross_wind_tilt": 0.9614467842206056,
+            "mean": 0.9740536824061136
+          },
+          "1 m": {
+            "along_wind_tilt": 0.9518204479660031,
+            "cross_wind_tilt": 0.8648165917549732,
+            "mean": 0.9083185198604882
+          },
+          "2.3 m": {
+            "along_wind_tilt": 0.8004299691362505,
+            "cross_wind_tilt": 0.48784164680743625,
+            "mean": 0.6441358079718433
+          },
+          "3.4 m": {
+            "along_wind_tilt": 0.6478028682331675,
+            "cross_wind_tilt": 0.18460689764339283,
+            "mean": 0.4162048829382802
+          },
+          "5.7 m": {
+            "along_wind_tilt": 0.39396602039050393,
+            "cross_wind_tilt": -0.07958024560819024,
+            "mean": 0.15719288739115683
+          },
+          "11.5 m": {
+            "along_wind_tilt": 0.12990442696876786,
+            "cross_wind_tilt": -0.13357296600381088,
+            "mean": -0.0018342695175215112
+          }
+        }
+      }
+    },
+    "inf": {
+      "0.5 m": {
+        "tilt_rms_arcsec_one_axis": 0.25890373058501803,
+        "share_of_variance_from_periods": {
+          ">1 m": 0.929387849736656,
+          ">2 m": 0.7787044177516725,
+          ">5 m": 0.5786269270116997,
+          ">10 m": 0.45593060001537467
+        },
+        "median_period_m": 7.661678121948387,
+        "correlation_vs_crosswind_offset": {
+          "0.5 m": {
+            "along_wind_tilt": 0.8214253406676334,
+            "cross_wind_tilt": 0.6043378891856299,
+            "mean": 0.7128816149266317
+          },
+          "1 m": {
+            "along_wind_tilt": 0.6660229006710342,
+            "cross_wind_tilt": 0.44879411958105,
+            "mean": 0.5574085101260421
+          },
+          "2.3 m": {
+            "along_wind_tilt": 0.5029012942878013,
+            "cross_wind_tilt": 0.3295927193164801,
+            "mean": 0.41624700680214066
+          },
+          "3.4 m": {
+            "along_wind_tilt": 0.43916585086722865,
+            "cross_wind_tilt": 0.28606693207069456,
+            "mean": 0.36261639146896163
+          },
+          "5.7 m": {
+            "along_wind_tilt": 0.3663570718989134,
+            "cross_wind_tilt": 0.2370414576425155,
+            "mean": 0.30169926477071446
+          },
+          "11.5 m": {
+            "along_wind_tilt": 0.28536072727293754,
+            "cross_wind_tilt": 0.18287652366071414,
+            "mean": 0.23411862546682582
+          }
+        }
+      },
+      "1 m": {
+        "tilt_rms_arcsec_one_axis": 0.22999017418483625,
+        "share_of_variance_from_periods": {
+          ">1 m": 0.9955892945364435,
+          ">2 m": 0.9289780307434572,
+          ">5 m": 0.7253979782218999,
+          ">10 m": 0.5761802086566592
+        },
+        "median_period_m": 15.069557030642878,
+        "correlation_vs_crosswind_offset": {
+          "0.5 m": {
+            "along_wind_tilt": 0.9351220480882078,
+            "cross_wind_tilt": 0.8280919105205816,
+            "mean": 0.8816069793043947
+          },
+          "1 m": {
+            "along_wind_tilt": 0.8203883212131149,
+            "cross_wind_tilt": 0.6020402092780907,
+            "mean": 0.7112142652456028
+          },
+          "2.3 m": {
+            "along_wind_tilt": 0.6339979968049485,
+            "cross_wind_tilt": 0.4221022648304113,
+            "mean": 0.5280501308176799
+          },
+          "3.4 m": {
+            "along_wind_tilt": 0.5552064405734571,
+            "cross_wind_tilt": 0.3642820956976608,
+            "mean": 0.45974426813555896
+          },
+          "5.7 m": {
+            "along_wind_tilt": 0.46386636277246074,
+            "cross_wind_tilt": 0.30091526496177545,
+            "mean": 0.3823908138671181
+          },
+          "11.5 m": {
+            "along_wind_tilt": 0.3615430746934551,
+            "cross_wind_tilt": 0.23185039759743273,
+            "mean": 0.2966967361454439
+          }
+        }
+      },
+      "2 m": {
+        "tilt_rms_arcsec_one_axis": 0.2041470005956081,
+        "share_of_variance_from_periods": {
+          ">1 m": 0.9991445687378235,
+          ">2 m": 0.9955568036971274,
+          ">5 m": 0.8839148364737182,
+          ">10 m": 0.7233743414576614
+        },
+        "median_period_m": 29.51600901227665,
+        "correlation_vs_crosswind_offset": {
+          "0.5 m": {
+            "along_wind_tilt": 0.9805100314663785,
+            "cross_wind_tilt": 0.945071928748986,
+            "mean": 0.9627909801076823
+          },
+          "1 m": {
+            "along_wind_tilt": 0.9346438642352057,
+            "cross_wind_tilt": 0.8268248618653335,
+            "mean": 0.8807343630502696
+          },
+          "2.3 m": {
+            "along_wind_tilt": 0.787650044856137,
+            "cross_wind_tilt": 0.5592928355874498,
+            "mean": 0.6734714402217934
+          },
+          "3.4 m": {
+            "along_wind_tilt": 0.6979181311260564,
+            "cross_wind_tilt": 0.47148657353018875,
+            "mean": 0.5847023523281225
+          },
+          "5.7 m": {
+            "along_wind_tilt": 0.5867319330802978,
+            "cross_wind_tilt": 0.3846176900428823,
+            "mean": 0.4856748115615901
+          },
+          "11.5 m": {
+            "along_wind_tilt": 0.45848313158352966,
+            "cross_wind_tilt": 0.2947867820355946,
+            "mean": 0.37663495680956216
+          }
+        }
+      },
+      "4 m": {
+        "tilt_rms_arcsec_one_axis": 0.1810278673117941,
+        "share_of_variance_from_periods": {
+          ">1 m": 0.9998483171203189,
+          ">2 m": 0.9991365537916367,
+          ">5 m": 0.9873012308990227,
+          ">10 m": 0.8828270328951644
+        },
+        "median_period_m": 57.50714332002467,
+        "correlation_vs_crosswind_offset": {
+          "0.5 m": {
+            "along_wind_tilt": 0.9945889215602767,
+            "cross_wind_tilt": 0.9843227600679416,
+            "mean": 0.9894558408141092
+          },
+          "1 m": {
+            "along_wind_tilt": 0.9803273462637285,
+            "cross_wind_tilt": 0.9445570722033387,
+            "mean": 0.9624422092335336
+          },
+          "2.3 m": {
+            "along_wind_tilt": 0.9172389266482357,
+            "cross_wind_tilt": 0.785345145851908,
+            "mean": 0.8512920362500718
+          },
+          "3.4 m": {
+            "along_wind_tilt": 0.8519275262779995,
+            "cross_wind_tilt": 0.6504929023571301,
+            "mean": 0.7512102143175647
+          },
+          "5.7 m": {
+            "along_wind_tilt": 0.7358311151449747,
+            "cross_wind_tilt": 0.5032113644544728,
+            "mean": 0.6195212397997237
+          },
+          "11.5 m": {
+            "along_wind_tilt": 0.581078618083244,
+            "cross_wind_tilt": 0.37755324725153,
+            "mean": 0.47931593266738703
+          }
+        }
+      }
+    }
+  },
+  "p0_spline_prior": {
+    "0.5 m": {
+      "share_of_variance_from_periods": {
+        ">1 m": 0.9999967521651415,
+        ">2 m": 0.9998495057568735,
+        ">5 m": 0.8113948137576115,
+        ">10 m": 0.43054882460891075
+      },
+      "correlation_vs_crosswind_offset": {
+        "0.5 m": {
+          "along_wind_tilt": 0.9724412085724177,
+          "cross_wind_tilt": 0.9218681452412514,
+          "mean": 0.9471546769068345
+        },
+        "1 m": {
+          "along_wind_tilt": 0.8956963688560595,
+          "cross_wind_tilt": 0.7145935679456111,
+          "mean": 0.8051449684008354
+        },
+        "2.3 m": {
+          "along_wind_tilt": 0.5883368075122816,
+          "cross_wind_tilt": 0.06290810329719505,
+          "mean": 0.32562245540473833
+        },
+        "3.4 m": {
+          "along_wind_tilt": 0.3718358714142924,
+          "cross_wind_tilt": -0.13981277138534792,
+          "mean": 0.11601155001447225
+        },
+        "5.7 m": {
+          "along_wind_tilt": 0.16532776094201845,
+          "cross_wind_tilt": -0.15229468106521174,
+          "mean": 0.006516539938403357
+        },
+        "11.5 m": {
+          "along_wind_tilt": 0.006984308897710045,
+          "cross_wind_tilt": -0.06684323298371678,
+          "mean": -0.029929462043003365
+        }
+      }
+    },
+    "2 m": {
+      "share_of_variance_from_periods": {
+        ">1 m": 0.9999999722905784,
+        ">2 m": 0.9999970736739693,
+        ">5 m": 0.8716464356940707,
+        ">10 m": 0.4984325518965721
+      },
+      "correlation_vs_crosswind_offset": {
+        "0.5 m": {
+          "along_wind_tilt": 0.977780436683379,
+          "cross_wind_tilt": 0.9363700041070296,
+          "mean": 0.9570752203952043
+        },
+        "1 m": {
+          "along_wind_tilt": 0.9151392009379459,
+          "cross_wind_tilt": 0.7638479983723387,
+          "mean": 0.8394935996551423
+        },
+        "2.3 m": {
+          "along_wind_tilt": 0.6492698232318338,
+          "cross_wind_tilt": 0.16591725486118317,
+          "mean": 0.40759353904650847
+        },
+        "3.4 m": {
+          "along_wind_tilt": 0.43670679198468065,
+          "cross_wind_tilt": -0.10197954483747619,
+          "mean": 0.16736362357360224
+        },
+        "5.7 m": {
+          "along_wind_tilt": 0.19627210891936303,
+          "cross_wind_tilt": -0.18353902134263622,
+          "mean": 0.006366543788363405
+        },
+        "11.5 m": {
+          "along_wind_tilt": 0.009173042495811851,
+          "cross_wind_tilt": -0.08221205569346762,
+          "mean": -0.03651950659882788
+        }
+      }
+    }
+  },
+  "lateral_miss_at_65m_m": {
+    "2 deg": 2.2698500169636024,
+    "3 deg": 3.4065056533976787,
+    "5 deg": 5.68676312918506,
+    "10 deg": 11.461253746050224
+  },
+  "h_min_m_by_aperture_or_subaperture": {
+    "0.25 m": {
+      "5 arcmin": 171.88733853924697,
+      "10 arcmin": 85.94366926962348,
+      "15 arcmin": 57.29577951308232,
+      "30 arcmin": 28.64788975654116
+    },
+    "0.5 m": {
+      "5 arcmin": 343.77467707849394,
+      "10 arcmin": 171.88733853924697,
+      "15 arcmin": 114.59155902616465,
+      "30 arcmin": 57.29577951308232
+    },
+    "1 m": {
+      "5 arcmin": 687.5493541569879,
+      "10 arcmin": 343.77467707849394,
+      "15 arcmin": 229.1831180523293,
+      "30 arcmin": 114.59155902616465
+    },
+    "2 m": {
+      "5 arcmin": 1375.0987083139757,
+      "10 arcmin": 687.5493541569879,
+      "15 arcmin": 458.3662361046586,
+      "30 arcmin": 229.1831180523293
+    }
+  },
+  "main_offaxis_preview_ceiling_m_at_500ms": {
+    "V=10 m/s": {
+      "theta=2 arcmin": 8594.366926962348,
+      "theta=5 arcmin": 3437.746770784939,
+      "theta=7.5 arcmin": 2291.831180523293
+    },
+    "V=20 m/s": {
+      "theta=2 arcmin": 17188.733853924696,
+      "theta=5 arcmin": 6875.493541569878,
+      "theta=7.5 arcmin": 4583.662361046586
+    },
+    "V=30 m/s": {
+      "theta=2 arcmin": 25783.100780887045,
+      "theta=5 arcmin": 10313.240312354817,
+      "theta=7.5 arcmin": 6875.493541569878
+    }
+  },
+  "photon_budget_0p5m": {
+    "assumptions": {
+      "photons_s_m2_at_V0": 30000000000.0,
+      "throughput": 0.3,
+      "central_obstruction": 0.15,
+      "spot_fwhm_arcsec": 0.8,
+      "noise": "photon only; no read noise or sky"
+    },
+    "by_magnitude": {
+      "V=11": {
+        "photoelectrons_per_10ms": 687.6843888933892,
+        "centroid_noise_arcsec": 0.012954017897711518
+      },
+      "V=12": {
+        "photoelectrons_per_10ms": 273.77208629615774,
+        "centroid_noise_arcsec": 0.02053073478110242
+      },
+      "V=13": {
+        "photoelectrons_per_10ms": 108.99063065189137,
+        "centroid_noise_arcsec": 0.032539021790793814
+      },
+      "V=14": {
+        "photoelectrons_per_10ms": 43.38995158566571,
+        "centroid_noise_arcsec": 0.051570874125572964
+      }
+    }
+  },
+  "slodar_photon_criterion": {
+    "source": "Wilson 2002, MNRAS 337, 103, Sect. 3",
+    "criterion": "200 photoelectrons per subaperture per exposure; exposure = half the subaperture crossing time",
+    "assumptions": "same photon zero point and throughput as photon_budget_0p5m",
+    "by_case": {
+      "d_sub=0.25 m, v_fast=20 m/s": {
+        "exposure_ms": 6.25,
+        "V_for_200_photoelectrons": 10.350156074574164
+      },
+      "d_sub=0.25 m, v_fast=40 m/s": {
+        "exposure_ms": 3.125,
+        "V_for_200_photoelectrons": 9.59758108541421
+      },
+      "d_sub=0.5 m, v_fast=20 m/s": {
+        "exposure_ms": 12.5,
+        "V_for_200_photoelectrons": 12.607881042054023
+      },
+      "d_sub=0.5 m, v_fast=40 m/s": {
+        "exposure_ms": 6.25,
+        "V_for_200_photoelectrons": 11.85530605289407
+      }
+    }
+  }
+}

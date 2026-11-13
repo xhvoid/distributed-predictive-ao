@@ -1,0 +1,331 @@
+{
+  "native_8": {
+    "main_optics": {
+      "pitch_m": 4.875,
+      "lenslets": 52,
+      "retained_fill_min": 0.609375,
+      "active_pixel_fraction": 0.9744468681832347,
+      "available_electrons": 2433600.0,
+      "retained_electrons": 2371413.8984107194,
+      "electrons_per_lenslet_min_median_max": [
+        29576.31660953568,
+        48535.493923340604,
+        49293.8610158928
+      ],
+      "slope_noise_nm_per_m_min_median_max": [
+        4.367253930472722,
+        4.401240854967624,
+        5.638100580459912
+      ],
+      "asymmetric_valid_ids_symmetric_difference": 0,
+      "pupil_samples": 3209,
+      "pupil_samples_with_reflection_mismatch": 383
+    },
+    "by_lead": {
+      "10": {
+        "whole": {
+          "main_rmse_nm": 33.49168329397181,
+          "gain_pct": {
+            "narrow": 3.958222154424129,
+            "in_pupil": 4.858937748258995,
+            "mirror": 0.6914349846259715,
+            "wide": 3.3849212641263504,
+            "radius_shift": 2.9636668534289368
+          },
+          "narrow_vs_in_pupil_pct": -0.9467159316043583
+        },
+        "entry": {
+          "main_rmse_nm": 39.09428231391909,
+          "gain_pct": {
+            "narrow": 17.38658777637754,
+            "in_pupil": 13.640511505722808,
+            "mirror": 0.023281394431662328,
+            "wide": 19.52644450365004,
+            "radius_shift": 11.555892772276488
+          },
+          "narrow_vs_in_pupil_pct": 4.337770331864554
+        }
+      },
+      "50": {
+        "whole": {
+          "main_rmse_nm": 33.65459621307672,
+          "gain_pct": {
+            "narrow": 4.321684466140329,
+            "in_pupil": 5.06588650229125,
+            "mirror": 0.5857506746381635,
+            "wide": 3.78396195599644,
+            "radius_shift": 3.192528339105327
+          },
+          "narrow_vs_in_pupil_pct": -0.7839142419219902
+        },
+        "entry": {
+          "main_rmse_nm": 41.55622528601272,
+          "gain_pct": {
+            "narrow": 19.578165572150375,
+            "in_pupil": 12.916712253697138,
+            "mirror": 0.020683206312932523,
+            "wide": 21.834458690290447,
+            "radius_shift": 12.534528640329444
+          },
+          "narrow_vs_in_pupil_pct": 7.649519776813952
+        }
+      },
+      "100": {
+        "whole": {
+          "main_rmse_nm": 33.98817104150488,
+          "gain_pct": {
+            "narrow": 5.040412941712069,
+            "in_pupil": 5.310518590699709,
+            "mirror": 0.47517863816249895,
+            "wide": 4.573079611195663,
+            "radius_shift": 3.6183101775254634
+          },
+          "narrow_vs_in_pupil_pct": -0.2852541221765481
+        },
+        "entry": {
+          "main_rmse_nm": 45.1959617280975,
+          "gain_pct": {
+            "narrow": 22.34387385270864,
+            "in_pupil": 11.556973352509225,
+            "mirror": 0.017328405079464204,
+            "wide": 24.688921933932285,
+            "radius_shift": 13.81894553346239
+          },
+          "narrow_vs_in_pupil_pct": 12.196439797558023
+        }
+      },
+      "250": {
+        "whole": {
+          "main_rmse_nm": 36.23735777139,
+          "gain_pct": {
+            "narrow": 8.672877926278188,
+            "in_pupil": 5.382941110243644,
+            "mirror": 0.2823365845089687,
+            "wide": 8.83952950843464,
+            "radius_shift": 6.203801844186751
+          },
+          "narrow_vs_in_pupil_pct": 3.4771074631138488
+        },
+        "entry": {
+          "main_rmse_nm": 58.13307965262583,
+          "gain_pct": {
+            "narrow": 25.55364882568716,
+            "in_pupil": 6.3489406769218215,
+            "mirror": 0.010421733131427136,
+            "wide": 29.21999172804203,
+            "radius_shift": 17.756014551432386
+          },
+          "narrow_vs_in_pupil_pct": 20.506664086428305
+        }
+      },
+      "500": {
+        "whole": {
+          "main_rmse_nm": 44.375834359701464,
+          "gain_pct": {
+            "narrow": 11.629083032755993,
+            "in_pupil": 3.869956009560971,
+            "mirror": 0.11440871298296074,
+            "wide": 13.76564501083044,
+            "radius_shift": 14.694694304005484
+          },
+          "narrow_vs_in_pupil_pct": 8.071490140966464
+        },
+        "entry": {
+          "main_rmse_nm": 78.52802596741736,
+          "gain_pct": {
+            "narrow": 18.21204654865398,
+            "in_pupil": 2.4279584001955956,
+            "mirror": 0.008285171309307948,
+            "wide": 23.174438083619076,
+            "radius_shift": 25.474715461687993
+          },
+          "narrow_vs_in_pupil_pct": 16.17685546972303
+        }
+      }
+    },
+    "entry_gain_in_covered_footprints_pct": 1.4583634882163512
+  },
+  "native_16": {
+    "main_optics": {
+      "pitch_m": 2.4375,
+      "lenslets": 208,
+      "retained_fill_min": 0.484375,
+      "active_pixel_fraction": 0.9903524468995565,
+      "available_electrons": 2433600.0,
+      "retained_electrons": 2410121.7147747604,
+      "electrons_per_lenslet_min_median_max": [
+        5869.571306309811,
+        12117.824632381546,
+        12307.165642262507
+      ],
+      "slope_noise_nm_per_m_min_median_max": [
+        8.74028993878264,
+        8.808308785165773,
+        12.656151677638348
+      ],
+      "asymmetric_valid_ids_symmetric_difference": 0,
+      "pupil_samples": 12853,
+      "pupil_samples_with_reflection_mismatch": 1579
+    },
+    "by_lead": {
+      "10": {
+        "whole": {
+          "main_rmse_nm": 13.343674415948241,
+          "gain_pct": {
+            "narrow": 1.554850596939561,
+            "in_pupil": 1.256459799670917
+          },
+          "narrow_vs_in_pupil_pct": 0.3021876637836485
+        },
+        "entry": {
+          "main_rmse_nm": 21.475843952136856,
+          "gain_pct": {
+            "narrow": 7.98076262750671,
+            "in_pupil": 2.9779064030920233
+          },
+          "narrow_vs_in_pupil_pct": 5.1564092661201215
+        }
+      },
+      "500": {
+        "whole": {
+          "main_rmse_nm": 30.63463270898713,
+          "gain_pct": {
+            "narrow": 12.830017082241918,
+            "in_pupil": 0.3663407946937536
+          },
+          "narrow_vs_in_pupil_pct": 12.50950370282533
+        },
+        "entry": {
+          "main_rmse_nm": 69.17659748606822,
+          "gain_pct": {
+            "narrow": 14.753264819229106,
+            "in_pupil": 0.17378153643967664
+          },
+          "narrow_vs_in_pupil_pct": 14.604863839564741
+        }
+      }
+    }
+  },
+  "native_32": {
+    "main_optics": {
+      "pitch_m": 1.21875,
+      "lenslets": 814,
+      "retained_fill_min": 0.375,
+      "active_pixel_fraction": 0.9925534190111407,
+      "available_electrons": 2433600.0,
+      "retained_electrons": 2415478.0005055126,
+      "electrons_per_lenslet_min_median_max": [
+        1277.5299904730425,
+        3028.219236676842,
+        3075.5351622499174
+      ],
+      "slope_noise_nm_per_m_min_median_max": [
+        17.484149615165553,
+        17.62021508840995,
+        27.128095798593577
+      ],
+      "asymmetric_valid_ids_symmetric_difference": 4,
+      "pupil_samples": 51433,
+      "pupil_samples_with_reflection_mismatch": 6461
+    },
+    "by_lead": {
+      "10": {
+        "whole": {
+          "main_rmse_nm": 10.41409248209313,
+          "gain_pct": {
+            "narrow": 0.3741591122125687,
+            "in_pupil": 0.2700856918505412
+          },
+          "narrow_vs_in_pupil_pct": 0.10435526901232395
+        },
+        "entry": {
+          "main_rmse_nm": 18.181695852350796,
+          "gain_pct": {
+            "narrow": 4.501409652905752,
+            "in_pupil": 1.2543319822613697
+          },
+          "narrow_vs_in_pupil_pct": 3.2883241724194656
+        }
+      },
+      "500": {
+        "whole": {
+          "main_rmse_nm": 28.25722593930021,
+          "gain_pct": {
+            "narrow": 12.398178263847848,
+            "in_pupil": 0.1163917900695699
+          },
+          "narrow_vs_in_pupil_pct": 12.296098122491761
+        },
+        "entry": {
+          "main_rmse_nm": 65.5499893336668,
+          "gain_pct": {
+            "narrow": 13.754797145887466,
+            "in_pupil": 0.0930527880151577
+          },
+          "narrow_vs_in_pupil_pct": 13.674468832367081
+        }
+      }
+    }
+  },
+  "reversed_8": {
+    "main_optics": {
+      "pitch_m": 4.875,
+      "lenslets": 52,
+      "retained_fill_min": 0.609375,
+      "active_pixel_fraction": 0.9744468681832347,
+      "available_electrons": 2433600.0,
+      "retained_electrons": 2371413.8984107194,
+      "electrons_per_lenslet_min_median_max": [
+        29576.31660953568,
+        48535.493923340604,
+        49293.8610158928
+      ],
+      "slope_noise_nm_per_m_min_median_max": [
+        4.367253930472722,
+        4.401240854967624,
+        5.638100580459912
+      ],
+      "asymmetric_valid_ids_symmetric_difference": 0,
+      "pupil_samples": 3209,
+      "pupil_samples_with_reflection_mismatch": 383
+    },
+    "by_lead": {
+      "10": {
+        "whole": {
+          "main_rmse_nm": 33.972495075018706,
+          "gain_pct": {
+            "narrow": 0.6365043823341354,
+            "in_pupil": 1.3257921131809236
+          },
+          "narrow_vs_in_pupil_pct": -0.698549038911378
+        },
+        "entry": {
+          "main_rmse_nm": 41.748750939326456,
+          "gain_pct": {
+            "narrow": 0.024852924613905092,
+            "in_pupil": 0.02888280104108576
+          },
+          "narrow_vs_in_pupil_pct": -0.004031040704655098
+        }
+      },
+      "500": {
+        "whole": {
+          "main_rmse_nm": 45.33874358713282,
+          "gain_pct": {
+            "narrow": 0.114408361945606,
+            "in_pupil": 0.13277588371707338
+          },
+          "narrow_vs_in_pupil_pct": -0.01839194183477222
+        },
+        "entry": {
+          "main_rmse_nm": 80.26472440710616,
+          "gain_pct": {
+            "narrow": 0.009280647471388015,
+            "in_pupil": 0.005213461078257264
+          },
+          "narrow_vs_in_pupil_pct": 0.00406739844536208
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "transport_visible_to_main": {
+    "marginal_sender_target_correlation": 0.8,
+    "main_risk": 0.5625,
+    "upwind_conditional_gain": 0.0,
+    "crosswind_conditional_gain": 0.0,
+    "aligned_excess": 0.0
+  },
+  "both_senders_equally_useful": {
+    "marginal_sender_target_correlation": 0.5773502691896258,
+    "main_risk": 2.0,
+    "upwind_conditional_gain": 0.5,
+    "crosswind_conditional_gain": 0.5,
+    "aligned_excess": 0.0
+  },
+  "different_noise_no_transport": {
+    "marginal_sender_target_correlation": 0.6324555320336759,
+    "main_risk": 2.0,
+    "upwind_conditional_gain": 0.4,
+    "crosswind_conditional_gain": 0.09999999999999998,
+    "aligned_excess": 0.30000000000000004
+  },
+  "matched_geometries_incremental_gain_frozen": {
+    "marginal_sender_target_correlation": 0.8944271909999159,
+    "main_risk": 0.25,
+    "upwind_conditional_gain": 0.0,
+    "crosswind_conditional_gain": 0.0,
+    "aligned_excess": 0.0
+  },
+  "matched_geometries_incremental_gain_evolving": {
+    "marginal_sender_target_correlation": 0.447213595499958,
+    "main_risk": 1.1874999999999998,
+    "upwind_conditional_gain": 0.1578947368421052,
+    "crosswind_conditional_gain": 0.0,
+    "aligned_excess": 0.1578947368421052
+  },
+  "unresolved_equal_strength_layers": {
+    "only_lower_layer_correlated": {
+      "sender_variance": 2,
+      "receiver_variance": 2.0,
+      "sender_receiver_covariance": 0.8
+    },
+    "only_upper_layer_correlated": {
+      "sender_variance": 2,
+      "receiver_variance": 2.0,
+      "sender_receiver_covariance": 0.8
+    }
+  },
+  "attenuation_of_pearson_r": {
+    "unit_signal_variance_receiver_noise_variance_one": 0.7071067811865475,
+    "unit_signal_variance_independent_unit_noise_on_both": 0.5
+  }
+}

@@ -1,0 +1,42 @@
+# Synthetic fixed installation. Supply the initial causal estimate explicitly.
+# For the known-environment fixture, construct an EnvironmentEstimate from the
+# named oracle fields below. Future site winds do not update the installation.
+schema_version: "4.0"
+id: fixed_sector_example
+main_telescope:
+  preset: ELT_scale
+  aperture_m: 39.0
+site:
+  coordinates: east_north_up_m
+  terrain: flat
+  pad_clearance_m: 2
+  enclosure: {shape: opaque_cylinder, diameter_m: 93, height_m: 80}
+  auxiliary_building: {shape: opaque_cylinder, diameter_m: 117, height_m: 8}
+auxiliary_array:
+  layout: circumferential
+  placement:
+    mode: upwind_sector
+    wind_reference: {mode: selected_layer, layer_id: high, calm_threshold_mps: 0.01}
+    sector_width_deg: 60
+    min_station_separation_m: 4
+  mobility: {mode: fixed_for_run}
+  defaults:
+    height_m: 3
+    pad_radius_m: 1.5
+    aperture_m: 0.5
+    guide_star_id: g0
+    wfs: {type: shack_hartmann, lenslet_policy: fixed_count, lenslets_across: 3}
+    detector: {read_noise_e_rms: 1, quantum_efficiency: 0.75}
+    optics: {throughput_excluding_qe: 0.55, band_nm: [550, 750]}
+    clock: {frequency_hz: 500, exposure_ms: 2, readout_ms: 0.3}
+  rings:
+    - {id: inner, radius_m: 80, telescope_count: 4, angular_offset_deg: 0}
+    - {id: outer, radius_m: 110, telescope_count: 4, angular_offset_deg: 10}
+sky:
+  epoch: synthetic_static
+  guide_stars:
+    - {id: g0, az_deg: 0, el_deg: 90, magnitude_ab: 9.5}
+initial_environment_estimate:
+  source: oracle
+  layer_winds_mps: {high: [20, 0], low: [0, 10]}
+  ground_wind_mps: [0, 10]

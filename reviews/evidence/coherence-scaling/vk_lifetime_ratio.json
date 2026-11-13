@@ -1,0 +1,232 @@
+{
+  "source_sha256": {
+    "reviews/evidence/coherence-scaling/vk_lifetime_ratio.py": "11065dbf9649cef8a08900e1842a18e5c5824a10cf9ecf41131a9e1783266bfd",
+    "reviews/evidence/coherence-scaling/lifetime_scaling.py": "db6734157e0b8edca444bc7b587507e0c5951aaab1f0a71ccd28eca317adf534",
+    "reviews/evidence/adjudication-v5/coherence_check.py": "b324a5812cd305f3083217d01a3fe5bef4f918ec179852b03d3cc3c79aa63815",
+    "experiments/fixed_sector_pilot.json": "1397f7e9d89e4a4c1504c4c1d56c5fe6864ded5b3a1fb7114223795b9ee174d5"
+  },
+  "band_spectra": [
+    {
+      "pitch_m": 2,
+      "median_wavelength_m": 8.988764044943819,
+      "mean_k_wavelength_m": 8.451539904774673
+    },
+    {
+      "pitch_m": 5,
+      "median_wavelength_m": 22.857142857142858,
+      "mean_k_wavelength_m": 21.054232146764292
+    }
+  ],
+  "velocity_spectrum": "von Karman E(k) ~ k^4 (k^2+k0^2)^(-17/6), k0 = 2 pi / L0; L0 = inf is Kolmogorov",
+  "band_lifetime_definition": "inverse variance-weighted mean decorrelation rate over the band PSD",
+  "tc5_over_tc2": {
+    "5": {
+      "local": 12.041035734366103,
+      "strain": 13.700997154939124,
+      "sweeping": 14.395548137324825
+    },
+    "10": {
+      "local": 6.295688798422583,
+      "strain": 7.717443480872217,
+      "sweeping": 8.57833269507663
+    },
+    "15": {
+      "local": 4.356763348641288,
+      "strain": 5.449211030955441,
+      "sweeping": 6.307600502092216
+    },
+    "25": {
+      "local": 3.0210128254751694,
+      "strain": 3.754726017701134,
+      "sweeping": 4.578434136707025
+    },
+    "50": {
+      "local": 2.244345358425765,
+      "strain": 2.658345054357002,
+      "sweeping": 3.4431718602545005
+    },
+    "100": {
+      "local": 1.9685521767565906,
+      "strain": 2.1945875746495926,
+      "sweeping": 2.956537765709971
+    },
+    "inf": {
+      "local": 1.8371927650378999,
+      "strain": 1.8371942616571308,
+      "sweeping": null
+    }
+  },
+  "lmmse_500ms": {
+    "20.2m": {
+      "L0=10,local": {
+        "ratio": 6.295688798422583,
+        "entry_gain_percent_by_tc2_s": {
+          "1": 9.220222024806924,
+          "2": 12.464943250289187,
+          "4": 14.885397615756672
+        },
+        "tc5_s_for_5pct_entry": 2.6466923647043674
+      },
+      "L0=10,strain": {
+        "ratio": 7.717443480872217,
+        "entry_gain_percent_by_tc2_s": {
+          "1": 9.721432573551514,
+          "2": 12.832397091763156,
+          "4": 15.118454226191387
+        },
+        "tc5_s_for_5pct_entry": 2.8334156174993295
+      },
+      "L0=10,sweeping": {
+        "ratio": 8.57833269507663,
+        "entry_gain_percent_by_tc2_s": {
+          "1": 9.95866719940394,
+          "2": 13.001796794227058,
+          "4": 15.224191252689076
+        },
+        "tc5_s_for_5pct_entry": 2.9332435217553696
+      },
+      "L0=25,local": {
+        "ratio": 3.0210128254751694,
+        "entry_gain_percent_by_tc2_s": {
+          "1": 6.963690782181872,
+          "2": 10.626076783137359,
+          "4": 13.636290529586516
+        },
+        "tc5_s_for_5pct_entry": 2.066939384723037
+      },
+      "L0=25,strain": {
+        "ratio": 3.754726017701134,
+        "entry_gain_percent_by_tc2_s": {
+          "1": 7.6957897554202805,
+          "2": 11.259040553886969,
+          "4": 14.082738304841541
+        },
+        "tc5_s_for_5pct_entry": 2.221246100280603
+      },
+      "L0=25,sweeping": {
+        "ratio": 4.578434136707025,
+        "entry_gain_percent_by_tc2_s": {
+          "1": 8.320912715311024,
+          "2": 11.770667748318944,
+          "4": 14.430633714105019
+        },
+        "tc5_s_for_5pct_entry": 2.3750914534395844
+      },
+      "L0=50,local": {
+        "ratio": 2.244345358425765,
+        "entry_gain_percent_by_tc2_s": {
+          "1": 5.910682701696726,
+          "2": 9.642870834158552,
+          "4": 12.90459662212535
+        },
+        "tc5_s_for_5pct_entry": 1.8803206118893392
+      },
+      "L0=50,strain": {
+        "ratio": 2.658345054357002,
+        "entry_gain_percent_by_tc2_s": {
+          "1": 6.515791025471545,
+          "2": 10.219075157853664,
+          "4": 13.339275551546477
+        },
+        "tc5_s_for_5pct_entry": 1.9832145187669805
+      },
+      "L0=50,sweeping": {
+        "ratio": 3.4431718602545005,
+        "entry_gain_percent_by_tc2_s": {
+          "1": 7.409305428859129,
+          "2": 11.015894362199184,
+          "4": 13.913399445780078
+        },
+        "tc5_s_for_5pct_entry": 2.1579563861107394
+      }
+    },
+    "65m": {
+      "L0=10,local": {
+        "ratio": 6.295688798422583,
+        "entry_gain_percent_by_tc2_s": {
+          "1": 2.7607801885756773,
+          "2": 6.416967287737055,
+          "4": 10.490211482724867
+        },
+        "tc5_s_for_5pct_entry": 9.814322210754748
+      },
+      "L0=10,strain": {
+        "ratio": 7.717443480872217,
+        "entry_gain_percent_by_tc2_s": {
+          "1": 3.685789879545587,
+          "2": 7.440485364825745,
+          "4": 11.293960641351413
+        },
+        "tc5_s_for_5pct_entry": 9.952742502638731
+      },
+      "L0=10,sweeping": {
+        "ratio": 8.57833269507663,
+        "entry_gain_percent_by_tc2_s": {
+          "1": 4.194809203419366,
+          "2": 7.949473462858988,
+          "4": 11.672541196432292
+        },
+        "tc5_s_for_5pct_entry": 10.014439984550668
+      },
+      "L0=25,local": {
+        "ratio": 3.0210128254751694,
+        "entry_gain_percent_by_tc2_s": {
+          "1": 0.5275360727379922,
+          "2": 2.745480014226645,
+          "4": 6.859559035534152
+        },
+        "tc5_s_for_5pct_entry": 9.07287493266006
+      },
+      "L0=25,strain": {
+        "ratio": 3.754726017701134,
+        "entry_gain_percent_by_tc2_s": {
+          "1": 0.9748767163212412,
+          "2": 3.761868109525797,
+          "4": 8.031637742992192
+        },
+        "tc5_s_for_5pct_entry": 9.330431179781769
+      },
+      "L0=25,sweeping": {
+        "ratio": 4.578434136707025,
+        "entry_gain_percent_by_tc2_s": {
+          "1": 1.5450075424446783,
+          "2": 4.7646243855345976,
+          "4": 9.039926227479933
+        },
+        "tc5_s_for_5pct_entry": 9.538845815604946
+      },
+      "L0=50,local": {
+        "ratio": 2.244345358425765,
+        "entry_gain_percent_by_tc2_s": {
+          "1": 0.18099594733047106,
+          "2": 1.5882726242684615,
+          "4": 5.214588888327872
+        },
+        "tc5_s_for_5pct_entry": 8.68556031506858
+      },
+      "L0=50,strain": {
+        "ratio": 2.658345054357002,
+        "entry_gain_percent_by_tc2_s": {
+          "1": 0.3451456713610374,
+          "2": 2.2092206475303806,
+          "4": 6.151969974465122
+        },
+        "tc5_s_for_5pct_entry": 8.910192510707157
+      },
+      "L0=50,sweeping": {
+        "ratio": 3.4431718602545005,
+        "entry_gain_percent_by_tc2_s": {
+          "1": 0.7747793838258394,
+          "2": 3.343604127019508,
+          "4": 7.571312952035471
+        },
+        "tc5_s_for_5pct_entry": 9.231138541980588
+      }
+    }
+  },
+  "limitations": [
+    "The spatial prior stays the pilot spline prior; only the lifetime ratio follows von Karman.",
+    "One lifetime per band; the slow low-k tail inside each band is averaged away.",
+    "Velocity and optical outer scales are taken equal; lifetimes at scales beyond L0 are closure extrapolations."
+  ]
+}

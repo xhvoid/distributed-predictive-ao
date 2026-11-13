@@ -1,0 +1,1343 @@
+{
+  "environment": {
+    "python": "3.14.3",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  },
+  "vk_by_outer_scale_m": {
+    "25": {
+      "matched_diameter_m": {
+        "0.5": {
+          "period_fraction_above_m": {
+            "1": 0.8826503424180804,
+            "2": 0.6334034535850132,
+            "5": 0.31086171336673935,
+            "10": 0.13438258779113557
+          },
+          "median_period_m": 2.8504433507652576,
+          "one_axis_rms_arcsec_for_500nm_r0_0.13m": 0.20065357914288479,
+          "dimensional_variance_integral": 1.7476914372950105,
+          "axis_correlation_by_offset_m": {
+            "0": {
+              "perpendicular_to_offset": 1.0000000000000029,
+              "parallel_to_offset": 1.0000000000000029,
+              "trace_mean": 1.0000000000000029
+            },
+            "0.5": {
+              "perpendicular_to_offset": 0.7060240323542566,
+              "parallel_to_offset": 0.35057209529148525,
+              "trace_mean": 0.5282980638228709
+            },
+            "1": {
+              "perpendicular_to_offset": 0.45470436528792624,
+              "parallel_to_offset": 0.11003479051843446,
+              "trace_mean": 0.28236957790318035
+            },
+            "2.3": {
+              "perpendicular_to_offset": 0.2086146237690372,
+              "parallel_to_offset": -0.0314524173886159,
+              "trace_mean": 0.08858110319021065
+            },
+            "3.4": {
+              "perpendicular_to_offset": 0.12596331433578106,
+              "parallel_to_offset": -0.05642208281779069,
+              "trace_mean": 0.03477061575899519
+            },
+            "5.7": {
+              "perpendicular_to_offset": 0.051700579280102674,
+              "parallel_to_offset": -0.054166748100296896,
+              "trace_mean": -0.0012330844100971114
+            },
+            "11.5": {
+              "perpendicular_to_offset": 0.007752811844368389,
+              "parallel_to_offset": -0.019588563070350663,
+              "trace_mean": -0.0059178756129911365
+            }
+          }
+        },
+        "1": {
+          "period_fraction_above_m": {
+            "1": 0.9911455050448297,
+            "2": 0.8582671898808191,
+            "5": 0.462721286745208,
+            "10": 0.2038164823914555
+          },
+          "median_period_m": 4.590276393957024,
+          "one_axis_rms_arcsec_for_500nm_r0_0.13m": 0.16221971551126785,
+          "dimensional_variance_integral": 1.1422948206563701,
+          "axis_correlation_by_offset_m": {
+            "0": {
+              "perpendicular_to_offset": 1.0000000000000002,
+              "parallel_to_offset": 1.0000000000000002,
+              "trace_mean": 1.0000000000000002
+            },
+            "0.5": {
+              "perpendicular_to_offset": 0.8732818987528441,
+              "parallel_to_offset": 0.6652230033307116,
+              "trace_mean": 0.7692524510417779
+            },
+            "1": {
+              "perpendicular_to_offset": 0.6522570551589564,
+              "parallel_to_offset": 0.23667955950918762,
+              "trace_mean": 0.444468307334072
+            },
+            "2.3": {
+              "perpendicular_to_offset": 0.31458507879741676,
+              "parallel_to_offset": -0.03922619018424299,
+              "trace_mean": 0.13767944430658688
+            },
+            "3.4": {
+              "perpendicular_to_offset": 0.19138575367368543,
+              "parallel_to_offset": -0.08306982675036735,
+              "trace_mean": 0.05415796346165904
+            },
+            "5.7": {
+              "perpendicular_to_offset": 0.07894365568080487,
+              "parallel_to_offset": -0.08220445824432548,
+              "trace_mean": -0.0016304012817603061
+            },
+            "11.5": {
+              "perpendicular_to_offset": 0.011872030375031862,
+              "parallel_to_offset": -0.02996719785291059,
+              "trace_mean": -0.009047583738939364
+            }
+          }
+        },
+        "2": {
+          "period_fraction_above_m": {
+            "1": 0.9977153977248125,
+            "2": 0.9881780654590762,
+            "5": 0.7017240618629784,
+            "10": 0.3324089104312789
+          },
+          "median_period_m": 7.217312692733871,
+          "one_axis_rms_arcsec_for_500nm_r0_0.13m": 0.12483187784416652,
+          "dimensional_variance_integral": 0.6764285725883536,
+          "axis_correlation_by_offset_m": {
+            "0": {
+              "perpendicular_to_offset": 0.9999999999999978,
+              "parallel_to_offset": 0.9999999999999978,
+              "trace_mean": 0.9999999999999978
+            },
+            "0.5": {
+              "perpendicular_to_offset": 0.9518204480216517,
+              "parallel_to_offset": 0.8648165918055333,
+              "trace_mean": 0.9083185199135925
+            },
+            "1": {
+              "perpendicular_to_offset": 0.8403575455666733,
+              "parallel_to_offset": 0.580753955720744,
+              "trace_mean": 0.7105557506437086
+            },
+            "2.3": {
+              "perpendicular_to_offset": 0.4990823192792365,
+              "parallel_to_offset": -0.002599446218959507,
+              "trace_mean": 0.2482414365301385
+            },
+            "3.4": {
+              "perpendicular_to_offset": 0.3139246195919552,
+              "parallel_to_offset": -0.11759364680155324,
+              "trace_mean": 0.098165486395201
+            },
+            "5.7": {
+              "perpendicular_to_offset": 0.1322183638354355,
+              "parallel_to_offset": -0.13419301794793265,
+              "trace_mean": -0.0009873270562485714
+            },
+            "11.5": {
+              "perpendicular_to_offset": 0.020117660272991847,
+              "parallel_to_offset": -0.05058102979904873,
+              "trace_mean": -0.015231684763028441
+            }
+          }
+        },
+        "4": {
+          "period_fraction_above_m": {
+            "1": 0.9993644376748141,
+            "2": 0.996397019869833,
+            "5": 0.9491357577919505,
+            "10": 0.5779363848478268
+          },
+          "median_period_m": 11.196493837629593,
+          "one_axis_rms_arcsec_for_500nm_r0_0.13m": 0.0883699222681484,
+          "dimensional_variance_integral": 0.33898453286698527,
+          "axis_correlation_by_offset_m": {
+            "0": {
+              "perpendicular_to_offset": 0.9999999999999964,
+              "parallel_to_offset": 0.9999999999999964,
+              "trace_mean": 0.9999999999999964
+            },
+            "0.5": {
+              "perpendicular_to_offset": 0.9815614271619306,
+              "parallel_to_offset": 0.9469713039490323,
+              "trace_mean": 0.9642663655554815
+            },
+            "1": {
+              "perpendicular_to_offset": 0.9342598613355533,
+              "parallel_to_offset": 0.8171232504762871,
+              "trace_mean": 0.8756915559059202
+            },
+            "2.3": {
+              "perpendicular_to_offset": 0.7352354355697384,
+              "parallel_to_offset": 0.33282493545770053,
+              "trace_mean": 0.5340301855137195
+            },
+            "3.4": {
+              "perpendicular_to_offset": 0.5429831895159457,
+              "parallel_to_offset": -0.0260894489945148,
+              "trace_mean": 0.25844687026071544
+            },
+            "5.7": {
+              "perpendicular_to_offset": 0.25401038266677434,
+              "parallel_to_offset": -0.2272806708344669,
+              "trace_mean": 0.013364855916153717
+            },
+            "11.5": {
+              "perpendicular_to_offset": 0.04066934129726356,
+              "parallel_to_offset": -0.10056750146352061,
+              "trace_mean": -0.029949080083128528
+            }
+          }
+        }
+      },
+      "unequal_diameter_0.5m_vs_2m": {
+        "0": {
+          "perpendicular_to_offset": 0.7382919128403689,
+          "parallel_to_offset": 0.7382919128403689,
+          "trace_mean": 0.7382919128403689
+        },
+        "0.5": {
+          "perpendicular_to_offset": 0.7084159362876102,
+          "parallel_to_offset": 0.6479412647429205,
+          "trace_mean": 0.6781786005152654
+        },
+        "1": {
+          "perpendicular_to_offset": 0.6138275409957279,
+          "parallel_to_offset": 0.35751878944733356,
+          "trace_mean": 0.4856731652215307
+        },
+        "2.3": {
+          "perpendicular_to_offset": 0.323181447938397,
+          "parallel_to_offset": -0.026949400735808433,
+          "trace_mean": 0.14811602360129428
+        },
+        "3.4": {
+          "perpendicular_to_offset": 0.1989445742132743,
+          "parallel_to_offset": -0.08209078701041761,
+          "trace_mean": 0.058426893601428345
+        },
+        "5.7": {
+          "perpendicular_to_offset": 0.08268728929440405,
+          "parallel_to_offset": -0.08530016040856994,
+          "trace_mean": -0.001306435557082944
+        },
+        "11.5": {
+          "perpendicular_to_offset": 0.01248894892095435,
+          "parallel_to_offset": -0.031478293905898055,
+          "trace_mean": -0.009494672492471852
+        }
+      }
+    },
+    "50": {
+      "matched_diameter_m": {
+        "0.5": {
+          "period_fraction_above_m": {
+            "1": 0.897231676321816,
+            "2": 0.6781881380811916,
+            "5": 0.3892375444745068,
+            "10": 0.2172752819910415
+          },
+          "median_period_m": 3.4413213777934493,
+          "one_axis_rms_arcsec_for_500nm_r0_0.13m": 0.21456223721144782,
+          "dimensional_variance_integral": 1.9983774227827484,
+          "axis_correlation_by_offset_m": {
+            "0": {
+              "perpendicular_to_offset": 0.9999999999999991,
+              "parallel_to_offset": 0.9999999999999991,
+              "trace_mean": 0.9999999999999991
+            },
+            "0.5": {
+              "perpendicular_to_offset": 0.7408242128875556,
+              "parallel_to_offset": 0.426255518985658,
+              "trace_mean": 0.5835398659366068
+            },
+            "1": {
+              "perpendicular_to_offset": 0.5164857565719239,
+              "parallel_to_offset": 0.20473338321953455,
+              "trace_mean": 0.36060956989572923
+            },
+            "2.3": {
+              "perpendicular_to_offset": 0.28623814219426225,
+              "parallel_to_offset": 0.04850079447338527,
+              "trace_mean": 0.16736946833382377
+            },
+            "3.4": {
+              "perpendicular_to_offset": 0.20083900654266307,
+              "parallel_to_offset": 0.0018189957356676402,
+              "trace_mean": 0.10132900113916535
+            },
+            "5.7": {
+              "perpendicular_to_offset": 0.11166343397656653,
+              "parallel_to_offset": -0.03409797172539268,
+              "trace_mean": 0.038782731125586924
+            },
+            "11.5": {
+              "perpendicular_to_offset": 0.03526601042376644,
+              "parallel_to_offset": -0.037457944616569434,
+              "trace_mean": -0.0010959670964014977
+            }
+          }
+        },
+        "1": {
+          "period_fraction_above_m": {
+            "1": 0.992701329184353,
+            "2": 0.882650339299387,
+            "5": 0.5485572101712223,
+            "10": 0.31086171226836284
+          },
+          "median_period_m": 5.700886673945989,
+          "one_axis_rms_arcsec_for_500nm_r0_0.13m": 0.17876201676447961,
+          "dimensional_variance_integral": 1.387143617940191,
+          "axis_correlation_by_offset_m": {
+            "0": {
+              "perpendicular_to_offset": 0.9999999999999996,
+              "parallel_to_offset": 0.9999999999999996,
+              "trace_mean": 0.9999999999999996
+            },
+            "0.5": {
+              "perpendicular_to_offset": 0.8935194153926351,
+              "parallel_to_offset": 0.7181119955183586,
+              "trace_mean": 0.8058157054554969
+            },
+            "1": {
+              "perpendicular_to_offset": 0.706024029859627,
+              "parallel_to_offset": 0.35057209400869516,
+              "trace_mean": 0.5282980619341611
+            },
+            "2.3": {
+              "perpendicular_to_offset": 0.4075234004312104,
+              "parallel_to_offset": 0.07735524778249482,
+              "trace_mean": 0.2424393241068526
+            },
+            "3.4": {
+              "perpendicular_to_offset": 0.28759688483256934,
+              "parallel_to_offset": 0.005596169750046171,
+              "trace_mean": 0.14659652729130776
+            },
+            "5.7": {
+              "perpendicular_to_offset": 0.1604793683303998,
+              "parallel_to_offset": -0.04828384414419576,
+              "trace_mean": 0.05609776209310202
+            },
+            "11.5": {
+              "perpendicular_to_offset": 0.05078133293843114,
+              "parallel_to_offset": -0.05385802017175578,
+              "trace_mean": -0.001538343616662323
+            }
+          }
+        },
+        "2": {
+          "period_fraction_above_m": {
+            "1": 0.9982936791747951,
+            "2": 0.9911455043744595,
+            "5": 0.7707063716647534,
+            "10": 0.4627212864322422
+          },
+          "median_period_m": 9.180552780864355,
+          "one_axis_rms_arcsec_for_500nm_r0_0.13m": 0.1445213366549532,
+          "dimensional_variance_integral": 0.9066400005970879,
+          "axis_correlation_by_offset_m": {
+            "0": {
+              "perpendicular_to_offset": 1.0000000000000004,
+              "parallel_to_offset": 1.0000000000000004,
+              "trace_mean": 1.0000000000000004
+            },
+            "0.5": {
+              "perpendicular_to_offset": 0.962064120447303,
+              "parallel_to_offset": 0.8932367732850987,
+              "trace_mean": 0.9276504468662008
+            },
+            "1": {
+              "perpendicular_to_offset": 0.8732818981621921,
+              "parallel_to_offset": 0.6652230028807933,
+              "trace_mean": 0.7692524505214927
+            },
+            "2.3": {
+              "perpendicular_to_offset": 0.5932090576853721,
+              "parallel_to_offset": 0.16640886280066208,
+              "trace_mean": 0.37980896024301714
+            },
+            "3.4": {
+              "perpendicular_to_offset": 0.42924216347460753,
+              "parallel_to_offset": 0.027153367380550863,
+              "trace_mean": 0.2281977654275792
+            },
+            "5.7": {
+              "perpendicular_to_offset": 0.2431410163331834,
+              "parallel_to_offset": -0.06869079045711055,
+              "trace_mean": 0.08722511293803643
+            },
+            "11.5": {
+              "perpendicular_to_offset": 0.07754432651600432,
+              "parallel_to_offset": -0.08175275626247143,
+              "trace_mean": -0.002104214873233555
+            }
+          }
+        },
+        "4": {
+          "period_fraction_above_m": {
+            "1": 0.9995982459988018,
+            "2": 0.9977153975823074,
+            "5": 0.9667492693088678,
+            "10": 0.7017240617627502
+          },
+          "median_period_m": 14.434625383575693,
+          "one_axis_rms_arcsec_for_500nm_r0_0.13m": 0.1112125599623617,
+          "dimensional_variance_integral": 0.5368817139307336,
+          "axis_correlation_by_offset_m": {
+            "0": {
+              "perpendicular_to_offset": 1.000000000000003,
+              "parallel_to_offset": 1.000000000000003,
+              "trace_mean": 1.000000000000003
+            },
+            "0.5": {
+              "perpendicular_to_offset": 0.9866605805083815,
+              "parallel_to_offset": 0.9614467841395011,
+              "trace_mean": 0.9740536823239413
+            },
+            "1": {
+              "perpendicular_to_offset": 0.9518204478857019,
+              "parallel_to_offset": 0.8648165916820147,
+              "trace_mean": 0.9083185197838584
+            },
+            "2.3": {
+              "perpendicular_to_offset": 0.8004299690687228,
+              "parallel_to_offset": 0.4878416467662829,
+              "trace_mean": 0.6441358079175028
+            },
+            "3.4": {
+              "perpendicular_to_offset": 0.6478028681785176,
+              "parallel_to_offset": 0.18460689762782323,
+              "trace_mean": 0.4162048829031704
+            },
+            "5.7": {
+              "perpendicular_to_offset": 0.39396602035727124,
+              "parallel_to_offset": -0.079580245601467,
+              "trace_mean": 0.15719288737790213
+            },
+            "11.5": {
+              "perpendicular_to_offset": 0.12990442695781526,
+              "parallel_to_offset": -0.1335729659925326,
+              "trace_mean": -0.0018342695173586693
+            }
+          }
+        }
+      },
+      "unequal_diameter_0.5m_vs_2m": {
+        "0": {
+          "perpendicular_to_offset": 0.7731801455151166,
+          "parallel_to_offset": 0.7731801455151166,
+          "trace_mean": 0.7731801455151166
+        },
+        "0.5": {
+          "perpendicular_to_offset": 0.7474500536045442,
+          "parallel_to_offset": 0.6954498419724593,
+          "trace_mean": 0.7214499477885017
+        },
+        "1": {
+          "perpendicular_to_offset": 0.6665208320563242,
+          "parallel_to_offset": 0.44797092013585615,
+          "trace_mean": 0.5572458760960901
+        },
+        "2.3": {
+          "perpendicular_to_offset": 0.41243179915780837,
+          "parallel_to_offset": 0.09144913258462957,
+          "trace_mean": 0.251940465871219
+        },
+        "3.4": {
+          "perpendicular_to_offset": 0.2936799539345984,
+          "parallel_to_offset": 0.010397328962101597,
+          "trace_mean": 0.15203864144835
+        },
+        "5.7": {
+          "perpendicular_to_offset": 0.1647798552610857,
+          "parallel_to_offset": -0.04845741874576827,
+          "trace_mean": 0.05816121825765872
+        },
+        "11.5": {
+          "perpendicular_to_offset": 0.052294482565534914,
+          "parallel_to_offset": -0.0553395520725848,
+          "trace_mean": -0.0015225347535249428
+        }
+      }
+    },
+    "10000": {
+      "matched_diameter_m": {
+        "0.5": {
+          "period_fraction_above_m": {
+            "1": 0.9268092371533551,
+            "2": 0.770625137768887,
+            "5": 0.5632477280553456,
+            "10": 0.4360726913166009
+          },
+          "median_period_m": 6.929299704433467,
+          "one_axis_rms_arcsec_for_500nm_r0_0.13m": 0.25430401757529636,
+          "dimensional_variance_integral": 2.8072260122669563,
+          "axis_correlation_by_offset_m": {
+            "0": {
+              "perpendicular_to_offset": 0.9999999999999971,
+              "parallel_to_offset": 0.9999999999999971,
+              "trace_mean": 0.9999999999999971
+            },
+            "0.5": {
+              "perpendicular_to_offset": 0.8149073563402212,
+              "parallel_to_offset": 0.589896225219678,
+              "trace_mean": 0.7024017907799496
+            },
+            "1": {
+              "perpendicular_to_offset": 0.6538327607938259,
+              "parallel_to_offset": 0.42867523182547246,
+              "trace_mean": 0.5412539963096492
+            },
+            "2.3": {
+              "perpendicular_to_offset": 0.4847574285048147,
+              "parallel_to_offset": 0.30512358318160787,
+              "trace_mean": 0.3949405058432113
+            },
+            "3.4": {
+              "perpendicular_to_offset": 0.41869591489404523,
+              "parallel_to_offset": 0.26000984053059006,
+              "trace_mean": 0.33935287771231765
+            },
+            "5.7": {
+              "perpendicular_to_offset": 0.34323039522651905,
+              "parallel_to_offset": 0.20919699998099006,
+              "trace_mean": 0.2762136976037546
+            },
+            "11.5": {
+              "perpendicular_to_offset": 0.25928061414803394,
+              "parallel_to_offset": 0.15306271389622167,
+              "trace_mean": 0.2061716640221278
+            }
+          }
+        },
+        "1": {
+          "period_fraction_above_m": {
+            "1": 0.9953831684990805,
+            "2": 0.9256590728868842,
+            "5": 0.7125724916155709,
+            "10": 0.5563844836965955
+          },
+          "median_period_m": 13.293006129099687,
+          "one_axis_rms_arcsec_for_500nm_r0_0.13m": 0.22479968841633596,
+          "dimensional_variance_integral": 2.1936247963489817,
+          "axis_correlation_by_offset_m": {
+            "0": {
+              "perpendicular_to_offset": 0.9999999999999993,
+              "parallel_to_offset": 0.9999999999999993,
+              "trace_mean": 0.9999999999999993
+            },
+            "0.5": {
+              "perpendicular_to_offset": 0.9320916252420524,
+              "parallel_to_offset": 0.8200621622453254,
+              "trace_mean": 0.8760768937436889
+            },
+            "1": {
+              "perpendicular_to_offset": 0.8119987571629148,
+              "parallel_to_offset": 0.5834517796987673,
+              "trace_mean": 0.697725268430841
+            },
+            "2.3": {
+              "perpendicular_to_offset": 0.616902447171154,
+              "parallel_to_offset": 0.3951097333568133,
+              "trace_mean": 0.5060060902639836
+            },
+            "3.4": {
+              "perpendicular_to_offset": 0.5344309011481811,
+              "parallel_to_offset": 0.3345897354919908,
+              "trace_mean": 0.43451031832008596
+            },
+            "5.7": {
+              "perpendicular_to_offset": 0.43882534201674983,
+              "parallel_to_offset": 0.2682656918592662,
+              "trace_mean": 0.353545516938008
+            },
+            "11.5": {
+              "perpendicular_to_offset": 0.3317263005915393,
+              "parallel_to_offset": 0.19598462929974486,
+              "trace_mean": 0.26385546494564205
+            }
+          }
+        },
+        "2": {
+          "period_fraction_above_m": {
+            "1": 0.9990931908863646,
+            "2": 0.9952899129565154,
+            "5": 0.8769462269400959,
+            "10": 0.706766898973784
+          },
+          "median_period_m": 25.24513447648853,
+          "one_axis_rms_arcsec_for_500nm_r0_0.13m": 0.1982812262091885,
+          "dimensional_variance_integral": 1.7066093818549597,
+          "axis_correlation_by_offset_m": {
+            "0": {
+              "perpendicular_to_offset": 1.0000000000000013,
+              "parallel_to_offset": 1.0000000000000013,
+              "trace_mean": 1.0000000000000013
+            },
+            "0.5": {
+              "perpendicular_to_offset": 0.979339888241842,
+              "parallel_to_offset": 0.9417741487256979,
+              "trace_mean": 0.96055701848377
+            },
+            "1": {
+              "perpendicular_to_offset": 0.9307200109219851,
+              "parallel_to_offset": 0.81642779589663,
+              "trace_mean": 0.8735739034093075
+            },
+            "2.3": {
+              "perpendicular_to_offset": 0.7749011189241896,
+              "parallel_to_offset": 0.5328342834925844,
+              "trace_mean": 0.653867701208387
+            },
+            "3.4": {
+              "perpendicular_to_offset": 0.6797822020662433,
+              "parallel_to_offset": 0.4397573933169965,
+              "trace_mean": 0.5597697976916198
+            },
+            "5.7": {
+              "perpendicular_to_offset": 0.5619217304223145,
+              "parallel_to_offset": 0.3476763457662042,
+              "trace_mean": 0.45479903809425937
+            },
+            "11.5": {
+              "perpendicular_to_offset": 0.42597776342960825,
+              "parallel_to_offset": 0.25246465409761326,
+              "trace_mean": 0.3392212087636107
+            }
+          }
+        },
+        "4": {
+          "period_fraction_above_m": {
+            "1": 0.9998365404307784,
+            "2": 0.9990695111496415,
+            "5": 0.986315874293576,
+            "10": 0.8737329933685064
+          },
+          "median_period_m": 47.35723957714232,
+          "one_axis_rms_arcsec_for_500nm_r0_0.13m": 0.17438627026051703,
+          "dimensional_variance_integral": 1.3200656040277925,
+          "axis_correlation_by_offset_m": {
+            "0": {
+              "perpendicular_to_offset": 1.0000000000000024,
+              "parallel_to_offset": 1.0000000000000024,
+              "trace_mean": 1.0000000000000024
+            },
+            "0.5": {
+              "perpendicular_to_offset": 0.9941689386210246,
+              "parallel_to_offset": 0.9831059673624167,
+              "trace_mean": 0.9886374529917207
+            },
+            "1": {
+              "perpendicular_to_offset": 0.978800453545244,
+              "parallel_to_offset": 0.940253885457058,
+              "trace_mean": 0.959527169501151
+            },
+            "2.3": {
+              "perpendicular_to_offset": 0.9108155127658566,
+              "parallel_to_offset": 0.7686850961029805,
+              "trace_mean": 0.8397503044344186
+            },
+            "3.4": {
+              "perpendicular_to_offset": 0.8404351888219826,
+              "parallel_to_offset": 0.6233671578666838,
+              "trace_mean": 0.7319011733443332
+            },
+            "5.7": {
+              "perpendicular_to_offset": 0.7153289955047228,
+              "parallel_to_offset": 0.4646579983624925,
+              "trace_mean": 0.5899934969336077
+            },
+            "11.5": {
+              "perpendicular_to_offset": 0.5485708024394242,
+              "parallel_to_offset": 0.32926258130996955,
+              "trace_mean": 0.4389166918746969
+            }
+          }
+        }
+      },
+      "unequal_diameter_0.5m_vs_2m": {
+        "0": {
+          "perpendicular_to_offset": 0.8426078954092557,
+          "parallel_to_offset": 0.8426078954092557,
+          "trace_mean": 0.8426078954092557
+        },
+        "0.5": {
+          "perpendicular_to_offset": 0.826333771285179,
+          "parallel_to_offset": 0.7934630254343086,
+          "trace_mean": 0.8098983983597439
+        },
+        "1": {
+          "perpendicular_to_offset": 0.7752707107297567,
+          "parallel_to_offset": 0.6375386053580139,
+          "trace_mean": 0.7064046580438853
+        },
+        "2.3": {
+          "perpendicular_to_offset": 0.6130473408819461,
+          "parallel_to_offset": 0.4030459129646591,
+          "trace_mean": 0.5080466269233026
+        },
+        "3.4": {
+          "perpendicular_to_offset": 0.5335259776186865,
+          "parallel_to_offset": 0.33812453247358704,
+          "trace_mean": 0.4358252550461368
+        },
+        "5.7": {
+          "perpendicular_to_offset": 0.4391708179917744,
+          "parallel_to_offset": 0.26968879846663685,
+          "trace_mean": 0.3544298082292056
+        },
+        "11.5": {
+          "perpendicular_to_offset": 0.3323369722170062,
+          "parallel_to_offset": 0.1965779883227558,
+          "trace_mean": 0.26445748026988103
+        }
+      }
+    },
+    "inf": {
+      "matched_diameter_m": {
+        "0.5": {
+          "period_fraction_above_m": {
+            "1": 0.9309210856169026,
+            "2": 0.7835113862727094,
+            "5": 0.5877843772903546,
+            "10": 0.46775390432211256
+          },
+          "median_period_m": 8.17663177524368,
+          "one_axis_rms_arcsec_for_500nm_r0_0.13m": 0.26176321061496033,
+          "dimensional_variance_integral": 2.974323170601466,
+          "axis_correlation_by_offset_m": {
+            "0": {
+              "perpendicular_to_offset": 0.9999999999999989,
+              "parallel_to_offset": 0.9999999999999989,
+              "trace_mean": 0.9999999999999989
+            },
+            "0.5": {
+              "perpendicular_to_offset": 0.8253058215580527,
+              "parallel_to_offset": 0.6129357548107868,
+              "trace_mean": 0.7191207881844197
+            },
+            "1": {
+              "perpendicular_to_offset": 0.6732803299438039,
+              "parallel_to_offset": 0.4607720048566447,
+              "trace_mean": 0.5670261674002244
+            },
+            "2.3": {
+              "perpendicular_to_offset": 0.5137034120735727,
+              "parallel_to_offset": 0.34416089193118804,
+              "trace_mean": 0.4289321520023804
+            },
+            "3.4": {
+              "perpendicular_to_offset": 0.45135296171446593,
+              "parallel_to_offset": 0.30158093495929084,
+              "trace_mean": 0.3764669483368784
+            },
+            "5.7": {
+              "perpendicular_to_offset": 0.38012634248222354,
+              "parallel_to_offset": 0.25362080082863725,
+              "trace_mean": 0.3168735716554304
+            },
+            "11.5": {
+              "perpendicular_to_offset": 0.30089007608475393,
+              "parallel_to_offset": 0.20063288900297155,
+              "trace_mean": 0.25076148254386277
+            }
+          }
+        },
+        "1": {
+          "period_fraction_above_m": {
+            "1": 0.9957099579274358,
+            "2": 0.9309210836841623,
+            "5": 0.7329171954792019,
+            "10": 0.5877843760700205
+          },
+          "median_period_m": 16.35326344782179,
+          "one_axis_rms_arcsec_for_500nm_r0_0.13m": 0.23320450903525267,
+          "dimensional_variance_integral": 2.3607218698543133,
+          "axis_correlation_by_offset_m": {
+            "0": {
+              "perpendicular_to_offset": 0.9999999999999994,
+              "parallel_to_offset": 0.9999999999999994,
+              "trace_mean": 0.9999999999999994
+            },
+            "0.5": {
+              "perpendicular_to_offset": 0.9368983084138587,
+              "parallel_to_offset": 0.8327984963678685,
+              "trace_mean": 0.8848484023908636
+            },
+            "1": {
+              "perpendicular_to_offset": 0.8253058198445817,
+              "parallel_to_offset": 0.6129357535123183,
+              "trace_mean": 0.71912078667845
+            },
+            "2.3": {
+              "perpendicular_to_offset": 0.6440185844942873,
+              "parallel_to_offset": 0.4379242415813081,
+              "trace_mean": 0.5409714130377977
+            },
+            "3.4": {
+              "perpendicular_to_offset": 0.5673842235363741,
+              "parallel_to_offset": 0.3816871023996625,
+              "trace_mean": 0.4745356629680183
+            },
+            "5.7": {
+              "perpendicular_to_offset": 0.4785449007841068,
+              "parallel_to_offset": 0.32005516085140806,
+              "trace_mean": 0.39930003081775745
+            },
+            "11.5": {
+              "perpendicular_to_offset": 0.3790230715167494,
+              "parallel_to_offset": 0.25288118596205417,
+              "trace_mean": 0.3159521287394018
+            }
+          }
+        },
+        "2": {
+          "period_fraction_above_m": {
+            "1": 0.9991740599659884,
+            "2": 0.9957099576015679,
+            "5": 0.8879201135712689,
+            "10": 0.732917195239339
+          },
+          "median_period_m": 32.70652686327643,
+          "one_axis_rms_arcsec_for_500nm_r0_0.13m": 0.20776159819805096,
+          "dimensional_variance_integral": 1.8737061904187469,
+          "axis_correlation_by_offset_m": {
+            "0": {
+              "perpendicular_to_offset": 0.9999999999999993,
+              "parallel_to_offset": 0.9999999999999993,
+              "trace_mean": 0.9999999999999993
+            },
+            "0.5": {
+              "perpendicular_to_offset": 0.9811823330147074,
+              "parallel_to_offset": 0.9469666590629027,
+              "trace_mean": 0.964074496038805
+            },
+            "1": {
+              "perpendicular_to_offset": 0.9368983081072384,
+              "parallel_to_offset": 0.8327984960953225,
+              "trace_mean": 0.8848484021012805
+            },
+            "2.3": {
+              "perpendicular_to_offset": 0.7949750049014511,
+              "parallel_to_offset": 0.5744949222111186,
+              "trace_mean": 0.6847349635562849
+            },
+            "3.4": {
+              "perpendicular_to_offset": 0.7083383717787102,
+              "parallel_to_offset": 0.4897175158428111,
+              "trace_mean": 0.5990279438107606
+            },
+            "5.7": {
+              "perpendicular_to_offset": 0.6009875146438579,
+              "parallel_to_offset": 0.405845153290869,
+              "trace_mean": 0.5034163339673634
+            },
+            "11.5": {
+              "perpendicular_to_offset": 0.47716262423817024,
+              "parallel_to_offset": 0.31911293996198986,
+              "trace_mean": 0.39813778210008005
+            }
+          }
+        },
+        "4": {
+          "period_fraction_above_m": {
+            "1": 0.9998549065826757,
+            "2": 0.9991740599144686,
+            "5": 0.9878534053289584,
+            "10": 0.8879201135254856
+          },
+          "median_period_m": 65.41305371635424,
+          "one_axis_rms_arcsec_for_500nm_r0_0.13m": 0.18509454151820381,
+          "dimensional_variance_integral": 1.4871615889517047,
+          "axis_correlation_by_offset_m": {
+            "0": {
+              "perpendicular_to_offset": 1.0000000000000013,
+              "parallel_to_offset": 1.0000000000000013,
+              "trace_mean": 1.0000000000000013
+            },
+            "0.5": {
+              "perpendicular_to_offset": 0.994824090629479,
+              "parallel_to_offset": 0.9850041034038037,
+              "trace_mean": 0.9899140970166413
+            },
+            "1": {
+              "perpendicular_to_offset": 0.9811823329641167,
+              "parallel_to_offset": 0.9469666590140768,
+              "trace_mean": 0.9640744959890968
+            },
+            "2.3": {
+              "perpendicular_to_offset": 0.9208357783912802,
+              "parallel_to_offset": 0.7946741897912694,
+              "trace_mean": 0.8577549840912748
+            },
+            "3.4": {
+              "perpendicular_to_offset": 0.8583628552931017,
+              "parallel_to_offset": 0.665682715241923,
+              "trace_mean": 0.7620227852675123
+            },
+            "5.7": {
+              "perpendicular_to_offset": 0.7473120720373323,
+              "parallel_to_offset": 0.5248021316263469,
+              "trace_mean": 0.6360571018318396
+            },
+            "11.5": {
+              "perpendicular_to_offset": 0.5992852220483063,
+              "parallel_to_offset": 0.4046051996105972,
+              "trace_mean": 0.5019452108294518
+            }
+          }
+        }
+      },
+      "unequal_diameter_0.5m_vs_2m": {
+        "0": {
+          "perpendicular_to_offset": 0.8520257160498728,
+          "parallel_to_offset": 0.8520257160498728,
+          "trace_mean": 0.8520257160498728
+        },
+        "0.5": {
+          "perpendicular_to_offset": 0.8369367645178328,
+          "parallel_to_offset": 0.8064598505047446,
+          "trace_mean": 0.8216983075112887
+        },
+        "1": {
+          "perpendicular_to_offset": 0.7895924049838499,
+          "parallel_to_offset": 0.6618907353378466,
+          "trace_mean": 0.7257415701608483
+        },
+        "2.3": {
+          "perpendicular_to_offset": 0.6391829617497438,
+          "parallel_to_offset": 0.4444746447968019,
+          "trace_mean": 0.5418288032732728
+        },
+        "3.4": {
+          "perpendicular_to_offset": 0.5654525464816728,
+          "parallel_to_offset": 0.38428039552102433,
+          "trace_mean": 0.47486647100134854
+        },
+        "5.7": {
+          "perpendicular_to_offset": 0.47796802850306774,
+          "parallel_to_offset": 0.32082615196790365,
+          "trace_mean": 0.3993970902354857
+        },
+        "11.5": {
+          "perpendicular_to_offset": 0.37891104795356234,
+          "parallel_to_offset": 0.2530306374963104,
+          "trace_mean": 0.31597084272493636
+        }
+      }
+    }
+  },
+  "v5_infinite_outer_scale_comparison": {
+    "v5_G_tilt_coefficient": 0.16687109443164277,
+    "analytic_G_tilt_coefficient_for_0.023_PSD": 0.17057780918683643,
+    "numerical_G_tilt_coefficient_for_0.023_PSD": 0.17057780876642395,
+    "D_0.5_v5_mean_rho_3.4m": 0.36261639146896163,
+    "D_0.5_corrected_mean_rho_3.4m": 0.3764669483368784,
+    "D_0.5_low_frequency_lost_fraction": 0.021730335607037105
+  },
+  "independent_phase_structure_function_perimeter_quadrature": {
+    "25": {
+      "0.5/0.5": {
+        "0": {
+          "perpendicular_to_offset": 1.0,
+          "parallel_to_offset": 1.0,
+          "trace_mean": 1.0
+        },
+        "2.3": {
+          "perpendicular_to_offset": 0.2086145159667209,
+          "parallel_to_offset": -0.031452401135482276,
+          "trace_mean": 0.08858105741561931
+        },
+        "3.4": {
+          "perpendicular_to_offset": 0.12596324924380906,
+          "parallel_to_offset": -0.05642205366147485,
+          "trace_mean": 0.034770597791167104
+        },
+        "5.7": {
+          "perpendicular_to_offset": 0.05170055256365241,
+          "parallel_to_offset": -0.05416672010944999,
+          "trace_mean": -0.0012330837728987895
+        }
+      },
+      "2/2": {
+        "0": {
+          "perpendicular_to_offset": 1.0,
+          "parallel_to_offset": 1.0,
+          "trace_mean": 1.0
+        },
+        "2.3": {
+          "perpendicular_to_offset": 0.4990819028321419,
+          "parallel_to_offset": -0.002599444049916596,
+          "trace_mean": 0.24824122939111265
+        },
+        "3.4": {
+          "perpendicular_to_offset": 0.3139243576451976,
+          "parallel_to_offset": -0.11759354867839317,
+          "trace_mean": 0.09816540448340222
+        },
+        "5.7": {
+          "perpendicular_to_offset": 0.1322182535090419,
+          "parallel_to_offset": -0.13419290597382977,
+          "trace_mean": -0.0009873262323939341
+        }
+      },
+      "0.5/2": {
+        "0": {
+          "perpendicular_to_offset": 0.7382914140575121,
+          "parallel_to_offset": 0.738291414057512,
+          "trace_mean": 0.7382914140575121
+        },
+        "2.3": {
+          "perpendicular_to_offset": 0.323181229600389,
+          "parallel_to_offset": -0.026949382529078667,
+          "trace_mean": 0.14811592353565514
+        },
+        "3.4": {
+          "perpendicular_to_offset": 0.19894443980839951,
+          "parallel_to_offset": -0.08209073155073544,
+          "trace_mean": 0.058426854128832036
+        },
+        "5.7": {
+          "perpendicular_to_offset": 0.08268723343173716,
+          "parallel_to_offset": -0.08530010278067153,
+          "trace_mean": -0.0013064346744671856
+        }
+      }
+    },
+    "inf": {
+      "0.5/0.5": {
+        "0": {
+          "perpendicular_to_offset": 1.0,
+          "parallel_to_offset": 1.0,
+          "trace_mean": 1.0
+        },
+        "2.3": {
+          "perpendicular_to_offset": 0.5137032560922753,
+          "parallel_to_offset": 0.3441607874299064,
+          "trace_mean": 0.42893202176109085
+        },
+        "3.4": {
+          "perpendicular_to_offset": 0.45135282466530835,
+          "parallel_to_offset": 0.3015808433870344,
+          "trace_mean": 0.37646683402617137
+        },
+        "5.7": {
+          "perpendicular_to_offset": 0.3801262270603762,
+          "parallel_to_offset": 0.25362072381902,
+          "trace_mean": 0.3168734754396981
+        }
+      },
+      "2/2": {
+        "0": {
+          "perpendicular_to_offset": 1.0,
+          "parallel_to_offset": 1.0,
+          "trace_mean": 1.0
+        },
+        "2.3": {
+          "perpendicular_to_offset": 0.7949747654253018,
+          "parallel_to_offset": 0.5744947491517991,
+          "trace_mean": 0.6847347572885505
+        },
+        "3.4": {
+          "perpendicular_to_offset": 0.708338158400748,
+          "parallel_to_offset": 0.4897173683216136,
+          "trace_mean": 0.5990277633611808
+        },
+        "5.7": {
+          "perpendicular_to_offset": 0.600987333603983,
+          "parallel_to_offset": 0.40584503103515795,
+          "trace_mean": 0.5034161823195705
+        }
+      },
+      "0.5/2": {
+        "0": {
+          "perpendicular_to_offset": 0.8520254583637695,
+          "parallel_to_offset": 0.8520254583637693,
+          "trace_mean": 0.8520254583637694
+        },
+        "2.3": {
+          "perpendicular_to_offset": 0.6391827684358574,
+          "parallel_to_offset": 0.4444745103703126,
+          "trace_mean": 0.541828639403085
+        },
+        "3.4": {
+          "perpendicular_to_offset": 0.5654523754667432,
+          "parallel_to_offset": 0.38428027929962927,
+          "trace_mean": 0.47486632738318624
+        },
+        "5.7": {
+          "perpendicular_to_offset": 0.47796788394687206,
+          "parallel_to_offset": 0.32082605493754707,
+          "trace_mean": 0.3993969694422096
+        }
+      }
+    }
+  },
+  "max_abs_correlation_difference_perimeter_vs_spectral": {
+    "25": {
+      "0.5/0.5": 1.0780231629592407e-07,
+      "2/2": 4.1644709464216945e-07,
+      "0.5/2": 4.98782856905855e-07
+    },
+    "inf": {
+      "0.5/0.5": 1.5598129743388256e-07,
+      "2/2": 2.394761493551556e-07,
+      "0.5/2": 2.576861034553346e-07
+    }
+  },
+  "max_abs_change_all_spectral_fields_on_refinement_256_to_512_cycles_per_m": {
+    "25": 8.741650825427882e-08,
+    "50": 1.0806705708077402e-07,
+    "10000": 2.5636697920106144e-07,
+    "inf": 3.2535146665679804e-07
+  },
+  "phase_averaged_P0_spline_by_diameter_m": {
+    "0.5": {
+      "one_axis_variance_nm2_per_m2": 1922.833654408037,
+      "period_fraction_above_m": {
+        "1": 0.999996752165632,
+        "2": 0.9998495459033168,
+        "5": 0.8128707045854842,
+        "10": 0.4329833846065363
+      },
+      "axis_correlation_by_offset_m": {
+        "0": {
+          "perpendicular_to_offset": 1.0,
+          "parallel_to_offset": 1.0,
+          "trace_mean": 1.0
+        },
+        "0.5": {
+          "perpendicular_to_offset": 0.9724412085484575,
+          "parallel_to_offset": 0.9218681451725347,
+          "trace_mean": 0.9471546768604961
+        },
+        "1": {
+          "perpendicular_to_offset": 0.895696368765376,
+          "parallel_to_offset": 0.714593567697043,
+          "trace_mean": 0.8051449682312095
+        },
+        "2.3": {
+          "perpendicular_to_offset": 0.58833680715439,
+          "parallel_to_offset": 0.06290810248260029,
+          "trace_mean": 0.3256224548184951
+        },
+        "3.4": {
+          "perpendicular_to_offset": 0.37183587086821307,
+          "parallel_to_offset": -0.13981277237577977,
+          "trace_mean": 0.11601154924621665
+        },
+        "5.7": {
+          "perpendicular_to_offset": 0.16532776021652085,
+          "parallel_to_offset": -0.152294682066593,
+          "trace_mean": 0.006516539074963926
+        },
+        "11.5": {
+          "perpendicular_to_offset": 0.006984308035708527,
+          "parallel_to_offset": -0.0668432339107251,
+          "trace_mean": -0.029929462937508283
+        }
+      }
+    },
+    "2": {
+      "one_axis_variance_nm2_per_m2": 1589.8391170083598,
+      "period_fraction_above_m": {
+        "1": 0.9999999722905665,
+        "2": 0.9999970755415651,
+        "5": 0.872862962682738,
+        "10": 0.5011153563102496
+      },
+      "axis_correlation_by_offset_m": {
+        "0": {
+          "perpendicular_to_offset": 1.0,
+          "parallel_to_offset": 1.0,
+          "trace_mean": 1.0
+        },
+        "0.5": {
+          "perpendicular_to_offset": 0.9777804366600253,
+          "parallel_to_offset": 0.9363700040401327,
+          "trace_mean": 0.957075220350079
+        },
+        "1": {
+          "perpendicular_to_offset": 0.9151392008487543,
+          "parallel_to_offset": 0.76384799812412,
+          "trace_mean": 0.8394935994864372
+        },
+        "2.3": {
+          "perpendicular_to_offset": 0.6492698228632042,
+          "parallel_to_offset": 0.16591725398452478,
+          "trace_mean": 0.4075935384238645
+        },
+        "3.4": {
+          "perpendicular_to_offset": 0.4367067913926355,
+          "parallel_to_offset": -0.10197954599571875,
+          "trace_mean": 0.1673636226984584
+        },
+        "5.7": {
+          "perpendicular_to_offset": 0.19627210807458276,
+          "parallel_to_offset": -0.1835390225866935,
+          "trace_mean": 0.006366542743944631
+        },
+        "11.5": {
+          "perpendicular_to_offset": 0.009173041454871685,
+          "parallel_to_offset": -0.0822120568260173,
+          "trace_mean": -0.036519507685572807
+        }
+      }
+    }
+  },
+  "fixed_knot_narrow_pad_vs_east_displaced_copy_3.4m": {
+    "ring/0": {
+      "source_enu_m": [
+        -6.24214328637394,
+        -19.2113416291621
+      ],
+      "variance_first_nm2_per_m2_perpendicular_parallel": [
+        2069.172114788394,
+        1735.1685827382566
+      ],
+      "correlation": {
+        "perpendicular_to_offset": 0.3419267143090589,
+        "parallel_to_offset": -0.19306368320501444,
+        "trace_mean": 0.07443151555202224
+      }
+    },
+    "ring/1": {
+      "source_enu_m": [
+        -4.494922865917537,
+        -19.69354382607284
+      ],
+      "variance_first_nm2_per_m2_perpendicular_parallel": [
+        1629.7611452693645,
+        1833.7879636322023
+      ],
+      "correlation": {
+        "perpendicular_to_offset": 0.3376072930779886,
+        "parallel_to_offset": 0.013685303671126645,
+        "trace_mean": 0.1756462983745576
+      }
+    },
+    "ring/2": {
+      "source_enu_m": [
+        -2.711511969516644,
+        -20.01718518771228
+      ],
+      "variance_first_nm2_per_m2_perpendicular_parallel": [
+        1405.81315975607,
+        2346.427998637287
+      ],
+      "correlation": {
+        "perpendicular_to_offset": 0.3739953786834212,
+        "parallel_to_offset": -0.10414334605739432,
+        "trace_mean": 0.13492601631301343
+      }
+    },
+    "ring/3": {
+      "source_enu_m": [
+        -0.9062695730804051,
+        -20.179659944134553
+      ],
+      "variance_first_nm2_per_m2_perpendicular_parallel": [
+        1481.9761388400718,
+        2168.3878923654984
+      ],
+      "correlation": {
+        "perpendicular_to_offset": 0.37133737287458324,
+        "parallel_to_offset": -0.13292097766269712,
+        "trace_mean": 0.11920819760594306
+      }
+    },
+    "ring/4": {
+      "source_enu_m": [
+        0.9062695730803978,
+        -20.179659944134556
+      ],
+      "variance_first_nm2_per_m2_perpendicular_parallel": [
+        1481.9761388400746,
+        2168.3878923654947
+      ],
+      "correlation": {
+        "perpendicular_to_offset": 0.34755582730278134,
+        "parallel_to_offset": -0.007508006290172542,
+        "trace_mean": 0.1700239105063044
+      }
+    },
+    "ring/5": {
+      "source_enu_m": [
+        2.711511969516637,
+        -20.017185187712283
+      ],
+      "variance_first_nm2_per_m2_perpendicular_parallel": [
+        1405.813159756071,
+        2346.427998637284
+      ],
+      "correlation": {
+        "perpendicular_to_offset": 0.38337492346591884,
+        "parallel_to_offset": -0.22633037136387535,
+        "trace_mean": 0.07852227605102174
+      }
+    },
+    "ring/6": {
+      "source_enu_m": [
+        4.494922865917547,
+        -19.693543826072837
+      ],
+      "variance_first_nm2_per_m2_perpendicular_parallel": [
+        1629.7611452693661,
+        1833.787963632209
+      ],
+      "correlation": {
+        "perpendicular_to_offset": 0.3569557487198333,
+        "parallel_to_offset": -0.22016936703327408,
+        "trace_mean": 0.06839319084327962
+      }
+    },
+    "ring/7": {
+      "source_enu_m": [
+        6.242143286373934,
+        -19.211341629162103
+      ],
+      "variance_first_nm2_per_m2_perpendicular_parallel": [
+        2069.1721147883936,
+        1735.168582738252
+      ],
+      "correlation": {
+        "perpendicular_to_offset": 0.32304290061850743,
+        "parallel_to_offset": -0.12043312421296175,
+        "trace_mean": 0.10130488820277284
+      }
+    }
+  },
+  "65m_angular_geometry_by_error_deg": {
+    "2": {
+      "mispointing_at_fixed_downrange_m": 2.2698500169636024,
+      "closest_approach_to_center_m": 2.268467285662563,
+      "transit_lag_at_closest_approach_s_for_10mps": 6.496040375624123
+    },
+    "3": {
+      "mispointing_at_fixed_downrange_m": 3.4065056533976787,
+      "closest_approach_to_center_m": 3.401837155791349,
+      "transit_lag_at_closest_approach_s_for_10mps": 6.49109197590473
+    },
+    "5": {
+      "mispointing_at_fixed_downrange_m": 5.68676312918506,
+      "closest_approach_to_center_m": 5.665123278597781,
+      "transit_lag_at_closest_approach_s_for_10mps": 6.475265537596346
+    },
+    "10": {
+      "mispointing_at_fixed_downrange_m": 11.461253746050224,
+      "closest_approach_to_center_m": 11.287131548350471,
+      "transit_lag_at_closest_approach_s_for_10mps": 6.401250394579352
+    }
+  }
+}

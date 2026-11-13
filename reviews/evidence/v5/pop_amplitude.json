@@ -1,0 +1,1473 @@
+{
+ "study": "amplitude",
+ "fresh_helper_background_slope_rms_nm_per_m": [
+  [
+   [
+    41.65535479068996,
+    45.488153565388814
+   ]
+  ],
+  [
+   [
+    42.82275053791152,
+    40.37030028708438
+   ]
+  ],
+  [
+   [
+    48.43994218243129,
+    37.494175011007634
+   ]
+  ],
+  [
+   [
+    46.56595207193232,
+    38.496443197262664
+   ]
+  ],
+  [
+   [
+    46.56595207193228,
+    38.4964431972627
+   ]
+  ],
+  [
+   [
+    48.43994218243126,
+    37.49417501100765
+   ]
+  ],
+  [
+   [
+    42.82275053791159,
+    40.370300287084405
+   ]
+  ],
+  [
+   [
+    41.6553547906899,
+    45.48815356538879
+   ]
+  ]
+ ],
+ "helper_noise_rms_nm_per_m": 48.4813681109536,
+ "sweep": {
+  "10": [
+   {
+    "g_nm_per_m": 0,
+    "whole": {
+     "main": {
+      "total": 1121.806148525753,
+      "injected": 0.0,
+      "background": 1121.806148525753
+     },
+     "blind": {
+      "total": 1077.3569837686791,
+      "injected": 0.0,
+      "background": 1077.3569837686791
+     },
+     "visible": {
+      "total": 1077.3569837686791,
+      "injected": 0.0,
+      "background": 1077.3569837686791
+     },
+     "blind_minus_visible_total": 0.0,
+     "main_minus_visible_total": 44.44916475707396,
+     "main_minus_visible_injected_part": 0.0,
+     "main_minus_visible_background_part": 44.44916475707396,
+     "injected_prior_risk": 0.0
+    },
+    "physical": {
+     "main": {
+      "total": 1528.3438916146788,
+      "injected": 0.0,
+      "background": 1528.3438916146788
+     },
+     "blind": {
+      "total": 1262.6160298560208,
+      "injected": 0.0,
+      "background": 1262.6160298560208
+     },
+     "visible": {
+      "total": 1262.6160298560208,
+      "injected": 0.0,
+      "background": 1262.6160298560208
+     },
+     "blind_minus_visible_total": 0.0,
+     "main_minus_visible_total": 265.72786175865804,
+     "main_minus_visible_injected_part": 0.0,
+     "main_minus_visible_background_part": 265.72786175865804,
+     "injected_prior_risk": 0.0
+    }
+   },
+   {
+    "g_nm_per_m": 25,
+    "whole": {
+     "main": {
+      "total": 1121.806148525753,
+      "injected": 0.0,
+      "background": 1121.806148525753
+     },
+     "blind": {
+      "total": 1077.3569837686791,
+      "injected": 0.0,
+      "background": 1077.3569837686791
+     },
+     "visible": {
+      "total": 1077.8478661313166,
+      "injected": 0.0,
+      "background": 1077.8478661313166
+     },
+     "blind_minus_visible_total": -0.49088236263742147,
+     "main_minus_visible_total": 43.95828239443654,
+     "main_minus_visible_injected_part": 0.0,
+     "main_minus_visible_background_part": 43.95828239443654,
+     "injected_prior_risk": 0.0
+    },
+    "physical": {
+     "main": {
+      "total": 1528.3438916146788,
+      "injected": 0.0,
+      "background": 1528.3438916146788
+     },
+     "blind": {
+      "total": 1262.6160298560208,
+      "injected": 0.0,
+      "background": 1262.6160298560208
+     },
+     "visible": {
+      "total": 1274.345837558485,
+      "injected": 0.0,
+      "background": 1274.345837558485
+     },
+     "blind_minus_visible_total": -11.729807702464313,
+     "main_minus_visible_total": 253.99805405619372,
+     "main_minus_visible_injected_part": 0.0,
+     "main_minus_visible_background_part": 253.99805405619372,
+     "injected_prior_risk": 0.0
+    }
+   },
+   {
+    "g_nm_per_m": 50,
+    "whole": {
+     "main": {
+      "total": 1121.806148525753,
+      "injected": 0.0,
+      "background": 1121.806148525753
+     },
+     "blind": {
+      "total": 1077.3569837686791,
+      "injected": 0.0,
+      "background": 1077.3569837686791
+     },
+     "visible": {
+      "total": 1078.6539886825958,
+      "injected": 0.0,
+      "background": 1078.6539886825958
+     },
+     "blind_minus_visible_total": -1.2970049139166804,
+     "main_minus_visible_total": 43.15215984315728,
+     "main_minus_visible_injected_part": 0.0,
+     "main_minus_visible_background_part": 43.15215984315728,
+     "injected_prior_risk": 0.0
+    },
+    "physical": {
+     "main": {
+      "total": 1528.3438916146788,
+      "injected": 0.0,
+      "background": 1528.3438916146788
+     },
+     "blind": {
+      "total": 1262.6160298560208,
+      "injected": 0.0,
+      "background": 1262.6160298560208
+     },
+     "visible": {
+      "total": 1294.1165379637205,
+      "injected": 0.0,
+      "background": 1294.1165379637205
+     },
+     "blind_minus_visible_total": -31.500508107699716,
+     "main_minus_visible_total": 234.22735365095832,
+     "main_minus_visible_injected_part": 0.0,
+     "main_minus_visible_background_part": 234.22735365095832,
+     "injected_prior_risk": 0.0
+    }
+   },
+   {
+    "g_nm_per_m": 100,
+    "whole": {
+     "main": {
+      "total": 1121.806148525753,
+      "injected": 0.0,
+      "background": 1121.806148525753
+     },
+     "blind": {
+      "total": 1077.3569837686791,
+      "injected": 0.0,
+      "background": 1077.3569837686791
+     },
+     "visible": {
+      "total": 1079.569138650404,
+      "injected": 0.0,
+      "background": 1079.569138650404
+     },
+     "blind_minus_visible_total": -2.2121548817249277,
+     "main_minus_visible_total": 42.23700987534903,
+     "main_minus_visible_injected_part": 0.0,
+     "main_minus_visible_background_part": 42.23700987534903,
+     "injected_prior_risk": 0.0
+    },
+    "physical": {
+     "main": {
+      "total": 1528.3438916146788,
+      "injected": 0.0,
+      "background": 1528.3438916146788
+     },
+     "blind": {
+      "total": 1262.6160298560208,
+      "injected": 0.0,
+      "background": 1262.6160298560208
+     },
+     "visible": {
+      "total": 1317.254635163281,
+      "injected": 0.0,
+      "background": 1317.254635163281
+     },
+     "blind_minus_visible_total": -54.63860530726015,
+     "main_minus_visible_total": 211.0892564513979,
+     "main_minus_visible_injected_part": 0.0,
+     "main_minus_visible_background_part": 211.0892564513979,
+     "injected_prior_risk": 0.0
+    }
+   },
+   {
+    "g_nm_per_m": 200,
+    "whole": {
+     "main": {
+      "total": 1121.806148525753,
+      "injected": 0.0,
+      "background": 1121.806148525753
+     },
+     "blind": {
+      "total": 1077.3569837686791,
+      "injected": 0.0,
+      "background": 1077.3569837686791
+     },
+     "visible": {
+      "total": 1080.048267995524,
+      "injected": 0.0,
+      "background": 1080.048267995524
+     },
+     "blind_minus_visible_total": -2.6912842268448003,
+     "main_minus_visible_total": 41.75788053022916,
+     "main_minus_visible_injected_part": 0.0,
+     "main_minus_visible_background_part": 41.75788053022916,
+     "injected_prior_risk": 0.0
+    },
+    "physical": {
+     "main": {
+      "total": 1528.3438916146788,
+      "injected": 0.0,
+      "background": 1528.3438916146788
+     },
+     "blind": {
+      "total": 1262.6160298560208,
+      "injected": 0.0,
+      "background": 1262.6160298560208
+     },
+     "visible": {
+      "total": 1329.637415789879,
+      "injected": 0.0,
+      "background": 1329.637415789879
+     },
+     "blind_minus_visible_total": -67.02138593385826,
+     "main_minus_visible_total": 198.70647582479978,
+     "main_minus_visible_injected_part": 0.0,
+     "main_minus_visible_background_part": 198.70647582479978,
+     "injected_prior_risk": 0.0
+    }
+   },
+   {
+    "g_nm_per_m": 400,
+    "whole": {
+     "main": {
+      "total": 1121.806148525753,
+      "injected": 0.0,
+      "background": 1121.806148525753
+     },
+     "blind": {
+      "total": 1077.3569837686791,
+      "injected": 0.0,
+      "background": 1077.3569837686791
+     },
+     "visible": {
+      "total": 1080.2030998724858,
+      "injected": 0.0,
+      "background": 1080.2030998724858
+     },
+     "blind_minus_visible_total": -2.8461161038067075,
+     "main_minus_visible_total": 41.60304865326725,
+     "main_minus_visible_injected_part": 0.0,
+     "main_minus_visible_background_part": 41.60304865326725,
+     "injected_prior_risk": 0.0
+    },
+    "physical": {
+     "main": {
+      "total": 1528.3438916146788,
+      "injected": 0.0,
+      "background": 1528.3438916146788
+     },
+     "blind": {
+      "total": 1262.6160298560208,
+      "injected": 0.0,
+      "background": 1262.6160298560208
+     },
+     "visible": {
+      "total": 1333.6761731427869,
+      "injected": 0.0,
+      "background": 1333.6761731427869
+     },
+     "blind_minus_visible_total": -71.0601432867661,
+     "main_minus_visible_total": 194.66771847189193,
+     "main_minus_visible_injected_part": 0.0,
+     "main_minus_visible_background_part": 194.66771847189193,
+     "injected_prior_risk": 0.0
+    }
+   },
+   {
+    "g_nm_per_m": 800,
+    "whole": {
+     "main": {
+      "total": 1121.806148525753,
+      "injected": 0.0,
+      "background": 1121.806148525753
+     },
+     "blind": {
+      "total": 1077.3569837686791,
+      "injected": 0.0,
+      "background": 1077.3569837686791
+     },
+     "visible": {
+      "total": 1080.2446944430176,
+      "injected": 0.0,
+      "background": 1080.2446944430176
+     },
+     "blind_minus_visible_total": -2.88771067433845,
+     "main_minus_visible_total": 41.56145408273551,
+     "main_minus_visible_injected_part": 0.0,
+     "main_minus_visible_background_part": 41.56145408273551,
+     "injected_prior_risk": 0.0
+    },
+    "physical": {
+     "main": {
+      "total": 1528.3438916146788,
+      "injected": 0.0,
+      "background": 1528.3438916146788
+     },
+     "blind": {
+      "total": 1262.6160298560208,
+      "injected": 0.0,
+      "background": 1262.6160298560208
+     },
+     "visible": {
+      "total": 1334.7641826765012,
+      "injected": 0.0,
+      "background": 1334.7641826765012
+     },
+     "blind_minus_visible_total": -72.14815282048039,
+     "main_minus_visible_total": 193.57970893817765,
+     "main_minus_visible_injected_part": 0.0,
+     "main_minus_visible_background_part": 193.57970893817765,
+     "injected_prior_risk": 0.0
+    }
+   },
+   {
+    "g_nm_per_m": 1600,
+    "whole": {
+     "main": {
+      "total": 1121.806148525753,
+      "injected": 0.0,
+      "background": 1121.806148525753
+     },
+     "blind": {
+      "total": 1077.3569837686791,
+      "injected": 0.0,
+      "background": 1077.3569837686791
+     },
+     "visible": {
+      "total": 1080.2552879384457,
+      "injected": 0.0,
+      "background": 1080.2552879384457
+     },
+     "blind_minus_visible_total": -2.8983041697665612,
+     "main_minus_visible_total": 41.5508605873074,
+     "main_minus_visible_injected_part": 0.0,
+     "main_minus_visible_background_part": 41.5508605873074,
+     "injected_prior_risk": 0.0
+    },
+    "physical": {
+     "main": {
+      "total": 1528.3438916146788,
+      "injected": 0.0,
+      "background": 1528.3438916146788
+     },
+     "blind": {
+      "total": 1262.6160298560208,
+      "injected": 0.0,
+      "background": 1262.6160298560208
+     },
+     "visible": {
+      "total": 1335.0414850257584,
+      "injected": 0.0,
+      "background": 1335.0414850257584
+     },
+     "blind_minus_visible_total": -72.42545516973769,
+     "main_minus_visible_total": 193.30240658892035,
+     "main_minus_visible_injected_part": 0.0,
+     "main_minus_visible_background_part": 193.30240658892035,
+     "injected_prior_risk": 0.0
+    }
+   },
+   {
+    "g_nm_per_m": 3200,
+    "whole": {
+     "main": {
+      "total": 1121.806148525753,
+      "injected": 0.0,
+      "background": 1121.806148525753
+     },
+     "blind": {
+      "total": 1077.3569837686791,
+      "injected": 0.0,
+      "background": 1077.3569837686791
+     },
+     "visible": {
+      "total": 1080.2579487347975,
+      "injected": 0.0,
+      "background": 1080.2579487347975
+     },
+     "blind_minus_visible_total": -2.9009649661184085,
+     "main_minus_visible_total": 41.54819979095555,
+     "main_minus_visible_injected_part": 0.0,
+     "main_minus_visible_background_part": 41.54819979095555,
+     "injected_prior_risk": 0.0
+    },
+    "physical": {
+     "main": {
+      "total": 1528.3438916146788,
+      "injected": 0.0,
+      "background": 1528.3438916146788
+     },
+     "blind": {
+      "total": 1262.6160298560208,
+      "injected": 0.0,
+      "background": 1262.6160298560208
+     },
+     "visible": {
+      "total": 1335.1111487236321,
+      "injected": 0.0,
+      "background": 1335.1111487236321
+     },
+     "blind_minus_visible_total": -72.49511886761138,
+     "main_minus_visible_total": 193.23274289104666,
+     "main_minus_visible_injected_part": 0.0,
+     "main_minus_visible_background_part": 193.23274289104666,
+     "injected_prior_risk": 0.0
+    }
+   },
+   {
+    "g_nm_per_m": 6400,
+    "whole": {
+     "main": {
+      "total": 1121.806148525753,
+      "injected": 0.0,
+      "background": 1121.806148525753
+     },
+     "blind": {
+      "total": 1077.3569837686791,
+      "injected": 0.0,
+      "background": 1077.3569837686791
+     },
+     "visible": {
+      "total": 1080.2586147141901,
+      "injected": 0.0,
+      "background": 1080.2586147141901
+     },
+     "blind_minus_visible_total": -2.9016309455109877,
+     "main_minus_visible_total": 41.54753381156297,
+     "main_minus_visible_injected_part": 0.0,
+     "main_minus_visible_background_part": 41.54753381156297,
+     "injected_prior_risk": 0.0
+    },
+    "physical": {
+     "main": {
+      "total": 1528.3438916146788,
+      "injected": 0.0,
+      "background": 1528.3438916146788
+     },
+     "blind": {
+      "total": 1262.6160298560208,
+      "injected": 0.0,
+      "background": 1262.6160298560208
+     },
+     "visible": {
+      "total": 1335.1285858895462,
+      "injected": 0.0,
+      "background": 1335.1285858895462
+     },
+     "blind_minus_visible_total": -72.51255603352547,
+     "main_minus_visible_total": 193.21530572513257,
+     "main_minus_visible_injected_part": 0.0,
+     "main_minus_visible_background_part": 193.21530572513257,
+     "injected_prior_risk": 0.0
+    }
+   }
+  ],
+  "100": [
+   {
+    "g_nm_per_m": 0,
+    "whole": {
+     "main": {
+      "total": 1155.3850811705797,
+      "injected": 0.0,
+      "background": 1155.3850811705797
+     },
+     "blind": {
+      "total": 1097.0651179703455,
+      "injected": 0.0,
+      "background": 1097.0651179703455
+     },
+     "visible": {
+      "total": 1097.0651179703455,
+      "injected": 0.0,
+      "background": 1097.0651179703455
+     },
+     "blind_minus_visible_total": 0.0,
+     "main_minus_visible_total": 58.31996320023427,
+     "main_minus_visible_injected_part": 0.0,
+     "main_minus_visible_background_part": 58.31996320023427,
+     "injected_prior_risk": 0.0
+    },
+    "physical": {
+     "main": {
+      "total": 2042.6310616836836,
+      "injected": 0.0,
+      "background": 2042.6310616836836
+     },
+     "blind": {
+      "total": 1586.2491680233725,
+      "injected": 0.0,
+      "background": 1586.2491680233725
+     },
+     "visible": {
+      "total": 1586.2491680233725,
+      "injected": 0.0,
+      "background": 1586.2491680233725
+     },
+     "blind_minus_visible_total": 0.0,
+     "main_minus_visible_total": 456.3818936603111,
+     "main_minus_visible_injected_part": 0.0,
+     "main_minus_visible_background_part": 456.3818936603111,
+     "injected_prior_risk": 0.0
+    }
+   },
+   {
+    "g_nm_per_m": 25,
+    "whole": {
+     "main": {
+      "total": 1155.4664795916742,
+      "injected": 0.08139842109457772,
+      "background": 1155.3850811705797
+     },
+     "blind": {
+      "total": 1097.14651639144,
+      "injected": 0.08139842109457772,
+      "background": 1097.0651179703455
+     },
+     "visible": {
+      "total": 1098.09341589032,
+      "injected": 0.06548076439648154,
+      "background": 1098.057445387687
+     },
+     "blind_minus_visible_total": -0.9468994988801569,
+     "main_minus_visible_total": 57.37306370135411,
+     "main_minus_visible_injected_part": 0.01591765669809618,
+     "main_minus_visible_background_part": 57.327635782892685,
+     "injected_prior_risk": 0.08139842109457772
+    },
+    "physical": {
+     "main": {
+      "total": 2045.1244811466076,
+      "injected": 2.4934194629236837,
+      "background": 2042.6310616836836
+     },
+     "blind": {
+      "total": 1588.7425874862965,
+      "injected": 2.4934194629236837,
+      "background": 1586.2491680233725
+     },
+     "visible": {
+      "total": 1603.8876716921786,
+      "injected": 2.0058254217006306,
+      "background": 1602.7860948321868
+     },
+     "blind_minus_visible_total": -15.145084205882085,
+     "main_minus_visible_total": 441.236809454429,
+     "main_minus_visible_injected_part": 0.48759404122305305,
+     "main_minus_visible_background_part": 439.8449668514968,
+     "injected_prior_risk": 2.4934194629236837
+    }
+   },
+   {
+    "g_nm_per_m": 50,
+    "whole": {
+     "main": {
+      "total": 1155.7106748549577,
+      "injected": 0.3255936843783109,
+      "background": 1155.3850811705797
+     },
+     "blind": {
+      "total": 1097.3907116547234,
+      "injected": 0.3255936843783109,
+      "background": 1097.0651179703455
+     },
+     "visible": {
+      "total": 1099.7927376944572,
+      "injected": 0.16620082708217324,
+      "background": 1099.7041251848023
+     },
+     "blind_minus_visible_total": -2.402026039733755,
+     "main_minus_visible_total": 55.917937160500514,
+     "main_minus_visible_injected_part": 0.15939285729613764,
+     "main_minus_visible_background_part": 55.68095598577747,
+     "injected_prior_risk": 0.3255936843783109
+    },
+    "physical": {
+     "main": {
+      "total": 2052.604739535376,
+      "injected": 9.973677851694735,
+      "background": 2042.6310616836836
+     },
+     "blind": {
+      "total": 1596.222845875065,
+      "injected": 9.973677851694735,
+      "background": 1586.2491680233725
+     },
+     "visible": {
+      "total": 1633.2310648705206,
+      "injected": 5.091111609999022,
+      "background": 1630.5173493712227
+     },
+     "blind_minus_visible_total": -37.008218995455536,
+     "main_minus_visible_total": 419.37367466485557,
+     "main_minus_visible_injected_part": 4.882566241695713,
+     "main_minus_visible_background_part": 412.11371231246085,
+     "injected_prior_risk": 9.973677851694735
+    }
+   },
+   {
+    "g_nm_per_m": 100,
+    "whole": {
+     "main": {
+      "total": 1156.6874559080916,
+      "injected": 1.3023747375132435,
+      "background": 1155.3850811705797
+     },
+     "blind": {
+      "total": 1098.3674927078573,
+      "injected": 1.3023747375132435,
+      "background": 1097.0651179703455
+     },
+     "visible": {
+      "total": 1101.7357680841178,
+      "injected": 0.2723880390522764,
+      "background": 1101.5951919148938
+     },
+     "blind_minus_visible_total": -3.368275376260499,
+     "main_minus_visible_total": 54.95168782397377,
+     "main_minus_visible_injected_part": 1.0299866984609671,
+     "main_minus_visible_background_part": 53.78988925568592,
+     "injected_prior_risk": 1.3023747375132435
+    },
+    "physical": {
+     "main": {
+      "total": 2082.525773090465,
+      "injected": 39.89471140677894,
+      "background": 2042.6310616836836
+     },
+     "blind": {
+      "total": 1626.143879430154,
+      "injected": 39.89471140677894,
+      "background": 1586.2491680233725
+     },
+     "visible": {
+      "total": 1667.0377015807062,
+      "injected": 8.343869943089189,
+      "background": 1662.7326110751474
+     },
+     "blind_minus_visible_total": -40.893822150552296,
+     "main_minus_visible_total": 415.4880715097588,
+     "main_minus_visible_injected_part": 31.55084146368975,
+     "main_minus_visible_background_part": 379.8984506085362,
+     "injected_prior_risk": 39.89471140677894
+    }
+   },
+   {
+    "g_nm_per_m": 200,
+    "whole": {
+     "main": {
+      "total": 1160.5945801206308,
+      "injected": 5.209498950052974,
+      "background": 1155.3850811705797
+     },
+     "blind": {
+      "total": 1102.2746169203965,
+      "injected": 5.209498950052974,
+      "background": 1097.0651179703455
+     },
+     "visible": {
+      "total": 1102.7582167538694,
+      "injected": 0.32520787745960256,
+      "background": 1102.5931307490337
+     },
+     "blind_minus_visible_total": -0.48359983347290836,
+     "main_minus_visible_total": 57.83636336676136,
+     "main_minus_visible_injected_part": 4.8842910725933715,
+     "main_minus_visible_background_part": 52.79195042154606,
+     "injected_prior_risk": 5.209498950052974
+    },
+    "physical": {
+     "main": {
+      "total": 2202.2099073107984,
+      "injected": 159.57884562711575,
+      "background": 2042.6310616836836
+     },
+     "blind": {
+      "total": 1745.8280136504873,
+      "injected": 159.57884562711575,
+      "background": 1586.2491680233725
+     },
+     "visible": {
+      "total": 1684.9224956356393,
+      "injected": 9.961863333525486,
+      "background": 1679.8667924534438
+     },
+     "blind_minus_visible_total": 60.905518014847985,
+     "main_minus_visible_total": 517.2874116751591,
+     "main_minus_visible_injected_part": 149.61698229359027,
+     "main_minus_visible_background_part": 362.76426923023973,
+     "injected_prior_risk": 159.57884562711575
+    }
+   },
+   {
+    "g_nm_per_m": 400,
+    "whole": {
+     "main": {
+      "total": 1176.2230769707912,
+      "injected": 20.837995800211896,
+      "background": 1155.3850811705797
+     },
+     "blind": {
+      "total": 1117.903113770557,
+      "injected": 20.837995800211896,
+      "background": 1097.0651179703455
+     },
+     "visible": {
+      "total": 1103.0893236303855,
+      "injected": 0.34192530837283996,
+      "background": 1102.9166629305964
+     },
+     "blind_minus_visible_total": 14.813790140171477,
+     "main_minus_visible_total": 73.13375334040575,
+     "main_minus_visible_injected_part": 20.496070491839056,
+     "main_minus_visible_background_part": 52.46841823998329,
+     "injected_prior_risk": 20.837995800211896
+    },
+    "physical": {
+     "main": {
+      "total": 2680.9464441921464,
+      "injected": 638.315382508463,
+      "background": 2042.6310616836836
+     },
+     "blind": {
+      "total": 2224.5645505318353,
+      "injected": 638.315382508463,
+      "background": 1586.2491680233725
+     },
+     "visible": {
+      "total": 1690.7271720335557,
+      "injected": 10.473956823960975,
+      "background": 1685.4394934502834
+     },
+     "blind_minus_visible_total": 533.8373784982796,
+     "main_minus_visible_total": 990.2192721585907,
+     "main_minus_visible_injected_part": 627.841425684502,
+     "main_minus_visible_background_part": 357.1915682334002,
+     "injected_prior_risk": 638.315382508463
+    }
+   },
+   {
+    "g_nm_per_m": 800,
+    "whole": {
+     "main": {
+      "total": 1238.7370643714257,
+      "injected": 83.35198320084758,
+      "background": 1155.3850811705797
+     },
+     "blind": {
+      "total": 1180.4171011711915,
+      "injected": 83.35198320084758,
+      "background": 1097.0651179703455
+     },
+     "visible": {
+      "total": 1103.178329700686,
+      "injected": 0.34638884088950306,
+      "background": 1103.0036613074753
+     },
+     "blind_minus_visible_total": 77.23877147050553,
+     "main_minus_visible_total": 135.5587346707398,
+     "main_minus_visible_injected_part": 83.00559435995808,
+     "main_minus_visible_background_part": 52.381419863104384,
+     "injected_prior_risk": 83.35198320084758
+    },
+    "physical": {
+     "main": {
+      "total": 4595.892591717535,
+      "injected": 2553.261530033852,
+      "background": 2042.6310616836836
+     },
+     "blind": {
+      "total": 4139.510698057224,
+      "injected": 2553.261530033852,
+      "background": 1586.2491680233725
+     },
+     "visible": {
+      "total": 1692.288589033833,
+      "injected": 10.610685130362526,
+      "background": 1686.9394246845168
+     },
+     "blind_minus_visible_total": 2447.2221090233907,
+     "main_minus_visible_total": 2903.6040026837018,
+     "main_minus_visible_injected_part": 2542.6508449034895,
+     "main_minus_visible_background_part": 355.6916369991668,
+     "injected_prior_risk": 2553.261530033852
+    }
+   },
+   {
+    "g_nm_per_m": 1600,
+    "whole": {
+     "main": {
+      "total": 1488.793013973971,
+      "injected": 333.40793280339034,
+      "background": 1155.3850811705797
+     },
+     "blind": {
+      "total": 1430.4730507737368,
+      "injected": 333.40793280339034,
+      "background": 1097.0651179703455
+     },
+     "visible": {
+      "total": 1103.2010019512963,
+      "injected": 0.34752380740508215,
+      "background": 1103.0258240392086
+     },
+     "blind_minus_visible_total": 327.2720488224404,
+     "main_minus_visible_total": 385.5920120226747,
+     "main_minus_visible_injected_part": 333.06040899598526,
+     "main_minus_visible_background_part": 52.35925713137112,
+     "injected_prior_risk": 333.40793280339034
+    },
+    "physical": {
+     "main": {
+      "total": 12255.677181819095,
+      "injected": 10213.046120135408,
+      "background": 2042.6310616836836
+     },
+     "blind": {
+      "total": 11799.295288158784,
+      "injected": 10213.046120135408,
+      "background": 1586.2491680233725
+     },
+     "visible": {
+      "total": 1692.6863938398565,
+      "injected": 10.645451775430047,
+      "background": 1687.3216254319505
+     },
+     "blind_minus_visible_total": 10106.608894318928,
+     "main_minus_visible_total": 10562.990787979239,
+     "main_minus_visible_injected_part": 10202.400668359978,
+     "main_minus_visible_background_part": 355.30943625173313,
+     "injected_prior_risk": 10213.046120135408
+    }
+   },
+   {
+    "g_nm_per_m": 3200,
+    "whole": {
+     "main": {
+      "total": 2489.0168123841413,
+      "injected": 1333.6317312135614,
+      "background": 1155.3850811705797
+     },
+     "blind": {
+      "total": 2430.696849183907,
+      "injected": 1333.6317312135614,
+      "background": 1097.0651179703455
+     },
+     "visible": {
+      "total": 1103.206696840989,
+      "injected": 0.3478087640191916,
+      "background": 1103.0313910666264
+     },
+     "blind_minus_visible_total": 1327.490152342918,
+     "main_minus_visible_total": 1385.8101155431523,
+     "main_minus_visible_injected_part": 1333.2839224495422,
+     "main_minus_visible_background_part": 52.35369010395334,
+     "injected_prior_risk": 1333.6317312135614
+    },
+    "physical": {
+     "main": {
+      "total": 42894.81554222532,
+      "injected": 40852.18448054163,
+      "background": 2042.6310616836836
+     },
+     "blind": {
+      "total": 42438.43364856501,
+      "injected": 40852.18448054163,
+      "background": 1586.2491680233725
+     },
+     "visible": {
+      "total": 1692.7863201814544,
+      "injected": 10.654180654521042,
+      "background": 1687.4176359802223
+     },
+     "blind_minus_visible_total": 40745.64732838356,
+     "main_minus_visible_total": 41202.029222043864,
+     "main_minus_visible_injected_part": 40841.53029988711,
+     "main_minus_visible_background_part": 355.2134257034613,
+     "injected_prior_risk": 40852.18448054163
+    }
+   },
+   {
+    "g_nm_per_m": 6400,
+    "whole": {
+     "main": {
+      "total": 6489.912006024826,
+      "injected": 5334.526924854245,
+      "background": 1155.3850811705797
+     },
+     "blind": {
+      "total": 6431.592042824592,
+      "injected": 5334.526924854245,
+      "background": 1097.0651179703455
+     },
+     "visible": {
+      "total": 1103.2081222485758,
+      "injected": 0.34788007945917343,
+      "background": 1103.0327844783606
+     },
+     "blind_minus_visible_total": 5328.383920576016,
+     "main_minus_visible_total": 5386.70388377625,
+     "main_minus_visible_injected_part": 5334.179044774786,
+     "main_minus_visible_background_part": 52.35229669221917,
+     "injected_prior_risk": 5334.526924854245
+    },
+    "physical": {
+     "main": {
+      "total": 165451.36898385023,
+      "injected": 163408.73792216653,
+      "background": 2042.6310616836836
+     },
+     "blind": {
+      "total": 164994.9870901899,
+      "injected": 163408.73792216653,
+      "background": 1586.2491680233725
+     },
+     "visible": {
+      "total": 1692.811331614008,
+      "injected": 10.656365211179946,
+      "background": 1687.4416675371158
+     },
+     "blind_minus_visible_total": 163302.1757585759,
+     "main_minus_visible_total": 163758.55765223622,
+     "main_minus_visible_injected_part": 163398.08155695535,
+     "main_minus_visible_background_part": 355.1893941465678,
+     "injected_prior_risk": 163408.73792216653
+    }
+   }
+  ],
+  "500": [
+   {
+    "g_nm_per_m": 0,
+    "whole": {
+     "main": {
+      "total": 1969.4609760916755,
+      "injected": 0.0,
+      "background": 1969.4609760916755
+     },
+     "blind": {
+      "total": 1740.4821903846296,
+      "injected": 0.0,
+      "background": 1740.4821903846296
+     },
+     "visible": {
+      "total": 1740.4821903846296,
+      "injected": 0.0,
+      "background": 1740.4821903846296
+     },
+     "blind_minus_visible_total": 0.0,
+     "main_minus_visible_total": 228.97878570704597,
+     "main_minus_visible_injected_part": 0.0,
+     "main_minus_visible_background_part": 228.97878570704597,
+     "injected_prior_risk": 0.0
+    },
+    "physical": {
+     "main": {
+      "total": 6166.631436714082,
+      "injected": 0.0,
+      "background": 6166.631436714082
+     },
+     "blind": {
+      "total": 5043.5735141481855,
+      "injected": 0.0,
+      "background": 5043.5735141481855
+     },
+     "visible": {
+      "total": 5043.5735141481855,
+      "injected": 0.0,
+      "background": 5043.5735141481855
+     },
+     "blind_minus_visible_total": 0.0,
+     "main_minus_visible_total": 1123.0579225658967,
+     "main_minus_visible_injected_part": 0.0,
+     "main_minus_visible_background_part": 1123.0579225658967,
+     "injected_prior_risk": 0.0
+    }
+   },
+   {
+    "g_nm_per_m": 25,
+    "whole": {
+     "main": {
+      "total": 1969.550604563614,
+      "injected": 0.08962847193785779,
+      "background": 1969.4609760916755
+     },
+     "blind": {
+      "total": 1740.571818856568,
+      "injected": 0.08962847193785779,
+      "background": 1740.4821903846296
+     },
+     "visible": {
+      "total": 1748.8971953876553,
+      "injected": 0.07191547070112941,
+      "background": 1748.8604394376543
+     },
+     "blind_minus_visible_total": -8.325376531087386,
+     "main_minus_visible_total": 220.6534091759586,
+     "main_minus_visible_injected_part": 0.01771300123672838,
+     "main_minus_visible_background_part": 220.6005366540212,
+     "injected_prior_risk": 0.08962847193785779
+    },
+    "physical": {
+     "main": {
+      "total": 6167.182018957183,
+      "injected": 0.5505822431013578,
+      "background": 6166.631436714082
+     },
+     "blind": {
+      "total": 5044.124096391286,
+      "injected": 0.5505822431013578,
+      "background": 5043.5735141481855
+     },
+     "visible": {
+      "total": 5091.582814739242,
+      "injected": 0.4417723555498137,
+      "background": 5091.357025177482
+     },
+     "blind_minus_visible_total": -47.458718347956165,
+     "main_minus_visible_total": 1075.5992042179405,
+     "main_minus_visible_injected_part": 0.10880988755154414,
+     "main_minus_visible_background_part": 1075.2744115366004,
+     "injected_prior_risk": 0.5505822431013578
+    }
+   },
+   {
+    "g_nm_per_m": 50,
+    "whole": {
+     "main": {
+      "total": 1969.8194899794253,
+      "injected": 0.35851388775143117,
+      "background": 1969.4609760916755
+     },
+     "blind": {
+      "total": 1740.8407042723793,
+      "injected": 0.35851388775143117,
+      "background": 1740.4821903846296
+     },
+     "visible": {
+      "total": 1761.84140015704,
+      "injected": 0.1818180085849453,
+      "background": 1761.7511421542076
+     },
+     "blind_minus_visible_total": -21.000695884660672,
+     "main_minus_visible_total": 207.9780898223853,
+     "main_minus_visible_injected_part": 0.17669587916648588,
+     "main_minus_visible_background_part": 207.70983393746792,
+     "injected_prior_risk": 0.35851388775143117
+    },
+    "physical": {
+     "main": {
+      "total": 6168.833765686488,
+      "injected": 2.2023289724054314,
+      "background": 6166.631436714082
+     },
+     "blind": {
+      "total": 5045.775843120591,
+      "injected": 2.2023289724054314,
+      "background": 5043.5735141481855
+     },
+     "visible": {
+      "total": 5165.184241992749,
+      "injected": 1.1168969506958406,
+      "background": 5164.629792579706
+     },
+     "blind_minus_visible_total": -119.4083988721577,
+     "main_minus_visible_total": 1003.649523693739,
+     "main_minus_visible_injected_part": 1.0854320217095907,
+     "main_minus_visible_background_part": 1002.001644134376,
+     "injected_prior_risk": 2.2023289724054314
+    }
+   },
+   {
+    "g_nm_per_m": 100,
+    "whole": {
+     "main": {
+      "total": 1970.8950316426817,
+      "injected": 1.4340555510057247,
+      "background": 1969.4609760916755
+     },
+     "blind": {
+      "total": 1741.9162459356357,
+      "injected": 1.4340555510057247,
+      "background": 1740.4821903846296
+     },
+     "visible": {
+      "total": 1775.3403096465263,
+      "injected": 0.2967856762621275,
+      "background": 1775.1974936280403
+     },
+     "blind_minus_visible_total": -33.42406371089055,
+     "main_minus_visible_total": 195.55472199615542,
+     "main_minus_visible_injected_part": 1.1372698747435972,
+     "main_minus_visible_background_part": 194.26348246363523,
+     "injected_prior_risk": 1.4340555510057247
+    },
+    "physical": {
+     "main": {
+      "total": 6175.440752603705,
+      "injected": 8.809315889621725,
+      "background": 6166.631436714082
+     },
+     "blind": {
+      "total": 5052.382830037808,
+      "injected": 8.809315889621725,
+      "background": 5043.5735141481855
+     },
+     "visible": {
+      "total": 5241.580264522812,
+      "injected": 1.8231363296034901,
+      "background": 5240.702954421371
+     },
+     "blind_minus_visible_total": -189.19743448500412,
+     "main_minus_visible_total": 933.8604880808925,
+     "main_minus_visible_injected_part": 6.986179560018235,
+     "main_minus_visible_background_part": 925.9284822927111,
+     "injected_prior_risk": 8.809315889621725
+    }
+   },
+   {
+    "g_nm_per_m": 200,
+    "whole": {
+     "main": {
+      "total": 1975.1971982957002,
+      "injected": 5.736222204022899,
+      "background": 1969.4609760916755
+     },
+     "blind": {
+      "total": 1746.2184125886542,
+      "injected": 5.736222204022899,
+      "background": 1740.4821903846296
+     },
+     "visible": {
+      "total": 1781.9523602210083,
+      "injected": 0.353648158328812,
+      "background": 1781.7848090543648
+     },
+     "blind_minus_visible_total": -35.7339476323541,
+     "main_minus_visible_total": 193.24483807469187,
+     "main_minus_visible_injected_part": 5.382574045694087,
+     "main_minus_visible_background_part": 187.67616703731073,
+     "injected_prior_risk": 5.736222204022899
+    },
+    "physical": {
+     "main": {
+      "total": 6201.868700272569,
+      "injected": 35.2372635584869,
+      "background": 6166.631436714082
+     },
+     "blind": {
+      "total": 5078.8107777066725,
+      "injected": 35.2372635584869,
+      "background": 5043.5735141481855
+     },
+     "visible": {
+      "total": 5278.852534651131,
+      "injected": 2.172439092974173,
+      "background": 5277.823278041376
+     },
+     "blind_minus_visible_total": -200.04175694445803,
+     "main_minus_visible_total": 923.0161656214386,
+     "main_minus_visible_injected_part": 33.06482446551273,
+     "main_minus_visible_background_part": 888.8081586727058,
+     "injected_prior_risk": 35.2372635584869
+    }
+   },
+   {
+    "g_nm_per_m": 400,
+    "whole": {
+     "main": {
+      "total": 1992.405864907767,
+      "injected": 22.944888816091595,
+      "background": 1969.4609760916755
+     },
+     "blind": {
+      "total": 1763.427079200721,
+      "injected": 22.944888816091595,
+      "background": 1740.4821903846296
+     },
+     "visible": {
+      "total": 1784.0273306663694,
+      "injected": 0.3716022280200484,
+      "background": 1783.8521390892129
+     },
+     "blind_minus_visible_total": -20.600251465648398,
+     "main_minus_visible_total": 208.37853424139757,
+     "main_minus_visible_injected_part": 22.573286588071547,
+     "main_minus_visible_background_part": 185.60883700246268,
+     "injected_prior_risk": 22.944888816091595
+    },
+    "physical": {
+     "main": {
+      "total": 6307.58049094803,
+      "injected": 140.9490542339476,
+      "background": 6166.631436714082
+     },
+     "blind": {
+      "total": 5184.522568382134,
+      "injected": 140.9490542339476,
+      "background": 5043.5735141481855
+     },
+     "visible": {
+      "total": 5290.527807768824,
+      "injected": 2.282729849356258,
+      "background": 5289.451616582701
+     },
+     "blind_minus_visible_total": -106.00523938668994,
+     "main_minus_visible_total": 1017.0526831792067,
+     "main_minus_visible_injected_part": 138.66632438459135,
+     "main_minus_visible_background_part": 877.1798201313813,
+     "injected_prior_risk": 140.9490542339476
+    }
+   },
+   {
+    "g_nm_per_m": 800,
+    "whole": {
+     "main": {
+      "total": 2061.240531356041,
+      "injected": 91.77955526436638,
+      "background": 1969.4609760916755
+     },
+     "blind": {
+      "total": 1832.2617456489952,
+      "injected": 91.77955526436638,
+      "background": 1740.4821903846296
+     },
+     "visible": {
+      "total": 1784.5798000522009,
+      "injected": 0.3763925340662837,
+      "background": 1784.402583561392
+     },
+     "blind_minus_visible_total": 47.68194559679432,
+     "main_minus_visible_total": 276.6607313038403,
+     "main_minus_visible_injected_part": 91.4031627303001,
+     "main_minus_visible_background_part": 185.05839253028353,
+     "injected_prior_risk": 91.77955526436638
+    },
+    "physical": {
+     "main": {
+      "total": 6730.427653649875,
+      "injected": 563.7962169357904,
+      "background": 6166.631436714082
+     },
+     "blind": {
+      "total": 5607.369731083978,
+      "injected": 563.7962169357904,
+      "background": 5043.5735141481855
+     },
+     "visible": {
+      "total": 5293.634631738207,
+      "injected": 2.3121564075810284,
+      "background": 5292.546001630897
+     },
+     "blind_minus_visible_total": 313.73509934577123,
+     "main_minus_visible_total": 1436.793021911668,
+     "main_minus_visible_injected_part": 561.4840605282094,
+     "main_minus_visible_background_part": 874.0854350831851,
+     "injected_prior_risk": 563.7962169357904
+    }
+   },
+   {
+    "g_nm_per_m": 1600,
+    "whole": {
+     "main": {
+      "total": 2336.5791971491417,
+      "injected": 367.1182210574655,
+      "background": 1969.4609760916755
+     },
+     "blind": {
+      "total": 2107.6004114420957,
+      "injected": 367.1182210574655,
+      "background": 1740.4821903846296
+     },
+     "visible": {
+      "total": 1784.72017366625,
+      "injected": 0.3776103636499215,
+      "background": 1784.542443297276
+     },
+     "blind_minus_visible_total": 322.88023777584567,
+     "main_minus_visible_total": 551.8590234828916,
+     "main_minus_visible_injected_part": 366.7406106938156,
+     "main_minus_visible_background_part": 184.91853279439965,
+     "injected_prior_risk": 367.1182210574655
+    },
+    "physical": {
+     "main": {
+      "total": 8421.816304457245,
+      "injected": 2255.1848677431617,
+      "background": 6166.631436714082
+     },
+     "blind": {
+      "total": 7298.758381891348,
+      "injected": 2255.1848677431617,
+      "background": 5043.5735141481855
+     },
+     "visible": {
+      "total": 5294.423906747768,
+      "injected": 2.319637460524973,
+      "background": 5293.332119918199
+     },
+     "blind_minus_visible_total": 2004.3344751435798,
+     "main_minus_visible_total": 3127.3923977094764,
+     "main_minus_visible_injected_part": 2252.8652302826367,
+     "main_minus_visible_background_part": 873.299316795883,
+     "injected_prior_risk": 2255.1848677431617
+    }
+   },
+   {
+    "g_nm_per_m": 3200,
+    "whole": {
+     "main": {
+      "total": 3437.9338603215365,
+      "injected": 1468.472884229862,
+      "background": 1969.4609760916755
+     },
+     "blind": {
+      "total": 3208.9550746144905,
+      "injected": 1468.472884229862,
+      "background": 1740.4821903846296
+     },
+     "visible": {
+      "total": 1784.7554105740764,
+      "injected": 0.37791611028296757,
+      "background": 1784.5775512495293
+     },
+     "blind_minus_visible_total": 1424.199664040414,
+     "main_minus_visible_total": 1653.17844974746,
+     "main_minus_visible_injected_part": 1468.094968119579,
+     "main_minus_visible_background_part": 184.88342484214627,
+     "injected_prior_risk": 1468.472884229862
+    },
+    "physical": {
+     "main": {
+      "total": 15187.370907686733,
+      "injected": 9020.739470972647,
+      "background": 6166.631436714082
+     },
+     "blind": {
+      "total": 14064.312985120836,
+      "injected": 9020.739470972647,
+      "background": 5043.5735141481855
+     },
+     "visible": {
+      "total": 5294.6220247822675,
+      "injected": 2.321515643465318,
+      "background": 5293.529445786457
+     },
+     "blind_minus_visible_total": 8769.690960338568,
+     "main_minus_visible_total": 9892.748882904465,
+     "main_minus_visible_injected_part": 9018.417955329181,
+     "main_minus_visible_background_part": 873.1019909276256,
+     "injected_prior_risk": 9020.739470972647
+    }
+   },
+   {
+    "g_nm_per_m": 6400,
+    "whole": {
+     "main": {
+      "total": 7843.352513011123,
+      "injected": 5873.891536919448,
+      "background": 1969.4609760916755
+     },
+     "blind": {
+      "total": 7614.373727304077,
+      "injected": 5873.891536919448,
+      "background": 1740.4821903846296
+     },
+     "visible": {
+      "total": 1784.7642288094648,
+      "injected": 0.37799262788848864,
+      "background": 1784.5863372155254
+     },
+     "blind_minus_visible_total": 5829.609498494612,
+     "main_minus_visible_total": 6058.588284201658,
+     "main_minus_visible_injected_part": 5873.51354429156,
+     "main_minus_visible_background_part": 184.87463887615013,
+     "injected_prior_risk": 5873.891536919448
+    },
+    "physical": {
+     "main": {
+      "total": 42249.589320604675,
+      "injected": 36082.95788389059,
+      "background": 6166.631436714082
+     },
+     "blind": {
+      "total": 41126.53139803878,
+      "injected": 36082.95788389059,
+      "background": 5043.5735141481855
+     },
+     "visible": {
+      "total": 5294.671604463219,
+      "injected": 2.3219856864452595,
+      "background": 5293.578827238485
+     },
+     "blind_minus_visible_total": 35831.85979357556,
+     "main_minus_visible_total": 36954.917716141455,
+     "main_minus_visible_injected_part": 36080.63589820414,
+     "main_minus_visible_background_part": 873.0526094755969,
+     "injected_prior_risk": 36082.95788389059
+    }
+   }
+  ]
+ },
+ "seconds": 12.397074937820435
+}

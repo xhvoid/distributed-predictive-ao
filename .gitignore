@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+# Extracted IGRA sounding file (81 MB); unzip CIM00085442-data.txt.zip to recreate it.
+reviews/evidence/coherence-scaling/data-igra/CIM00085442-data.txt

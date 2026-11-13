@@ -1,0 +1,62 @@
+{
+  "purpose": "Copies of the five PDFs as they stood before regeneration on 2026-11-13. They predate the round-1 and round-2 wording edits.",
+  "files": {
+    "output/pdf/project-overview.pdf": {
+      "sha256": "68daebd81416174ed382fd447b54e042b441580f357fb72db05d61b97e461d59",
+      "bytes": 572428,
+      "modified": "2026-11-13T09:59:36",
+      "matches_adjudication_input_hash": true
+    },
+    "output/pdf/distributed-predictive-ao-architecture.pdf": {
+      "sha256": "95c36f707544ac4f7eb23f5bc52ccd2f85aae794b928ea92c17693f6172b3150",
+      "bytes": 453753,
+      "modified": "2026-11-13T09:59:37",
+      "matches_adjudication_input_hash": true
+    },
+    "output/pdf/simulation-roadmap.pdf": {
+      "sha256": "c3034cb203bcb2a9764bac10304c220a22d2c3545bb1eb9d4929848c0f784d05",
+      "bytes": 314037,
+      "modified": "2026-11-13T09:59:36",
+      "matches_adjudication_input_hash": true
+    },
+    "output/pdf/p0-inflow-intervention.pdf": {
+      "sha256": "f189de05c676db0c8b131f59d6cd3ca34a1fe65551aef7fed54f909646ef793d",
+      "bytes": 173345,
+      "modified": "2026-11-13T10:00:35",
+      "matches_adjudication_input_hash": true
+    },
+    "output/pdf/array-site-literature-index.pdf": {
+      "sha256": "11177253b220473b0d23dd62c9c81fa4558fecbbde8b4c81a4586c8da204d5d4",
+      "bytes": 122949,
+      "modified": "2026-11-13T00:35:55",
+      "matches_adjudication_input_hash": true
+    }
+  },
+  "replaced_by": {
+    "output/pdf/project-overview.pdf": {
+      "sha256": "9143da1b457f8f7184b0772423c2ada828b3dd0102f6d6542a0f6d5b5b5fd720",
+      "bytes": 625425,
+      "generator": "reviews/evidence/v5/render_pdfs.py (mistune 3.2.0, Google Chrome 157 headless, pypdf 6.14.0)"
+    },
+    "output/pdf/distributed-predictive-ao-architecture.pdf": {
+      "sha256": "0529e94841684aaef80e373565a2b30ef4248b7cd0c88442d605d731c8b1a778",
+      "bytes": 1018448,
+      "generator": "reviews/evidence/v5/render_pdfs.py (mistune 3.2.0, Google Chrome 157 headless, pypdf 6.14.0)"
+    },
+    "output/pdf/simulation-roadmap.pdf": {
+      "sha256": "2d119c212902f8239211d175697f925ddfa399b3f05b6dd5affb9a9caebf88a9",
+      "bytes": 462837,
+      "generator": "reviews/evidence/v5/render_pdfs.py (mistune 3.2.0, Google Chrome 157 headless, pypdf 6.14.0)"
+    },
+    "output/pdf/p0-inflow-intervention.pdf": {
+      "sha256": "2800eb97403f704c8198f3c46ab57cd813fb0b0832c7dfaee3d8b108959818ab",
+      "bytes": 368656,
+      "generator": "reviews/evidence/v5/render_pdfs.py (mistune 3.2.0, Google Chrome 157 headless, pypdf 6.14.0)"
+    },
+    "output/pdf/array-site-literature-index.pdf": {
+      "sha256": "56b100c96833bd12fe4706e9b31c19000c907e1ad0073ea339f0b15040c9bb06",
+      "bytes": 287085,
+      "generator": "reviews/evidence/v5/render_pdfs.py (mistune 3.2.0, Google Chrome 157 headless, pypdf 6.14.0)"
+    }
+  }
+}

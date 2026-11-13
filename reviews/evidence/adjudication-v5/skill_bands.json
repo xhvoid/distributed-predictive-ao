@@ -1,0 +1,240 @@
+{
+  "calculation": "4000 paired episode bootstrap resamples, fixed bootstrap SE. One-sided max over 20 skill endpoints; two-sided max absolute over 30 skill and incremental endpoints. Ratios of means. Known zero training-mean reference in P0.",
+  "number_of_episodes": 256,
+  "seed": 1304,
+  "max_rmse_difference_from_archive_nm": 1.4210854715202004e-14,
+  "one_sided_critical_20": 2.240223759143247,
+  "two_sided_critical_30": 2.8144358911326592,
+  "metrics": {
+    "10/whole/main_vs_reference": {
+      "point": 0.9328621255723807,
+      "joint_two_sided_95": [
+        0.9297362744716663,
+        0.9359879766730951
+      ],
+      "simultaneous_one_sided_lower_95": 0.9303740227431682
+    },
+    "10/whole/narrow_vs_reference": {
+      "point": 0.9351747132687999,
+      "joint_two_sided_95": [
+        0.9321754642222255,
+        0.9381739623153742
+      ],
+      "simultaneous_one_sided_lower_95": 0.9327873826513596
+    },
+    "10/whole/narrow_vs_main": {
+      "point": 0.03444535169060725,
+      "joint_two_sided_95": [
+        0.028202716372413117,
+        0.040687987008801385
+      ]
+    },
+    "10/incoming/main_vs_reference": {
+      "point": 0.9121911167895141,
+      "joint_two_sided_95": [
+        0.9039682101513358,
+        0.9204140234276925
+      ],
+      "simultaneous_one_sided_lower_95": 0.9056458794728275
+    },
+    "10/incoming/narrow_vs_reference": {
+      "point": 0.9276746251114021,
+      "joint_two_sided_95": [
+        0.9207931332282191,
+        0.9345561169945851
+      ],
+      "simultaneous_one_sided_lower_95": 0.9221971219060071
+    },
+    "10/incoming/narrow_vs_main": {
+      "point": 0.17633191262406211,
+      "joint_two_sided_95": [
+        0.14963028494358274,
+        0.2030335403045415
+      ]
+    },
+    "50/whole/main_vs_reference": {
+      "point": 0.9321758711717122,
+      "joint_two_sided_95": [
+        0.9290316020850881,
+        0.9353201402583363
+      ],
+      "simultaneous_one_sided_lower_95": 0.9296731080655466
+    },
+    "50/whole/narrow_vs_reference": {
+      "point": 0.9347505734656889,
+      "joint_two_sided_95": [
+        0.9317383144305778,
+        0.9377628325008001
+      ],
+      "simultaneous_one_sided_lower_95": 0.9323528872080588
+    },
+    "50/whole/narrow_vs_main": {
+      "point": 0.03796145027524345,
+      "joint_two_sided_95": [
+        0.031634803759482875,
+        0.04428809679100402
+      ]
+    },
+    "50/incoming/main_vs_reference": {
+      "point": 0.9006856948888422,
+      "joint_two_sided_95": [
+        0.8914865345130161,
+        0.9098848552646683
+      ],
+      "simultaneous_one_sided_lower_95": 0.8933633829104367
+    },
+    "50/incoming/narrow_vs_reference": {
+      "point": 0.9206038481084705,
+      "joint_two_sided_95": [
+        0.9131492277082679,
+        0.9280584685086731
+      ],
+      "simultaneous_one_sided_lower_95": 0.914670148290136
+    },
+    "50/incoming/narrow_vs_main": {
+      "point": 0.20055673950832031,
+      "joint_two_sided_95": [
+        0.1718014274999691,
+        0.22931205151667153
+      ]
+    },
+    "100/whole/main_vs_reference": {
+      "point": 0.9308202807419975,
+      "joint_two_sided_95": [
+        0.9276344481241448,
+        0.9340061133598503
+      ],
+      "simultaneous_one_sided_lower_95": 0.9282844340575328
+    },
+    "100/whole/narrow_vs_reference": {
+      "point": 0.9339697510116886,
+      "joint_two_sided_95": [
+        0.9309291101935467,
+        0.9370103918298304
+      ],
+      "simultaneous_one_sided_lower_95": 0.9315494735325378
+    },
+    "100/whole/narrow_vs_main": {
+      "point": 0.04552591862862654,
+      "joint_two_sided_95": [
+        0.03892166890404898,
+        0.052130168353204095
+      ]
+    },
+    "100/incoming/main_vs_reference": {
+      "point": 0.882387507833019,
+      "joint_two_sided_95": [
+        0.8716019969644744,
+        0.8931730187015636
+      ],
+      "simultaneous_one_sided_lower_95": 0.8738024987452876
+    },
+    "100/incoming/narrow_vs_reference": {
+      "point": 0.909543081374615,
+      "joint_two_sided_95": [
+        0.9011635441465301,
+        0.9179226186027
+      ],
+      "simultaneous_one_sided_lower_95": 0.902873169848783
+    },
+    "100/incoming/narrow_vs_main": {
+      "point": 0.23089021447689162,
+      "joint_two_sided_95": [
+        0.20040430344759344,
+        0.2613761255061898
+      ]
+    },
+    "250/whole/main_vs_reference": {
+      "point": 0.9212153075948876,
+      "joint_two_sided_95": [
+        0.9176275443252642,
+        0.924803070864511
+      ],
+      "simultaneous_one_sided_lower_95": 0.9183595337099272
+    },
+    "250/whole/narrow_vs_reference": {
+      "point": 0.9280047577833337,
+      "joint_two_sided_95": [
+        0.9247031560029022,
+        0.9313063595637652
+      ],
+      "simultaneous_one_sided_lower_95": 0.9253767616100844
+    },
+    "250/whole/narrow_vs_main": {
+      "point": 0.08617727608219461,
+      "joint_two_sided_95": [
+        0.07593173875537632,
+        0.0964228134090129
+      ]
+    },
+    "250/incoming/main_vs_reference": {
+      "point": 0.8038758279297001,
+      "joint_two_sided_95": [
+        0.7860684513096414,
+        0.8216832045497588
+      ],
+      "simultaneous_one_sided_lower_95": 0.7897015813895835
+    },
+    "250/incoming/narrow_vs_reference": {
+      "point": 0.8568190471482889,
+      "joint_two_sided_95": [
+        0.8438471697859476,
+        0.8697909245106302
+      ],
+      "simultaneous_one_sided_lower_95": 0.8464937425430686
+    },
+    "250/incoming/narrow_vs_main": {
+      "point": 0.2699474453338242,
+      "joint_two_sided_95": [
+        0.23695564625461163,
+        0.30293924441303677
+      ]
+    },
+    "500/whole/main_vs_reference": {
+      "point": 0.8824571064455917,
+      "joint_two_sided_95": [
+        0.8765115935250988,
+        0.8884026193660847
+      ],
+      "simultaneous_one_sided_lower_95": 0.8777246201428317
+    },
+    "500/whole/narrow_vs_reference": {
+      "point": 0.896901769688558,
+      "joint_two_sided_95": [
+        0.8919699004601709,
+        0.901833638916945
+      ],
+      "simultaneous_one_sided_lower_95": 0.8929761195583736
+    },
+    "500/whole/narrow_vs_main": {
+      "point": 0.12288844358149142,
+      "joint_two_sided_95": [
+        0.10288254917778356,
+        0.1428943379851993
+      ]
+    },
+    "500/incoming/main_vs_reference": {
+      "point": 0.6419917902322496,
+      "joint_two_sided_95": [
+        0.6110907321448276,
+        0.6728928483196717
+      ],
+      "simultaneous_one_sided_lower_95": 0.6173952859280606
+    },
+    "500/incoming/narrow_vs_reference": {
+      "point": 0.7133708091285644,
+      "joint_two_sided_95": [
+        0.6882294860195627,
+        0.7385121322375662
+      ],
+      "simultaneous_one_sided_lower_95": 0.6933589163217199
+    },
+    "500/incoming/narrow_vs_main": {
+      "point": 0.19937816214499726,
+      "joint_two_sided_95": [
+        0.1642582676076349,
+        0.23449805668235962
+      ]
+    }
+  }
+}

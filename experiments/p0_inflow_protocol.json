@@ -1,0 +1,48 @@
+{
+  "experiment": "P0 paired same-geometry inflow response",
+  "date": "2026-11-13",
+  "background_profile": "fixed_sector_pilot.json",
+  "layout": "narrow",
+  "independent_test_episodes": 1024,
+  "seeds": {"background": 241101, "injection": 241102, "main_noise": 241103, "helper_noise": 241104},
+  "bootstrap_draws": 6000,
+  "bootstrap_seed": 241105,
+  "leads_ms": [10, 50, 100, 250, 500],
+  "regions": ["whole", "physical", "valid"],
+  "primary": {"lead_ms": 500, "region": "physical"},
+  "injection": {
+    "centres": "eight resolved narrow-sector centres at issue",
+    "velocity": "same frozen ground wind as background",
+    "basis": "east and north linear local OPD tilt multiplied by radial C1 taper",
+    "distribution": "16 independent standard-normal amplitudes, constant in comoving coordinates throughout each episode",
+    "rms_gradient_nm_per_m": 100.0,
+    "core_radius_m": 0.27,
+    "support_radius_m": 0.45
+  },
+  "comparison": {
+    "blind": "All ordinary slope signals and photon-model noise; incoming mark response removed only from helper likelihood",
+    "visible": "Same background and noise; actual aperture- and shutter-averaged mark gradients added to the same helper rows",
+    "main": "Identical injected truth and main history; reference for the total helper gain",
+    "fit": "Population LMMSE recomputed under the matching likelihood for each arm",
+    "risk": "Expected region mean squared summed-OPD residual after one piston removal over the whole geometric science pupil",
+    "local_diagnostic": "Score injected component alone for each arm, keeping the whole-pupil reference",
+    "contrast_nm2": "MSE_blind - MSE_visible",
+    "contrast_percent": "100 * (MSE_blind - MSE_visible) / MSE_blind",
+    "fraction_of_array_gain_percent": "100 * (MSE_blind - MSE_visible) / (MSE_main - MSE_visible)",
+    "uncertainty": "Paired episode resampling. Pointwise 95% arm RMSE intervals. Two-sided 95% simultaneous studentized max-t intervals across the 15 primary absolute contrasts. Signed fractions only when the paired total gain is separated above zero.",
+    "decision": "Positive simultaneous lower contrast bound at the specified lead and region to attribute a benefit to sensing this injected population; negative upper bound denotes a net penalty."
+  },
+  "checks": {
+    "zero_amplitude": "The two likelihoods, data and predictions coincide",
+    "population_risk": "Independent of finite episode draws. Compare exact covariance-based risks and signed contrasts",
+    "quadrature": "Compare increasing spatial integration orders for area, injection energy and risk. Use the finest feasible resolution after convergence checks",
+    "geometry": "Report entry of compact support relative to target pupil, including pre-contact leads",
+    "secondary_500ms_population_only": [
+      {"label": "half_gradient", "rms_gradient_nm_per_m": 50},
+      {"label": "double_gradient", "rms_gradient_nm_per_m": 200},
+      {"label": "smaller_patch", "core_radius_m": 0.18, "support_radius_m": 0.32},
+      {"label": "centre_near_station_only", "active_slots": [3]},
+      {"label": "sector_edge_station_only", "active_slots": [0]}
+    ]
+  }
+}

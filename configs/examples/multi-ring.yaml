@@ -1,0 +1,110 @@
+# Design example for schema 3. Synthetic instrument, site solids and sky.
+# Ring azimuth is counterclockwise from east. Sky azimuth is east of north.
+schema_version: "3.0"
+id: MR_example
+main_telescope:
+  preset: ELT_scale
+  aperture_m: 39.0
+  pupil_center_height_m: 12.0
+  central_obscuration_diameter_ratio: 0.25
+  spiders: {type: cross, width_m: 0.15}
+  pupil_sampling: {diameter_intervals: 480}
+  wfs: {type: shack_hartmann, lenslets_across: 60, min_fill_fraction: 0.35}
+  dm: {layout: square, actuators_across: 61, influence: gaussian, sigma_pitch: 0.35}
+  science_wavelength_m: 0.00000165
+  loop: {frequency_hz: 1000, exposure_ms: 1, readout_ms: 0.3, compute_ms: 0.4, dm_response_ms: 0.3}
+site:
+  preset: ELT_envelope_proxy
+  coordinates: east_north_up_m
+  enclosure: {shape: opaque_cylinder, diameter_m: 93, height_m: 80}
+  auxiliary_building: {shape: opaque_cylinder, diameter_m: 117, height_m: 8}
+  opaque_proxy_ray_scope: auxiliary_only
+  main_opening: assumed_clear_in_this_fixture
+  terrain: flat
+  pad_clearance_m: 2
+  # 8 m building height is a synthetic fixture parameter.
+sky:
+  epoch: synthetic_static
+  science_direction: {az_deg: 180, el_deg: 80}
+  guide_stars:
+    - {id: g0, az_deg: 180, el_deg: 80, magnitude_ab: 9.5}
+    - {id: g1, az_deg: 182, el_deg: 80, magnitude_ab: 10.5}
+    - {id: g2, az_deg: 180, el_deg: 79.7, magnitude_ab: 11.0}
+auxiliary_array:
+  enabled: true
+  layout: circumferential
+  defaults:
+    enabled: true
+    height_m: 3
+    aperture_m: 0.5
+    pupil: {central_obscuration_diameter_ratio: 0, spiders: none}
+    wfs: {type: shack_hartmann, lenslet_policy: target_pitch, target_pitch_m: 0.16, intervals_per_lenslet: 8, min_fill_fraction: 0.35}
+    detector: {read_noise_e_rms: 1, quantum_efficiency: 0.75, pixels_per_lenslet_side: 8}
+    optics: {throughput_excluding_qe: 0.55, band_nm: [550, 750]}
+    clock: {frequency_hz: 500, exposure_ms: 2, readout_ms: 0.3}
+    guide_star_id: g0
+  rings:
+    - id: inner
+      enabled: true
+      radius_m: 80
+      telescope_count: 4
+      angular_offset_deg: 0
+      spacing: uniform
+      height_m: 3
+      aperture_m: 0.5
+    - id: middle
+      enabled: true
+      radius_m: 110
+      telescope_count: 6
+      angular_offset_deg: 15
+      spacing: custom
+      relative_azimuths_deg: [0, 48, 119, 181, 237, 306]
+      height_m: 4
+      aperture_m: 0.8
+      overrides:
+        - slot: 2
+          radius_m: 112
+          azimuth_deg: 140
+          height_m: 6
+          aperture_m: 0.3
+          wfs: {lenslet_policy: fixed_count, lenslets_across: 3}
+          detector: {read_noise_e_rms: 1.4}
+          optics: {throughput_excluding_qe: 0.6}
+          clock: {frequency_hz: 250, exposure_ms: 4}
+          guide_star_id: g1
+    - id: outer
+      enabled: true
+      radius_m: 140
+      telescope_count: 8
+      angular_offset_deg: 10
+      spacing: uniform
+      height_m: 5
+      aperture_m: 1.0
+      overrides:
+        - {slot: 7, enabled: false}
+# The atmosphere, dome_wake and study blocks below document proposed simulations; no current executable reads them.
+# src/dpao/layout.py's generator reads auxiliary_array, site and sky; its command-line wrapper also reads id and,
+# if present, initial_environment_estimate. The P0 drivers use their own JSON profiles.
+atmosphere:
+  layers:
+    - {id: low, height_m: 100, strength_fraction: 0.65, wind_enu_xy_mps: [0, 10], evolution: frozen}
+    - {id: high, height_m: 10000, strength_fraction: 0.35, wind_enu_xy_mps: [20, 0], evolution: frozen}
+  r0_m_at_500nm: 0.13
+  outer_scale_m: 25
+dome_wake:
+  enabled: true
+  model: phenomenological
+  ground_wind_enu_xy_mps: [8, 0]
+  delta_temperature_K: 1
+  length_m: 100
+  lateral_half_width_at_origin_m: 15
+  lateral_spread_m_per_m: 0.15
+  vertical_extent_m: 30
+  cn2_peak_m_neg_2_over_3: 1.0e-14
+  decorrelation_s: 0.15
+  outer_scale_m: 5
+study:
+  leads_ms: [10, 50, 100, 250, 500]
+  selection: visible_first
+  on_missing: condition_on_available
+  on_no_external: main_only

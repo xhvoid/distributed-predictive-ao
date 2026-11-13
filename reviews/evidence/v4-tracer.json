@@ -1,0 +1,28 @@
+{
+  "scope": "Noise-free signed witness, raw atmospheric OPD. Independent of the Gaussian pilot prior.",
+  "sensor_id": "ring/3",
+  "helper_xy_m": [
+    -0.9062695730804051,
+    -20.179659944134553
+  ],
+  "centre_enters_pupil_after_s": 0.07007309319709557,
+  "support_first_contact_s": 0.025025514968801586,
+  "target_xy_m_500ms": [
+    -0.9062695730804051,
+    -15.179659944134553
+  ],
+  "fresh_upwind_slopes_nm_per_m": [
+    100.00000000000006,
+    0.0
+  ],
+  "max_abs_main_history_slope_nm_per_m": 0.0,
+  "max_abs_control_slopes_nm_per_m": {
+    "in_pupil": 0.0,
+    "ground_null": 0.0
+  },
+  "target_opd_nm_at_east_offsets_minus_plus_0p1m": [
+    -10.000000000000009,
+    9.999999999999998
+  ],
+  "reverse_transport_target_absent": true
+}

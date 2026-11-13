@@ -1,0 +1,4 @@
+helper rows touched by marks, by exposure age: {0: 16, 0.05: 16, 0.5: 0, 2.999: 0}
+blind 1262.62  main-only 1528.34  blind minus touched helper rows 1495.15
+blind - (blind without touched rows) = -232.54 nm^2  (compare g=6400 sweep value -72.51)
+rank(J) = 16; blind - (blind with range(J) projected out) = -72.52 nm^2 (sweep at g=6400: -72.51)

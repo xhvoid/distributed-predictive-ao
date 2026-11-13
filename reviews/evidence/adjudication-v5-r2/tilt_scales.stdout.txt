@@ -1,0 +1,29 @@
+Share of one-axis G-tilt variance from spatial periods longer than P
+  L0 = 25 m
+    D=0.5 m: >1 m 0.88  >2 m 0.63  >5 m 0.31  >10 m 0.13   median period  2.85 m
+    D=1.0 m: >1 m 0.99  >2 m 0.86  >5 m 0.46  >10 m 0.20   median period  4.59 m
+    D=2.0 m: >1 m 1.00  >2 m 0.99  >5 m 0.70  >10 m 0.33   median period  7.22 m
+    D=4.0 m: >1 m 1.00  >2 m 1.00  >5 m 0.95  >10 m 0.58   median period 11.20 m
+  L0 = 50 m
+    D=0.5 m: >1 m 0.90  >2 m 0.68  >5 m 0.39  >10 m 0.22   median period  3.44 m
+    D=1.0 m: >1 m 0.99  >2 m 0.88  >5 m 0.55  >10 m 0.31   median period  5.70 m
+    D=2.0 m: >1 m 1.00  >2 m 0.99  >5 m 0.77  >10 m 0.46   median period  9.18 m
+    D=4.0 m: >1 m 1.00  >2 m 1.00  >5 m 0.97  >10 m 0.70   median period 14.43 m
+  L0 = 10000 m
+    D=0.5 m: >1 m 0.93  >2 m 0.77  >5 m 0.56  >10 m 0.44   median period  6.93 m
+    D=1.0 m: >1 m 1.00  >2 m 0.93  >5 m 0.71  >10 m 0.56   median period 13.29 m
+    D=2.0 m: >1 m 1.00  >2 m 1.00  >5 m 0.88  >10 m 0.71   median period 25.25 m
+    D=4.0 m: >1 m 1.00  >2 m 1.00  >5 m 0.99  >10 m 0.87   median period 47.36 m
+
+Correlation of tilt between two equal apertures, offset s perpendicular to the wind (wind along x)
+  columns: along-wind tilt, cross-wind tilt, mean of both
+  L0=25 D=0.5:  s= 0.5: 0.71/0.35/0.53  s= 1.0: 0.45/0.11/0.28  s= 2.3: 0.21/-0.03/0.09  s= 3.4: 0.13/-0.06/0.03  s= 5.7: 0.05/-0.05/-0.00  s=11.5: 0.01/-0.02/-0.01
+  L0=25 D=2.0:  s= 0.5: 0.95/0.86/0.91  s= 1.0: 0.84/0.58/0.71  s= 2.3: 0.50/-0.00/0.25  s= 3.4: 0.31/-0.12/0.10  s= 5.7: 0.13/-0.13/-0.00  s=11.5: 0.02/-0.05/-0.02
+  L0=10000 D=0.5:  s= 0.5: 0.81/0.59/0.70  s= 1.0: 0.65/0.43/0.54  s= 2.3: 0.48/0.31/0.39  s= 3.4: 0.42/0.26/0.34  s= 5.7: 0.34/0.21/0.28  s=11.5: 0.26/0.15/0.21
+  L0=10000 D=2.0:  s= 0.5: 0.98/0.94/0.96  s= 1.0: 0.93/0.82/0.87  s= 2.3: 0.77/0.53/0.65  s= 3.4: 0.68/0.44/0.56  s= 5.7: 0.56/0.35/0.45  s=11.5: 0.43/0.25/0.34
+
+Lateral miss at 65 m for a wind-direction error of 2, 3, 5, 10 deg: [np.float64(2.3), np.float64(3.4), np.float64(5.7), np.float64(11.5)] m
+Minimum separable height h_min = D / dtheta (m):
+  D=0.5: 5' -> 344  10' -> 172  15' -> 115  30' -> 57
+  D=1.0: 5' -> 688  10' -> 344  15' -> 229  30' -> 115
+  D=2.0: 5' -> 1375  10' -> 688  15' -> 458  30' -> 229

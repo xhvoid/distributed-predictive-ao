@@ -1,0 +1,110 @@
+{
+ "10": {
+  "reference_prior_mse_nm2": {
+   "whole": 16520.28255352968,
+   "physical": 17554.518688076358
+  },
+  "main8": {
+   "whole": {
+    "skill_main_only": 0.9320952202305965,
+    "skill_narrow_up": 0.9347858016182361
+   },
+   "physical": {
+    "skill_main_only": 0.9129372944498454,
+    "skill_narrow_up": 0.9280745856784081
+   }
+  },
+  "main16": {
+   "whole": {
+    "skill_main_only": 0.9892191588020723,
+    "skill_narrow_up": 0.9893874861016729
+   },
+   "physical": {
+    "skill_main_only": 0.9737271845297985,
+    "skill_narrow_up": 0.9758239492600362
+   }
+  },
+  "main32": {
+   "whole": {
+    "skill_main_only": 0.9934332495891814,
+    "skill_narrow_up": 0.9934582105769596
+   },
+   "physical": {
+    "skill_main_only": 0.981168853677329,
+    "skill_narrow_up": 0.982016507182297
+   }
+  }
+ },
+ "100": {
+  "reference_prior_mse_nm2": {
+   "whole": 16526.26671159113,
+   "physical": 17550.662280750486
+  },
+  "main8": {
+   "whole": {
+    "skill_main_only": 0.9300879562617601,
+    "skill_narrow_up": 0.9336168817122569
+   },
+   "physical": {
+    "skill_main_only": 0.8836151577069524,
+    "skill_narrow_up": 0.9096188427166555
+   }
+  },
+  "main16": {
+   "whole": {
+    "skill_main_only": 0.9882185487808258,
+    "skill_narrow_up": 0.988577559249328
+   },
+   "physical": {
+    "skill_main_only": 0.9588892223895373,
+    "skill_narrow_up": 0.96460736080195
+   }
+  },
+  "main32": {
+   "whole": {
+    "skill_main_only": 0.9927210525633224,
+    "skill_narrow_up": 0.9928511911687417
+   },
+   "physical": {
+    "skill_main_only": 0.9711237101412699,
+    "skill_narrow_up": 0.974238787273888
+   }
+  }
+ },
+ "500": {
+  "reference_prior_mse_nm2": {
+   "whole": 16520.874988868272,
+   "physical": 17069.237700213685
+  },
+  "main8": {
+   "whole": {
+    "skill_main_only": 0.8807895479253555,
+    "skill_narrow_up": 0.8946495151402475
+   },
+   "physical": {
+    "skill_main_only": 0.6387283635614915,
+    "skill_narrow_up": 0.7045226270365286
+   }
+  },
+  "main16": {
+   "whole": {
+    "skill_main_only": 0.943178492601592,
+    "skill_narrow_up": 0.9504656458793899
+   },
+   "physical": {
+    "skill_main_only": 0.7196482267367708,
+    "skill_narrow_up": 0.7610088718346537
+   }
+  },
+  "main32": {
+   "whole": {
+    "skill_main_only": 0.9516525984061792,
+    "skill_narrow_up": 0.9576438617721738
+   },
+   "physical": {
+    "skill_main_only": 0.7482725132162624,
+    "skill_narrow_up": 0.7828967580905247
+   }
+  }
+ }
+}

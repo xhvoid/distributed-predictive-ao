@@ -1,0 +1,2101 @@
+{
+  "versions": {
+    "python": "3.14.3",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "executable": "/Users/xuhan/Documents/ao-scao-off-axis-candidate/.venv/bin/python",
+    "optics_donor": "/Users/xuhan/Documents/ao-scao-off-axis-candidate",
+    "donor_commit": "556c3273cc5206e9759ad4b43a2f068912163da2"
+  },
+  "source_sha256": {
+    "experiments/fixed_sector_pilot.json": "1397f7e9d89e4a4c1504c4c1d56c5fe6864ded5b3a1fb7114223795b9ee174d5",
+    "experiments/fixed_sector_pilot.py": "75fba00138ccbc928dc3a7b362d1c9b83ce30d07dbe3b55210b0e811d2318eba",
+    "reviews/evidence/adjudication-v5/coherence_check.py": "b324a5812cd305f3083217d01a3fe5bef4f918ec179852b03d3cc3c79aa63815"
+  },
+  "random_draws": 0,
+  "native_threads": 1,
+  "quadrature_panels": 16,
+  "horizon_ages_s": [
+    0,
+    0.05,
+    0.5,
+    2.999
+  ],
+  "sector_sensitivity_ages_s": [
+    0,
+    0.05,
+    0.5,
+    1,
+    2,
+    2.999,
+    3.6,
+    3.8,
+    4,
+    4.2
+  ],
+  "sector_sensitivity_tc_order": "2 m pitch, 5 m pitch; independent OU coefficients per component",
+  "spatial_basis": "project centered cubic cardinal splines, independent unit-normal coefficients; fixed knot phase",
+  "clock": "Rows shutter-average transport (project two-node rule); OU factors evaluated at exposure end",
+  "reference": "Zero forecast, global piston removed before restricting to the region, population limit",
+  "limitation": "Deterministic threshold roots and grid prefixes use population skills, no joint lower confidence bands.",
+  "500ms_sector_sensitivity": {
+    "20.2m": {
+      "inf,inf": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.8876386929154348,
+          "augmented_skill": 0.9032574650462327,
+          "gain_over_main_percent": 13.900489889320092
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.6399635272802011,
+          "augmented_skill": 0.705683904333332,
+          "gain_over_main_percent": 18.253810942170368
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": 0.010141484491278163,
+          "physical_entry": 0.004435812228042124
+        }
+      },
+      "10,10": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.7931347781165311,
+          "augmented_skill": 0.8069300162120422,
+          "gain_over_main_percent": 6.668708239068913
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.5754750635282693,
+          "augmented_skill": 0.6352476646775211,
+          "gain_over_main_percent": 14.079879887864301
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": 0.007928792051043132,
+          "physical_entry": 0.0037457781456726735
+        }
+      },
+      "4,4": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.6786086016390871,
+          "augmented_skill": 0.6898037363877688,
+          "gain_over_main_percent": 3.4833336566493815
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.493461713328038,
+          "augmented_skill": 0.5449372103322967,
+          "gain_over_main_percent": 10.162212483968576
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": 0.004170252737982771,
+          "physical_entry": 0.0029278161457426677
+        }
+      },
+      "2,2": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.5259021720494916,
+          "augmented_skill": 0.5341110450120811,
+          "gain_over_main_percent": 1.7314723836799217
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.383063019965775,
+          "augmented_skill": 0.4230439456347783,
+          "gain_over_main_percent": 6.4805526273988905
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": 0.001872797897072731,
+          "physical_entry": 0.002002806230186671
+        }
+      },
+      "1,1": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.31746021737778085,
+          "augmented_skill": 0.32216258438649986,
+          "gain_over_main_percent": 0.6889513444407862
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.23160201162090369,
+          "augmented_skill": 0.25566379702927605,
+          "gain_over_main_percent": 3.131422228099497
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": 0.0006453938051002028,
+          "physical_entry": 0.0010277769573150408
+        }
+      },
+      "0.5,0.5": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.11629547063830778,
+          "augmented_skill": 0.11794759488791125,
+          "gain_over_main_percent": 0.1869543715925965
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.08496387320222096,
+          "augmented_skill": 0.09368727270344912,
+          "gain_over_main_percent": 0.9533393541254153
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": 0.00015322018528843295,
+          "physical_entry": 0.0003242875100609721
+        }
+      },
+      "0.25,0.25": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.015684124673178486,
+          "augmented_skill": 0.015899623741466622,
+          "gain_over_main_percent": 0.02189328382177983
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.011472747497735556,
+          "augmented_skill": 0.012626466431370107,
+          "gain_over_main_percent": 0.11671088791069087
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": 1.6357649594806595e-05,
+          "physical_entry": 4.001379755377843e-05
+        }
+      },
+      "0.5,2": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.45635312684463136,
+          "augmented_skill": 0.4616157434125705,
+          "gain_over_main_percent": 0.9680211232329002
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.3448058981105217,
+          "augmented_skill": 0.37373774426543255,
+          "gain_over_main_percent": 4.4157671858577245
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": -0.00010365654959676451,
+          "physical_entry": 0.0003442892785479046
+        }
+      },
+      "0.5,4": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.5805693966553821,
+          "augmented_skill": 0.5871637331406802,
+          "gain_over_main_percent": 1.5722115727163104
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.43908925353112027,
+          "augmented_skill": 0.4752777474118308,
+          "gain_over_main_percent": 6.451738375228001
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": -0.0004894890484172798,
+          "physical_entry": 0.00027070960579145265
+        }
+      },
+      "1,4": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.6203555594518328,
+          "augmented_skill": 0.628328100457094,
+          "gain_over_main_percent": 2.1000020423714294
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.46250902168528485,
+          "augmented_skill": 0.5049715308735747,
+          "gain_over_main_percent": 7.90013430949663
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": 0.000272564018109378,
+          "physical_entry": 0.001190851630301637
+        }
+      },
+      "1,10": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.7138985209914932,
+          "augmented_skill": 0.7228750691376566,
+          "gain_over_main_percent": 3.1375399306819394
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.533303010231639,
+          "augmented_skill": 0.5812566978914759,
+          "gain_over_main_percent": 10.275122555137584
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": -0.0005086222153347641,
+          "physical_entry": 0.0011564747921948282
+        }
+      },
+      "1,inf": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.7883413035197349,
+          "augmented_skill": 0.7981428960051891,
+          "gain_over_main_percent": 4.630847987088515
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.5875173669209313,
+          "augmented_skill": 0.6394967599948358,
+          "gain_over_main_percent": 12.601595535281753
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": -0.002350727835530364,
+          "physical_entry": 0.0010503478259735743
+        }
+      },
+      "4,1": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.36416623573327084,
+          "augmented_skill": 0.371982235918628,
+          "gain_over_main_percent": 1.2292521449172964
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.2546022547770034,
+          "augmented_skill": 0.28650867796307833,
+          "gain_over_main_percent": 4.280456090798836
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": 0.0029078990425419615,
+          "physical_entry": 0.0022536484596971107
+        }
+      }
+    },
+    "65m": {
+      "inf,inf": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.8876386929154327,
+          "augmented_skill": 0.9002329227216035,
+          "gain_over_main_percent": 11.208689301462023
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.6399635272802002,
+          "augmented_skill": 0.7137797981468849,
+          "gain_over_main_percent": 20.50244251896462
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": -0.017408169955208663,
+          "physical_entry": -0.005250850162777709
+        }
+      },
+      "10,10": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.7931347781165311,
+          "augmented_skill": 0.7981652837640096,
+          "gain_over_main_percent": 2.431779301361889
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.5754750635282689,
+          "augmented_skill": 0.6049399940638855,
+          "gain_over_main_percent": 6.940683103447952
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": -0.0017376466461693774,
+          "physical_entry": -0.0015289373368219117
+        }
+      },
+      "4,4": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.6786086016390873,
+          "augmented_skill": 0.6799246063518307,
+          "gain_over_main_percent": 0.4094710435484529
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.4934617133280392,
+          "augmented_skill": 0.5011647115003945,
+          "gain_over_main_percent": 1.5207139075242098
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": -0.00014690758116803204,
+          "physical_entry": -0.00028471951218689284
+        }
+      },
+      "2,2": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.5259021720494915,
+          "augmented_skill": 0.5260475681810198,
+          "gain_over_main_percent": 0.03066795985058011
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.38306301996577524,
+          "augmented_skill": 0.3839132523218982,
+          "gain_over_main_percent": 0.13781510650825615
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": -5.322999598940392e-06,
+          "physical_entry": -2.114355779289645e-05
+        }
+      },
+      "1,1": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.31746021737778113,
+          "augmented_skill": 0.31746208763235356,
+          "gain_over_main_percent": 0.0002740140018304036
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.23160201162090374,
+          "augmented_skill": 0.2316129300174232,
+          "gain_over_main_percent": 0.0014209298676743818
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": -2.7925794490865283e-08,
+          "physical_entry": -1.617397802499039e-07
+        }
+      },
+      "0.5,0.5": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.11629547063830754,
+          "augmented_skill": 0.11629547100369177,
+          "gain_over_main_percent": 4.134687686198444e-08
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.08496387320222076,
+          "augmented_skill": 0.08496387532993162,
+          "gain_over_main_percent": 2.3252752490137357e-07
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": -5.881068547185461e-12,
+          "physical_entry": -1.7097041057619814e-11
+        }
+      },
+      "0.25,0.25": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.01568412467317846,
+          "augmented_skill": 0.01568412467317849,
+          "gain_over_main_percent": 2.8790049993443082e-15
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.01147274749773557,
+          "augmented_skill": 0.011472747497735735,
+          "gain_over_main_percent": 1.669717624345467e-14
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": -6.291493765497446e-19,
+          "physical_entry": -7.77233036490191e-19
+        }
+      },
+      "0.5,2": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.45635312684463103,
+          "augmented_skill": 0.456474241918935,
+          "gain_over_main_percent": 0.02227826191677683
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.3448058981105218,
+          "augmented_skill": 0.3455085501456947,
+          "gain_over_main_percent": 0.10724333951519772
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": -1.0625674125151752e-05,
+          "physical_entry": -5.8506891352227974e-06
+        }
+      },
+      "0.5,4": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.5805693966553824,
+          "augmented_skill": 0.5816514422856895,
+          "gain_over_main_percent": 0.2579796566293998
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.43908925353112016,
+          "augmented_skill": 0.4453580141825018,
+          "gain_over_main_percent": 1.1176039487290281
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": -0.0001579932374006221,
+          "physical_entry": -7.594955303158457e-05
+        }
+      },
+      "1,4": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.6203555594518336,
+          "augmented_skill": 0.6214088898608338,
+          "gain_over_main_percent": 0.27745181978148764
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.46250902168528507,
+          "augmented_skill": 0.4686357717594987,
+          "gain_over_main_percent": 1.1398796112678702
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": -0.0001845165788311176,
+          "physical_entry": -8.827659796351028e-05
+        }
+      },
+      "1,10": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.7138985209914933,
+          "augmented_skill": 0.7178744737627346,
+          "gain_over_main_percent": 1.389700180865936
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.5333030102316387,
+          "augmented_skill": 0.5564105252504725,
+          "gain_over_main_percent": 4.951288635974033
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": -0.0012168338478932839,
+          "physical_entry": -0.0004521332400777567
+        }
+      },
+      "1,inf": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.7883413035197347,
+          "augmented_skill": 0.7981922701186623,
+          "gain_over_main_percent": 4.654175218284055
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.5875173669209315,
+          "augmented_skill": 0.6447157038695617,
+          "gain_over_main_percent": 13.866847319524798
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": -0.005442713729033599,
+          "physical_entry": -0.0014780673813170608
+        }
+      },
+      "4,1": {
+        "whole": {
+          "reference_nm2": 16517.284698892785,
+          "main_skill": 0.3641662357332711,
+          "augmented_skill": 0.36430268745885136,
+          "gain_over_main_percent": 0.021460283056467265
+        },
+        "physical_entry": {
+          "reference_nm2": 17068.077831949406,
+          "main_skill": 0.2546022547770032,
+          "augmented_skill": 0.2554120159248158,
+          "gain_over_main_percent": 0.10863477291179643
+        },
+        "quadrature_refinement_change_gain_pp": {
+          "whole": 6.606534730270106e-05,
+          "physical_entry": -2.197618706861748e-05
+        }
+      }
+    }
+  },
+  "narrow_population_horizons": {
+    "inf": {
+      "skills": {
+        "10": {
+          "whole": {
+            "reference_nm2": 16516.772446263694,
+            "main_skill": 0.9323009590232524,
+            "augmented_skill": 0.9349716109158227,
+            "gain_over_main_percent": 3.9448888108881617
+          },
+          "physical_entry": {
+            "reference_nm2": 17552.187219920754,
+            "main_skill": 0.9130666518910575,
+            "augmented_skill": 0.9281032436247605,
+            "gain_over_main_percent": 17.296690005381496
+          }
+        },
+        "50": {
+          "whole": {
+            "reference_nm2": 16518.566785659103,
+            "main_skill": 0.9316420338075085,
+            "augmented_skill": 0.9345873265673559,
+            "gain_over_main_percent": 4.308631347447617
+          },
+          "physical_entry": {
+            "reference_nm2": 17557.90404048031,
+            "main_skill": 0.9018153233070667,
+            "augmented_skill": 0.9209744609219724,
+            "gain_over_main_percent": 19.513368338345494
+          }
+        },
+        "100": {
+          "whole": {
+            "reference_nm2": 16522.674522225894,
+            "main_skill": 0.9302961638381474,
+            "augmented_skill": 0.9338019795650206,
+            "gain_over_main_percent": 5.029587925021425
+          },
+          "physical_entry": {
+            "reference_nm2": 17547.857297019134,
+            "main_skill": 0.8837478791877997,
+            "augmented_skill": 0.9096767425988515,
+            "gain_over_main_percent": 22.30399172926801
+          }
+        },
+        "250": {
+          "whole": {
+            "reference_nm2": 16532.22567512166,
+            "main_skill": 0.9207698411111522,
+            "augmented_skill": 0.9276344443703134,
+            "gain_over_main_percent": 8.664129108704088
+          },
+          "physical_entry": {
+            "reference_nm2": 17372.274144728875,
+            "main_skill": 0.8057624376595566,
+            "augmented_skill": 0.8553624090778481,
+            "gain_over_main_percent": 25.535725850676
+          }
+        },
+        "500": {
+          "whole": {
+            "reference_nm2": 16517.284698892785,
+            "main_skill": 0.880987508699115,
+            "augmented_skill": 0.8948235467668616,
+            "gain_over_main_percent": 11.62570240863764
+          },
+          "physical_entry": {
+            "reference_nm2": 17068.077831949406,
+            "main_skill": 0.638770202905135,
+            "augmented_skill": 0.7045408197144982,
+            "gain_over_main_percent": 18.207417366538774
+          }
+        },
+        "750": {
+          "whole": {
+            "reference_nm2": 16532.22567512166,
+            "main_skill": 0.8179378794575428,
+            "augmented_skill": 0.836477216740102,
+            "gain_over_main_percent": 10.182973386952142
+          },
+          "physical_entry": {
+            "reference_nm2": 16924.609479007126,
+            "main_skill": 0.49124864638164806,
+            "augmented_skill": 0.5536728398534039,
+            "gain_over_main_percent": 12.270079092228688
+          }
+        },
+        "1000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 0.7454448564601251,
+            "augmented_skill": 0.7657104947070544,
+            "gain_over_main_percent": 7.961197705578826
+          },
+          "physical_entry": {
+            "reference_nm2": 16761.773080800223,
+            "main_skill": 0.38583601311651633,
+            "augmented_skill": 0.4384324972376812,
+            "gain_over_main_percent": 8.563915378376496
+          }
+        },
+        "1500": {
+          "whole": {
+            "reference_nm2": 16517.284698892785,
+            "main_skill": 0.5946145922733611,
+            "augmented_skill": 0.6147518731507552,
+            "gain_over_main_percent": 4.967440981736843
+          },
+          "physical_entry": {
+            "reference_nm2": 16615.453674949174,
+            "main_skill": 0.2565014144003369,
+            "augmented_skill": 0.2925034980885037,
+            "gain_over_main_percent": 4.8422531509094275
+          }
+        },
+        "2000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 0.4495685101753538,
+            "augmented_skill": 0.4694763306039057,
+            "gain_over_main_percent": 3.6167662636623445
+          },
+          "physical_entry": {
+            "reference_nm2": 16539.065328012122,
+            "main_skill": 0.18300644205974506,
+            "augmented_skill": 0.21070520598086015,
+            "gain_over_main_percent": 3.3903283143317804
+          }
+        },
+        "3000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 0.19365254983291189,
+            "augmented_skill": 0.2129772821094815,
+            "gain_over_main_percent": 2.3965763483924
+          },
+          "physical_entry": {
+            "reference_nm2": 16481.148817516045,
+            "main_skill": 0.09367158128501121,
+            "augmented_skill": 0.11361789365810146,
+            "gain_over_main_percent": 2.200781963934282
+          }
+        },
+        "3500": {
+          "whole": {
+            "reference_nm2": 16517.28469889279,
+            "main_skill": 0.094104383388036,
+            "augmented_skill": 0.11236171746152482,
+            "gain_over_main_percent": 2.0153904863532697
+          },
+          "physical_entry": {
+            "reference_nm2": 16504.079330207158,
+            "main_skill": 0.06313052684157838,
+            "augmented_skill": 0.08108809830606305,
+            "gain_over_main_percent": 1.9167634317238655
+          }
+        },
+        "3900": {
+          "whole": {
+            "reference_nm2": 16522.67452222589,
+            "main_skill": 0.03313365739684694,
+            "augmented_skill": 0.04825360892334315,
+            "gain_over_main_percent": 1.5638098939081737
+          },
+          "physical_entry": {
+            "reference_nm2": 16522.67452222589,
+            "main_skill": 0.03313365739684694,
+            "augmented_skill": 0.048253608923343155,
+            "gain_over_main_percent": 1.5638098939081744
+          }
+        },
+        "4500": {
+          "whole": {
+            "reference_nm2": 16517.284698892792,
+            "main_skill": 0.0009529413883559763,
+            "augmented_skill": 0.003918841744100247,
+            "gain_over_main_percent": 0.2968729380842104
+          },
+          "physical_entry": {
+            "reference_nm2": 16517.28469889279,
+            "main_skill": 0.0009529413883559767,
+            "augmented_skill": 0.0039188417441002495,
+            "gain_over_main_percent": 0.2968729380842105
+          }
+        },
+        "5000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 4.560656702175275e-06,
+            "augmented_skill": 2.5714008393740125e-05,
+            "gain_over_main_percent": 0.002115344816518
+          },
+          "physical_entry": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 4.560656702175275e-06,
+            "augmented_skill": 2.571400839374013e-05,
+            "gain_over_main_percent": 0.0021153448165180007
+          }
+        },
+        "6000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 0.0,
+            "augmented_skill": 0.0,
+            "gain_over_main_percent": 0.0
+          },
+          "physical_entry": {
+            "reference_nm2": 16516.69316357346,
+            "main_skill": 0.0,
+            "augmented_skill": 0.0,
+            "gain_over_main_percent": 0.0
+          }
+        }
+      },
+      "first_bracketed_crossing": {
+        "whole": {
+          "main_skill": {
+            "direct_root_ms": 3776.323687298554,
+            "bracket_ms": [
+              3500,
+              3900
+            ],
+            "v5_extended_grid_last_pass_ms": 3000,
+            "v5_extended_grid_last_point_passing": true,
+            "logskill_linear_lead_interp_ms": null,
+            "linear_skill_linear_lead_interp_ms": null
+          },
+          "augmented_skill": {
+            "direct_root_ms": 3887.747072176453,
+            "bracket_ms": [
+              3500,
+              3900
+            ],
+            "v5_extended_grid_last_pass_ms": 3000,
+            "v5_extended_grid_last_point_passing": true,
+            "logskill_linear_lead_interp_ms": null,
+            "linear_skill_linear_lead_interp_ms": null
+          }
+        },
+        "physical_entry": {
+          "main_skill": {
+            "direct_root_ms": 3700.9449703527052,
+            "bracket_ms": [
+              3500,
+              3900
+            ],
+            "v5_extended_grid_last_pass_ms": 3000,
+            "v5_extended_grid_last_point_passing": true,
+            "logskill_linear_lead_interp_ms": null,
+            "linear_skill_linear_lead_interp_ms": null
+          },
+          "augmented_skill": {
+            "direct_root_ms": 3886.102637102693,
+            "bracket_ms": [
+              3500,
+              3900
+            ],
+            "v5_extended_grid_last_pass_ms": 3000,
+            "v5_extended_grid_last_point_passing": true,
+            "logskill_linear_lead_interp_ms": null,
+            "linear_skill_linear_lead_interp_ms": null
+          }
+        }
+      }
+    },
+    "4": {
+      "skills": {
+        "10": {
+          "whole": {
+            "reference_nm2": 16516.772446263694,
+            "main_skill": 0.9142692940704992,
+            "augmented_skill": 0.9162669720094698,
+            "gain_over_main_percent": 2.3301778718740773
+          },
+          "physical_entry": {
+            "reference_nm2": 17552.187219920754,
+            "main_skill": 0.902330545383257,
+            "augmented_skill": 0.9169676543496109,
+            "gain_over_main_percent": 14.986373194966795
+          }
+        },
+        "50": {
+          "whole": {
+            "reference_nm2": 16518.566785659103,
+            "main_skill": 0.895737095198418,
+            "augmented_skill": 0.8979611367939637,
+            "gain_over_main_percent": 2.1331091818112475
+          },
+          "physical_entry": {
+            "reference_nm2": 17557.90404048031,
+            "main_skill": 0.8737358842803216,
+            "augmented_skill": 0.8920671225501048,
+            "gain_over_main_percent": 14.518169446084494
+          }
+        },
+        "100": {
+          "whole": {
+            "reference_nm2": 16522.674522225894,
+            "main_skill": 0.8725731700715719,
+            "augmented_skill": 0.8752739156606185,
+            "gain_over_main_percent": 2.119448149627215
+          },
+          "physical_entry": {
+            "reference_nm2": 17547.857297019134,
+            "main_skill": 0.8351516165984603,
+            "augmented_skill": 0.859488724902969,
+            "gain_over_main_percent": 14.763328461176467
+          }
+        },
+        "250": {
+          "whole": {
+            "reference_nm2": 16532.22567512166,
+            "main_skill": 0.8017830336820442,
+            "augmented_skill": 0.8072735299836544,
+            "gain_over_main_percent": 2.7699426560706484
+          },
+          "physical_entry": {
+            "reference_nm2": 17372.274144728875,
+            "main_skill": 0.7061123243799698,
+            "augmented_skill": 0.749801326288144,
+            "gain_over_main_percent": 14.865884326724897
+          }
+        },
+        "500": {
+          "whole": {
+            "reference_nm2": 16517.284698892785,
+            "main_skill": 0.6774577901159644,
+            "augmented_skill": 0.687828974322971,
+            "gain_over_main_percent": 3.2154502230065933
+          },
+          "physical_entry": {
+            "reference_nm2": 17068.077831949406,
+            "main_skill": 0.4930600562857547,
+            "augmented_skill": 0.5445674784034639,
+            "gain_over_main_percent": 10.160458404663244
+          }
+        },
+        "750": {
+          "whole": {
+            "reference_nm2": 16532.22567512166,
+            "main_skill": 0.5554716230385947,
+            "augmented_skill": 0.5680306534616423,
+            "gain_over_main_percent": 2.8252483022333768
+          },
+          "physical_entry": {
+            "reference_nm2": 16924.609479007126,
+            "main_skill": 0.3335442257680599,
+            "augmented_skill": 0.3769613970616148,
+            "gain_over_main_percent": 6.514636525370525
+          }
+        },
+        "1000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 0.4466098194113083,
+            "augmented_skill": 0.45893178724456685,
+            "gain_over_main_percent": 2.2266329012471067
+          },
+          "physical_entry": {
+            "reference_nm2": 16761.773080800223,
+            "main_skill": 0.2303878490350062,
+            "augmented_skill": 0.26274791477366716,
+            "gain_over_main_percent": 4.204723859685122
+          }
+        },
+        "1500": {
+          "whole": {
+            "reference_nm2": 16517.284698892785,
+            "main_skill": 0.27697050444051524,
+            "augmented_skill": 0.2865890390424149,
+            "gain_over_main_percent": 1.330310127176321
+          },
+          "physical_entry": {
+            "reference_nm2": 16615.453674949174,
+            "main_skill": 0.11872130393153063,
+            "augmented_skill": 0.135914409990834,
+            "gain_over_main_percent": 1.950927230625756
+          }
+        },
+        "2000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 0.16270862712271614,
+            "augmented_skill": 0.17009820102223785,
+            "gain_over_main_percent": 0.882557033178075
+          },
+          "physical_entry": {
+            "reference_nm2": 16539.065328012122,
+            "main_skill": 0.06588695589200667,
+            "augmented_skill": 0.07613932969315748,
+            "gain_over_main_percent": 1.0975517220125166
+          }
+        },
+        "3000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 0.042336949589678374,
+            "augmented_skill": 0.04666039155788863,
+            "gain_over_main_percent": 0.4514575315772939
+          },
+          "physical_entry": {
+            "reference_nm2": 16481.148817516045,
+            "main_skill": 0.02049269970628885,
+            "augmented_skill": 0.02493990878752759,
+            "gain_over_main_percent": 0.45402510832795356
+          }
+        },
+        "3500": {
+          "whole": {
+            "reference_nm2": 16517.28469889279,
+            "main_skill": 0.01603286067252925,
+            "augmented_skill": 0.019205776397427633,
+            "gain_over_main_percent": 0.3224615536517847
+          },
+          "physical_entry": {
+            "reference_nm2": 16504.079330207158,
+            "main_skill": 0.010765667321457706,
+            "augmented_skill": 0.013878018145210743,
+            "gain_over_main_percent": 0.3146222003158495
+          }
+        },
+        "3900": {
+          "whole": {
+            "reference_nm2": 16522.67452222589,
+            "main_skill": 0.004622518216678599,
+            "augmented_skill": 0.006764864451890255,
+            "gain_over_main_percent": 0.2152295259255234
+          },
+          "physical_entry": {
+            "reference_nm2": 16522.67452222589,
+            "main_skill": 0.004622518216678598,
+            "augmented_skill": 0.006764864451890253,
+            "gain_over_main_percent": 0.21522952592552339
+          }
+        },
+        "4500": {
+          "whole": {
+            "reference_nm2": 16517.284698892792,
+            "main_skill": 9.29731035446488e-05,
+            "augmented_skill": 0.000408278248390022,
+            "gain_over_main_percent": 0.031533446246900354
+          },
+          "physical_entry": {
+            "reference_nm2": 16517.28469889279,
+            "main_skill": 9.297310354464883e-05,
+            "augmented_skill": 0.0004082782483900222,
+            "gain_over_main_percent": 0.03153344624690037
+          }
+        },
+        "5000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 3.3310570506542825e-07,
+            "augmented_skill": 2.088716291997591e-06,
+            "gain_over_main_percent": 0.00017556111717362594
+          },
+          "physical_entry": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 3.3310570506542825e-07,
+            "augmented_skill": 2.088716291997591e-06,
+            "gain_over_main_percent": 0.00017556111717362594
+          }
+        },
+        "6000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 0.0,
+            "augmented_skill": 0.0,
+            "gain_over_main_percent": 0.0
+          },
+          "physical_entry": {
+            "reference_nm2": 16516.69316357346,
+            "main_skill": 0.0,
+            "augmented_skill": 0.0,
+            "gain_over_main_percent": 0.0
+          }
+        }
+      },
+      "first_bracketed_crossing": {
+        "whole": {
+          "main_skill": {
+            "direct_root_ms": 2897.8271058033783,
+            "bracket_ms": [
+              2000,
+              3000
+            ],
+            "v5_extended_grid_last_pass_ms": 2000,
+            "v5_extended_grid_last_point_passing": false,
+            "logskill_linear_lead_interp_ms": 2876.4297061745206,
+            "linear_skill_linear_lead_interp_ms": 2936.3384263859048
+          },
+          "augmented_skill": {
+            "direct_root_ms": 2955.3379960551774,
+            "bracket_ms": [
+              2000,
+              3000
+            ],
+            "v5_extended_grid_last_pass_ms": 2000,
+            "v5_extended_grid_last_point_passing": false,
+            "logskill_linear_lead_interp_ms": 2946.5570917374885,
+            "linear_skill_linear_lead_interp_ms": 2972.9450120947267
+          }
+        },
+        "physical_entry": {
+          "main_skill": {
+            "direct_root_ms": 2245.368018363031,
+            "bracket_ms": [
+              2000,
+              3000
+            ],
+            "v5_extended_grid_last_pass_ms": 2000,
+            "v5_extended_grid_last_point_passing": false,
+            "logskill_linear_lead_interp_ms": 2236.256654984959,
+            "linear_skill_linear_lead_interp_ms": 2349.9772267885537
+          },
+          "augmented_skill": {
+            "direct_root_ms": 2385.0683431356842,
+            "bracket_ms": [
+              2000,
+              3000
+            ],
+            "v5_extended_grid_last_pass_ms": 2000,
+            "v5_extended_grid_last_point_passing": false,
+            "logskill_linear_lead_interp_ms": 2376.7973976742833,
+            "linear_skill_linear_lead_interp_ms": 2510.5395574949403
+          }
+        }
+      }
+    },
+    "2": {
+      "skills": {
+        "10": {
+          "whole": {
+            "reference_nm2": 16516.772446263694,
+            "main_skill": 0.9057045284159954,
+            "augmented_skill": 0.9073583801610652,
+            "gain_over_main_percent": 1.753903678817144
+          },
+          "physical_entry": {
+            "reference_nm2": 17552.187219920754,
+            "main_skill": 0.8955466994203605,
+            "augmented_skill": 0.9097867635579946,
+            "gain_over_main_percent": 13.632947985953614
+          }
+        },
+        "50": {
+          "whole": {
+            "reference_nm2": 16518.566785659103,
+            "main_skill": 0.8698263461797473,
+            "augmented_skill": 0.871670956689771,
+            "gain_over_main_percent": 1.4170382837764934
+          },
+          "physical_entry": {
+            "reference_nm2": 17557.90404048031,
+            "main_skill": 0.8501156240813637,
+            "augmented_skill": 0.8676441506842301,
+            "gain_over_main_percent": 11.694698994097699
+          }
+        },
+        "100": {
+          "whole": {
+            "reference_nm2": 16522.674522225894,
+            "main_skill": 0.8264590404254053,
+            "augmented_skill": 0.8287139387914462,
+            "gain_over_main_percent": 1.299346489479145
+          },
+          "physical_entry": {
+            "reference_nm2": 17547.857297019134,
+            "main_skill": 0.792578957126228,
+            "augmented_skill": 0.8153723645637249,
+            "gain_over_main_percent": 10.988956145287524
+          }
+        },
+        "250": {
+          "whole": {
+            "reference_nm2": 16532.22567512166,
+            "main_skill": 0.7046484667291774,
+            "augmented_skill": 0.7092126417993544,
+            "gain_over_main_percent": 1.5453365078663253
+          },
+          "physical_entry": {
+            "reference_nm2": 17372.274144728875,
+            "main_skill": 0.6216588536831604,
+            "augmented_skill": 0.6599242533538472,
+            "gain_over_main_percent": 10.113993691461086
+          }
+        },
+        "500": {
+          "whole": {
+            "reference_nm2": 16517.284698892785,
+            "main_skill": 0.5254921382695715,
+            "augmented_skill": 0.5333582918110634,
+            "gain_over_main_percent": 1.6577498869683023
+          },
+          "physical_entry": {
+            "reference_nm2": 17068.077831949406,
+            "main_skill": 0.38289820264128305,
+            "augmented_skill": 0.42289044356013145,
+            "gain_over_main_percent": 6.480655394299748
+          }
+        },
+        "750": {
+          "whole": {
+            "reference_nm2": 16532.22567512166,
+            "main_skill": 0.38023207080999816,
+            "augmented_skill": 0.38874818636058667,
+            "gain_over_main_percent": 1.3740813535993344
+          },
+          "physical_entry": {
+            "reference_nm2": 16924.609479007126,
+            "main_skill": 0.22838122870097147,
+            "augmented_skill": 0.2582206323947179,
+            "gain_over_main_percent": 3.867117390562115
+          }
+        },
+        "1000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 0.26975130150778304,
+            "augmented_skill": 0.2771695539578849,
+            "gain_over_main_percent": 1.0158528820960187
+          },
+          "physical_entry": {
+            "reference_nm2": 16761.773080800223,
+            "main_skill": 0.1390921718236339,
+            "augmented_skill": 0.1587405986052522,
+            "gain_over_main_percent": 2.2822915692657757
+          }
+        },
+        "1500": {
+          "whole": {
+            "reference_nm2": 16517.284698892785,
+            "main_skill": 0.13023820456480306,
+            "augmented_skill": 0.13475792653537955,
+            "gain_over_main_percent": 0.5196505519439355
+          },
+          "physical_entry": {
+            "reference_nm2": 16615.453674949174,
+            "main_skill": 0.05576186139991653,
+            "augmented_skill": 0.06388630793693387,
+            "gain_over_main_percent": 0.8604234678618837
+          }
+        },
+        "2000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 0.05955198982198808,
+            "augmented_skill": 0.06225504877155977,
+            "gain_over_main_percent": 0.28742247527963144
+          },
+          "physical_entry": {
+            "reference_nm2": 16539.065328012122,
+            "main_skill": 0.024093317042306897,
+            "augmented_skill": 0.02786256402713315,
+            "gain_over_main_percent": 0.3862302667507869
+          }
+        },
+        "3000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 0.009388214864652751,
+            "augmented_skill": 0.010346922229646976,
+            "gain_over_main_percent": 0.0967793215647275
+          },
+          "physical_entry": {
+            "reference_nm2": 16481.148817516045,
+            "main_skill": 0.004546078504932697,
+            "augmented_skill": 0.005536531173602264,
+            "gain_over_main_percent": 0.09949759072544626
+          }
+        },
+        "3500": {
+          "whole": {
+            "reference_nm2": 16517.28469889279,
+            "main_skill": 0.00276899999714091,
+            "augmented_skill": 0.0033188866479785806,
+            "gain_over_main_percent": 0.055141351485873735
+          },
+          "physical_entry": {
+            "reference_nm2": 16504.079330207158,
+            "main_skill": 0.001860207903093206,
+            "augmented_skill": 0.0023998874885852273,
+            "gain_over_main_percent": 0.05406853726953962
+          }
+        },
+        "3900": {
+          "whole": {
+            "reference_nm2": 16522.67452222589,
+            "main_skill": 0.0006536490180681171,
+            "augmented_skill": 0.0009579471766424286,
+            "gain_over_main_percent": 0.030449719286543248
+          },
+          "physical_entry": {
+            "reference_nm2": 16522.67452222589,
+            "main_skill": 0.0006536490180681171,
+            "augmented_skill": 0.0009579471766424286,
+            "gain_over_main_percent": 0.030449719286543254
+          }
+        },
+        "4500": {
+          "whole": {
+            "reference_nm2": 16517.284698892792,
+            "main_skill": 9.428654047586197e-06,
+            "augmented_skill": 4.2834441934275243e-05,
+            "gain_over_main_percent": 0.0033406102861276007
+          },
+          "physical_entry": {
+            "reference_nm2": 16517.28469889279,
+            "main_skill": 9.4286540475862e-06,
+            "augmented_skill": 4.2834441934275264e-05,
+            "gain_over_main_percent": 0.0033406102861276016
+          }
+        },
+        "5000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 2.5689017150694313e-08,
+            "augmented_skill": 1.7068531908560058e-07,
+            "gain_over_main_percent": 1.4499630565971884e-05
+          },
+          "physical_entry": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 2.5689017150694313e-08,
+            "augmented_skill": 1.7068531908560058e-07,
+            "gain_over_main_percent": 1.4499630565971884e-05
+          }
+        },
+        "6000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 0.0,
+            "augmented_skill": 0.0,
+            "gain_over_main_percent": 0.0
+          },
+          "physical_entry": {
+            "reference_nm2": 16516.69316357346,
+            "main_skill": 0.0,
+            "augmented_skill": 0.0,
+            "gain_over_main_percent": 0.0
+          }
+        }
+      },
+      "first_bracketed_crossing": {
+        "whole": {
+          "main_skill": {
+            "direct_root_ms": 2106.250660033731,
+            "bracket_ms": [
+              2000,
+              3000
+            ],
+            "v5_extended_grid_last_pass_ms": 2000,
+            "v5_extended_grid_last_point_passing": false,
+            "logskill_linear_lead_interp_ms": 2094.6341996229244,
+            "linear_skill_linear_lead_interp_ms": 2190.4160887036933
+          },
+          "augmented_skill": {
+            "direct_root_ms": 2135.2331825104948,
+            "bracket_ms": [
+              2000,
+              3000
+            ],
+            "v5_extended_grid_last_pass_ms": 2000,
+            "v5_extended_grid_last_point_passing": false,
+            "logskill_linear_lead_interp_ms": 2122.156845222499,
+            "linear_skill_linear_lead_interp_ms": 2236.09114001956
+          }
+        },
+        "physical_entry": {
+          "main_skill": {
+            "direct_root_ms": 1563.004834140678,
+            "bracket_ms": [
+              1500,
+              2000
+            ],
+            "v5_extended_grid_last_pass_ms": 1500,
+            "v5_extended_grid_last_point_passing": false,
+            "logskill_linear_lead_interp_ms": 1564.9862413261972,
+            "linear_skill_linear_lead_interp_ms": 1590.9713647531769
+          },
+          "augmented_skill": {
+            "direct_root_ms": 1643.5779942815034,
+            "bracket_ms": [
+              1500,
+              2000
+            ],
+            "v5_extended_grid_last_pass_ms": 1500,
+            "v5_extended_grid_last_point_passing": false,
+            "logskill_linear_lead_interp_ms": 1647.6716300800044,
+            "linear_skill_linear_lead_interp_ms": 1692.7382669011802
+          }
+        }
+      }
+    },
+    "1": {
+      "skills": {
+        "10": {
+          "whole": {
+            "reference_nm2": 16516.772446263694,
+            "main_skill": 0.8925468203145709,
+            "augmented_skill": 0.8939052072571276,
+            "gain_over_main_percent": 1.2641663527626448
+          },
+          "physical_entry": {
+            "reference_nm2": 17552.187219920754,
+            "main_skill": 0.8841398866862297,
+            "augmented_skill": 0.8977440196731287,
+            "gain_over_main_percent": 11.74186059188167
+          }
+        },
+        "50": {
+          "whole": {
+            "reference_nm2": 16518.566785659103,
+            "main_skill": 0.8236325375768406,
+            "augmented_skill": 0.82512249520852,
+            "gain_over_main_percent": 0.8448030102652766
+          },
+          "physical_entry": {
+            "reference_nm2": 17557.90404048031,
+            "main_skill": 0.80653187944015,
+            "augmented_skill": 0.8226756584769328,
+            "gain_over_main_percent": 8.344413017538333
+          }
+        },
+        "100": {
+          "whole": {
+            "reference_nm2": 16522.674522225894,
+            "main_skill": 0.7444475506612759,
+            "augmented_skill": 0.7462381360198405,
+            "gain_over_main_percent": 0.7006723524654043
+          },
+          "physical_entry": {
+            "reference_nm2": 17547.857297019134,
+            "main_skill": 0.715362571363302,
+            "augmented_skill": 0.7354429393006487,
+            "gain_over_main_percent": 7.054718008634289
+          }
+        },
+        "250": {
+          "whole": {
+            "reference_nm2": 16532.22567512166,
+            "main_skill": 0.5464032231895365,
+            "augmented_skill": 0.5497496600852182,
+            "gain_over_main_percent": 0.7377558807213318
+          },
+          "physical_entry": {
+            "reference_nm2": 17372.274144728875,
+            "main_skill": 0.48293803486130327,
+            "augmented_skill": 0.5122984473420589,
+            "gain_over_main_percent": 5.678316035657355
+          }
+        },
+        "500": {
+          "whole": {
+            "reference_nm2": 16517.284698892785,
+            "main_skill": 0.3173900334043704,
+            "augmented_skill": 0.32202668417530805,
+            "gain_over_main_percent": 0.6792533068425574
+          },
+          "physical_entry": {
+            "reference_nm2": 17068.077831949406,
+            "main_skill": 0.23157108137240004,
+            "augmented_skill": 0.2556342220536753,
+            "gain_over_main_percent": 3.131472553668544
+          }
+        },
+        "750": {
+          "whole": {
+            "reference_nm2": 16532.22567512166,
+            "main_skill": 0.17884901615905044,
+            "augmented_skill": 0.18279986007021784,
+            "gain_over_main_percent": 0.481134893450075
+          },
+          "physical_entry": {
+            "reference_nm2": 16924.609479007126,
+            "main_skill": 0.10748600593398427,
+            "augmented_skill": 0.12152055815650917,
+            "gain_over_main_percent": 1.5724741926552692
+          }
+        },
+        "1000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 0.09880522581148617,
+            "augmented_skill": 0.10149638998024293,
+            "gain_over_main_percent": 0.2986218124910954
+          },
+          "physical_entry": {
+            "reference_nm2": 16761.773080800223,
+            "main_skill": 0.05094646201262414,
+            "augmented_skill": 0.05815371353537169,
+            "gain_over_main_percent": 0.7594146414576048
+          }
+        },
+        "1500": {
+          "whole": {
+            "reference_nm2": 16517.284698892785,
+            "main_skill": 0.02892739903728684,
+            "augmented_skill": 0.029922871288118106,
+            "gain_over_main_percent": 0.10251264939865093
+          },
+          "physical_entry": {
+            "reference_nm2": 16615.453674949174,
+            "main_skill": 0.012378429665661569,
+            "augmented_skill": 0.014185277087309878,
+            "gain_over_main_percent": 0.18294936804961012
+          }
+        },
+        "2000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 0.00801925199827817,
+            "augmented_skill": 0.008380256211964272,
+            "gain_over_main_percent": 0.03639226007292165
+          },
+          "physical_entry": {
+            "reference_nm2": 16539.065328012122,
+            "main_skill": 0.0032431445292667917,
+            "augmented_skill": 0.0037512236253287377,
+            "gain_over_main_percent": 0.05097322313594706
+          }
+        },
+        "3000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 0.00046464929726268645,
+            "augmented_skill": 0.0005117745895406007,
+            "gain_over_main_percent": 0.004714719919088616
+          },
+          "physical_entry": {
+            "reference_nm2": 16481.148817516045,
+            "main_skill": 0.00022512411486156367,
+            "augmented_skill": 0.0002742022909258893,
+            "gain_over_main_percent": 0.0049089227233155746
+          }
+        },
+        "3500": {
+          "whole": {
+            "reference_nm2": 16517.28469889279,
+            "main_skill": 8.312461749248783e-05,
+            "augmented_skill": 9.962191409527708e-05,
+            "gain_over_main_percent": 0.0016498668048259887
+          },
+          "physical_entry": {
+            "reference_nm2": 16504.079330207158,
+            "main_skill": 5.58761865477739e-05,
+            "augmented_skill": 7.209331176342924e-05,
+            "gain_over_main_percent": 0.0016218031417404267
+          }
+        },
+        "3900": {
+          "whole": {
+            "reference_nm2": 16522.67452222589,
+            "main_skill": 1.3155147072400747e-05,
+            "augmented_skill": 1.929139133972847e-05,
+            "gain_over_main_percent": 0.0006136324991585473
+          },
+          "physical_entry": {
+            "reference_nm2": 16522.67452222589,
+            "main_skill": 1.3155147072400747e-05,
+            "augmented_skill": 1.929139133972847e-05,
+            "gain_over_main_percent": 0.0006136324991585473
+          }
+        },
+        "4500": {
+          "whole": {
+            "reference_nm2": 16517.284698892792,
+            "main_skill": 1.0039592722093436e-07,
+            "augmented_skill": 4.729991892715662e-07,
+            "gain_over_main_percent": 3.726032994584857e-05
+          },
+          "physical_entry": {
+            "reference_nm2": 16517.28469889279,
+            "main_skill": 1.0039592722093439e-07,
+            "augmented_skill": 4.729991892715664e-07,
+            "gain_over_main_percent": 3.7260329945848576e-05
+          }
+        },
+        "5000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 1.6130991218795494e-10,
+            "augmented_skill": 1.1430949849032656e-09,
+            "gain_over_main_percent": 9.817850728736824e-08
+          },
+          "physical_entry": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 1.6130991218795494e-10,
+            "augmented_skill": 1.1430949849032656e-09,
+            "gain_over_main_percent": 9.817850728736824e-08
+          }
+        },
+        "6000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 0.0,
+            "augmented_skill": 0.0,
+            "gain_over_main_percent": 0.0
+          },
+          "physical_entry": {
+            "reference_nm2": 16516.69316357346,
+            "main_skill": 0.0,
+            "augmented_skill": 0.0,
+            "gain_over_main_percent": 0.0
+          }
+        }
+      },
+      "first_bracketed_crossing": {
+        "whole": {
+          "main_skill": {
+            "direct_root_ms": 1279.91301166028,
+            "bracket_ms": [
+              1000,
+              1500
+            ],
+            "v5_extended_grid_last_pass_ms": 1000,
+            "v5_extended_grid_last_point_passing": false,
+            "logskill_linear_lead_interp_ms": 1277.2504710849146,
+            "linear_skill_linear_lead_interp_ms": 1349.218257525335
+          },
+          "augmented_skill": {
+            "direct_root_ms": 1292.4155812672423,
+            "bracket_ms": [
+              1000,
+              1500
+            ],
+            "v5_extended_grid_last_pass_ms": 1000,
+            "v5_extended_grid_last_point_passing": false,
+            "logskill_linear_lead_interp_ms": 1289.8314056915492,
+            "linear_skill_linear_lead_interp_ms": 1359.7447136961077
+          }
+        },
+        "physical_entry": {
+          "main_skill": {
+            "direct_root_ms": 1006.3834054201975,
+            "bracket_ms": [
+              1000,
+              1500
+            ],
+            "v5_extended_grid_last_pass_ms": 1000,
+            "v5_extended_grid_last_point_passing": false,
+            "logskill_linear_lead_interp_ms": 1006.6271019446009,
+            "linear_skill_linear_lead_interp_ms": 1012.270032395089
+          },
+          "augmented_skill": {
+            "direct_root_ms": 1051.7466634107097,
+            "bracket_ms": [
+              1000,
+              1500
+            ],
+            "v5_extended_grid_last_pass_ms": 1000,
+            "v5_extended_grid_last_point_passing": false,
+            "logskill_linear_lead_interp_ms": 1053.5361557505366,
+            "linear_skill_linear_lead_interp_ms": 1092.7223503274145
+          }
+        }
+      }
+    },
+    "0.5": {
+      "skills": {
+        "10": {
+          "whole": {
+            "reference_nm2": 16516.772446263694,
+            "main_skill": 0.8710010557082223,
+            "augmented_skill": 0.8720836355557564,
+            "gain_over_main_percent": 0.839216052098456
+          },
+          "physical_entry": {
+            "reference_nm2": 17552.187219920754,
+            "main_skill": 0.8642156107346673,
+            "augmented_skill": 0.876900535181649,
+            "gain_over_main_percent": 9.341960821574643
+          }
+        },
+        "50": {
+          "whole": {
+            "reference_nm2": 16518.566785659103,
+            "main_skill": 0.7420019059263533,
+            "augmented_skill": 0.7431283590857773,
+            "gain_over_main_percent": 0.436612977110795
+          },
+          "physical_entry": {
+            "reference_nm2": 17557.90404048031,
+            "main_skill": 0.7279016674535452,
+            "augmented_skill": 0.741835547673805,
+            "gain_over_main_percent": 5.120898790469741
+          }
+        },
+        "100": {
+          "whole": {
+            "reference_nm2": 16522.674522225894,
+            "main_skill": 0.6068780428219284,
+            "augmented_skill": 0.6081490224843288,
+            "gain_over_main_percent": 0.3233041653342873
+          },
+          "physical_entry": {
+            "reference_nm2": 17547.857297019134,
+            "main_skill": 0.5842706410842967,
+            "augmented_skill": 0.6000449215390621,
+            "gain_over_main_percent": 3.794362874901956
+          }
+        },
+        "250": {
+          "whole": {
+            "reference_nm2": 16532.22567512166,
+            "main_skill": 0.33003541759848637,
+            "augmented_skill": 0.3319326228637279,
+            "gain_over_main_percent": 0.28317993444383344
+          },
+          "physical_entry": {
+            "reference_nm2": 17372.274144728875,
+            "main_skill": 0.2922214298934968,
+            "augmented_skill": 0.3095864388246565,
+            "gain_over_main_percent": 2.4534522044863123
+          }
+        },
+        "500": {
+          "whole": {
+            "reference_nm2": 16517.284698892785,
+            "main_skill": 0.11629251558821738,
+            "augmented_skill": 0.11794160074196312,
+            "gain_over_main_percent": 0.18660984350985987
+          },
+          "physical_entry": {
+            "reference_nm2": 17068.077831949406,
+            "main_skill": 0.0849625087566135,
+            "augmented_skill": 0.09368593603129827,
+            "gain_over_main_percent": 0.9533409677925936
+          }
+        },
+        "750": {
+          "whole": {
+            "reference_nm2": 16532.22567512166,
+            "main_skill": 0.03974508914521749,
+            "augmented_skill": 0.04060591717306714,
+            "gain_over_main_percent": 0.0896457823978617
+          },
+          "physical_entry": {
+            "reference_nm2": 16924.609479007126,
+            "main_skill": 0.023903156555883934,
+            "augmented_skill": 0.02700260268198655,
+            "gain_over_main_percent": 0.31753469411563245
+          }
+        },
+        "1000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 0.01331655903732374,
+            "augmented_skill": 0.01367344085754888,
+            "gain_over_main_percent": 0.03616983982998043
+          },
+          "physical_entry": {
+            "reference_nm2": 16761.773080800223,
+            "main_skill": 0.006867570062871795,
+            "augmented_skill": 0.007834545815940409,
+            "gain_over_main_percent": 0.09736624481488619
+          }
+        },
+        "1500": {
+          "whole": {
+            "reference_nm2": 16517.284698892785,
+            "main_skill": 0.0014340138973713307,
+            "augmented_skill": 0.0014826084590117636,
+            "gain_over_main_percent": 0.0048664346990323565
+          },
+          "physical_entry": {
+            "reference_nm2": 16615.453674949174,
+            "main_skill": 0.000613455754925188,
+            "augmented_skill": 0.0007026155751015556,
+            "gain_over_main_percent": 0.008921454935509268
+          }
+        },
+        "2000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 0.00014619508304124096,
+            "augmented_skill": 0.0001526768950656908,
+            "gain_over_main_percent": 0.000648275977205308
+          },
+          "physical_entry": {
+            "reference_nm2": 16539.065328012122,
+            "main_skill": 5.91143932377192e-05,
+            "augmented_skill": 6.833191311681018e-05,
+            "gain_over_main_percent": 0.0009218064799398427
+          }
+        },
+        "3000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 1.1454947099653673e-06,
+            "augmented_skill": 1.2600940829717826e-06,
+            "gain_over_main_percent": 1.1459950427954127e-05
+          },
+          "physical_entry": {
+            "reference_nm2": 16481.148817516045,
+            "main_skill": 5.553429629816039e-07,
+            "augmented_skill": 6.757632237908798e-07,
+            "gain_over_main_percent": 1.2042032768385748e-05
+          }
+        },
+        "3500": {
+          "whole": {
+            "reference_nm2": 16517.28469889279,
+            "main_skill": 7.538806885732066e-08,
+            "augmented_skill": 9.024518176565613e-08,
+            "gain_over_main_percent": 1.4857114028384598e-06
+          },
+          "physical_entry": {
+            "reference_nm2": 16504.079330207158,
+            "main_skill": 5.0709706202270556e-08,
+            "augmented_skill": 6.534587583176817e-08,
+            "gain_over_main_percent": 1.4636170371693512e-06
+          }
+        },
+        "3900": {
+          "whole": {
+            "reference_nm2": 16522.67452222589,
+            "main_skill": 5.3626539380706505e-09,
+            "augmented_skill": 7.855580180001317e-09,
+            "gain_over_main_percent": 2.492926255299367e-07
+          },
+          "physical_entry": {
+            "reference_nm2": 16522.67452222589,
+            "main_skill": 5.362653938070651e-09,
+            "augmented_skill": 7.855580180001318e-09,
+            "gain_over_main_percent": 2.492926255299368e-07
+          }
+        },
+        "4500": {
+          "whole": {
+            "reference_nm2": 16517.284698892792,
+            "main_skill": 1.191792323200779e-11,
+            "augmented_skill": 5.789136945044098e-11,
+            "gain_over_main_percent": 4.597344621898109e-09
+          },
+          "physical_entry": {
+            "reference_nm2": 16517.28469889279,
+            "main_skill": 1.1917923232007798e-11,
+            "augmented_skill": 5.789136945044099e-11,
+            "gain_over_main_percent": 4.59734462189811e-09
+          }
+        },
+        "5000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 6.857336565974491e-15,
+            "augmented_skill": 5.1454005899735194e-14,
+            "gain_over_main_percent": 4.4596669333761e-12
+          },
+          "physical_entry": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 6.857336565974492e-15,
+            "augmented_skill": 5.1454005899735194e-14,
+            "gain_over_main_percent": 4.4596669333761e-12
+          }
+        },
+        "6000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 0.0,
+            "augmented_skill": 0.0,
+            "gain_over_main_percent": 0.0
+          },
+          "physical_entry": {
+            "reference_nm2": 16516.69316357346,
+            "main_skill": 0.0,
+            "augmented_skill": 0.0,
+            "gain_over_main_percent": 0.0
+          }
+        }
+      },
+      "first_bracketed_crossing": {
+        "whole": {
+          "main_skill": {
+            "direct_root_ms": 696.9551364153303,
+            "bracket_ms": [
+              500,
+              750
+            ],
+            "v5_extended_grid_last_pass_ms": 500,
+            "v5_extended_grid_last_point_passing": false,
+            "logskill_linear_lead_interp_ms": 696.550874714841,
+            "linear_skill_linear_lead_interp_ms": 716.5079829221341
+          },
+          "augmented_skill": {
+            "direct_root_ms": 701.6157860469564,
+            "bracket_ms": [
+              500,
+              750
+            ],
+            "v5_extended_grid_last_pass_ms": 500,
+            "v5_extended_grid_last_point_passing": false,
+            "logskill_linear_lead_interp_ms": 701.2065247409902,
+            "linear_skill_linear_lead_interp_ms": 719.6321206672856
+          }
+        },
+        "physical_entry": {
+          "main_skill": {
+            "direct_root_ms": 604.4756712227631,
+            "bracket_ms": [
+              500,
+              750
+            ],
+            "v5_extended_grid_last_pass_ms": 500,
+            "v5_extended_grid_last_point_passing": false,
+            "logskill_linear_lead_interp_ms": 604.5157040290428,
+            "linear_skill_linear_lead_interp_ms": 643.1496875436706
+          },
+          "augmented_skill": {
+            "direct_root_ms": 626.3389597157961,
+            "bracket_ms": [
+              500,
+              750
+            ],
+            "v5_extended_grid_last_pass_ms": 500,
+            "v5_extended_grid_last_point_passing": false,
+            "logskill_linear_lead_interp_ms": 626.189227024534,
+            "linear_skill_linear_lead_interp_ms": 663.7813147494267
+          }
+        }
+      }
+    },
+    "0.25": {
+      "skills": {
+        "10": {
+          "whole": {
+            "reference_nm2": 16516.772446263694,
+            "main_skill": 0.8336919361084393,
+            "augmented_skill": 0.8345737754237658,
+            "gain_over_main_percent": 0.530244472030887
+          },
+          "physical_entry": {
+            "reference_nm2": 17552.187219920754,
+            "main_skill": 0.8282634873523634,
+            "augmented_skill": 0.8396872368205122,
+            "gain_over_main_percent": 6.6519048815132304
+          }
+        },
+        "50": {
+          "whole": {
+            "reference_nm2": 16518.566785659103,
+            "main_skill": 0.6052362810591894,
+            "augmented_skill": 0.6060332809041598,
+            "gain_over_main_percent": 0.20189288091339191
+          },
+          "physical_entry": {
+            "reference_nm2": 17557.90404048031,
+            "main_skill": 0.5945946663388725,
+            "augmented_skill": 0.605294115789954,
+            "gain_over_main_percent": 2.6391979983235774
+          }
+        },
+        "100": {
+          "whole": {
+            "reference_nm2": 16522.674522225894,
+            "main_skill": 0.4053044885228259,
+            "augmented_skill": 0.4060596483564944,
+            "gain_over_main_percent": 0.1269826018684284
+          },
+          "physical_entry": {
+            "reference_nm2": 17547.857297019134,
+            "main_skill": 0.39081355918016897,
+            "augmented_skill": 0.40077916523276763,
+            "gain_over_main_percent": 1.63588769953368
+          }
+        },
+        "250": {
+          "whole": {
+            "reference_nm2": 16532.22567512166,
+            "main_skill": 0.12098080277867886,
+            "augmented_skill": 0.12163519161563505,
+            "gain_over_main_percent": 0.07444534078718405
+          },
+          "physical_entry": {
+            "reference_nm2": 17372.274144728875,
+            "main_skill": 0.10728220394297616,
+            "augmented_skill": 0.11343011596701895,
+            "gain_over_main_percent": 0.6886736268949746
+          }
+        },
+        "500": {
+          "whole": {
+            "reference_nm2": 16517.284698892785,
+            "main_skill": 0.015684117643699615,
+            "augmented_skill": 0.01589960905691477,
+            "gain_over_main_percent": 0.02189250596051555
+          },
+          "physical_entry": {
+            "reference_nm2": 17068.077831949406,
+            "main_skill": 0.011472744193254945,
+            "augmented_skill": 0.012626463170357488,
+            "gain_over_main_percent": 0.11671089191779375
+          }
+        },
+        "750": {
+          "whole": {
+            "reference_nm2": 16532.22567512166,
+            "main_skill": 0.001971911227618471,
+            "augmented_skill": 0.002013646911634836,
+            "gain_over_main_percent": 0.004181814568736399
+          },
+          "physical_entry": {
+            "reference_nm2": 16924.609479007126,
+            "main_skill": 0.0011868536226322792,
+            "augmented_skill": 0.0013384052806053842,
+            "gain_over_main_percent": 0.015173174133998261
+          }
+        },
+        "1000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 0.00024304153290573776,
+            "augmented_skill": 0.00024942563793380046,
+            "gain_over_main_percent": 0.0006385657007930515
+          },
+          "physical_entry": {
+            "reference_nm2": 16761.773080800223,
+            "main_skill": 0.00012539171448008597,
+            "augmented_skill": 0.00014281576030257808,
+            "gain_over_main_percent": 0.0017426230927465032
+          }
+        },
+        "1500": {
+          "whole": {
+            "reference_nm2": 16517.284698892785,
+            "main_skill": 3.541746553526324e-06,
+            "augmented_skill": 3.65946011357587e-06,
+            "gain_over_main_percent": 1.1771397696261837e-05
+          },
+          "physical_entry": {
+            "reference_nm2": 16615.453674949174,
+            "main_skill": 1.5152776619998333e-06,
+            "augmented_skill": 1.7326873959089575e-06,
+            "gain_over_main_percent": 2.1741006334573657e-05
+          }
+        },
+        "2000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 4.8856099884716e-08,
+            "augmented_skill": 5.098084943746122e-08,
+            "gain_over_main_percent": 2.1247496565522113e-07
+          },
+          "physical_entry": {
+            "reference_nm2": 16539.065328012122,
+            "main_skill": 1.975830290858432e-08,
+            "augmented_skill": 2.279875947743643e-08,
+            "gain_over_main_percent": 3.040456628926376e-07
+          }
+        },
+        "3000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 7.007983116789721e-12,
+            "augmented_skill": 7.696241495312106e-12,
+            "gain_over_main_percent": 6.882583785272067e-11
+          },
+          "physical_entry": {
+            "reference_nm2": 16481.148817516045,
+            "main_skill": 3.3996141197906264e-12,
+            "augmented_skill": 4.126739937263092e-12,
+            "gain_over_main_percent": 7.271258174749371e-11
+          }
+        },
+        "3500": {
+          "whole": {
+            "reference_nm2": 16517.28469889279,
+            "main_skill": 6.241930907301405e-14,
+            "augmented_skill": 7.453702519901e-14,
+            "gain_over_main_percent": 1.2117716125996691e-12
+          },
+          "physical_entry": {
+            "reference_nm2": 16504.079330207158,
+            "main_skill": 4.201216106729862e-14,
+            "augmented_skill": 5.3971184325393787e-14,
+            "gain_over_main_percent": 1.1959023258095672e-12
+          }
+        },
+        "3900": {
+          "whole": {
+            "reference_nm2": 16522.67452222589,
+            "main_skill": 8.96851511972667e-16,
+            "augmented_skill": 1.309245409391373e-15,
+            "gain_over_main_percent": 4.1239389741870644e-14
+          },
+          "physical_entry": {
+            "reference_nm2": 16522.67452222589,
+            "main_skill": 8.96851511972667e-16,
+            "augmented_skill": 1.309245409391373e-15,
+            "gain_over_main_percent": 4.123938974187063e-14
+          }
+        },
+        "4500": {
+          "whole": {
+            "reference_nm2": 16517.284698892792,
+            "main_skill": 1.7620656555811506e-19,
+            "augmented_skill": 8.720107024209398e-19,
+            "gain_over_main_percent": 6.958041368628247e-17
+          },
+          "physical_entry": {
+            "reference_nm2": 16517.28469889279,
+            "main_skill": 1.762065655581151e-19,
+            "augmented_skill": 8.7201070242094e-19,
+            "gain_over_main_percent": 6.95804136862825e-17
+          }
+        },
+        "5000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 1.3432767498508156e-23,
+            "augmented_skill": 1.0483255526286783e-22,
+            "gain_over_main_percent": 9.139978776435965e-21
+          },
+          "physical_entry": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 1.343276749850816e-23,
+            "augmented_skill": 1.0483255526286781e-22,
+            "gain_over_main_percent": 9.139978776435965e-21
+          }
+        },
+        "6000": {
+          "whole": {
+            "reference_nm2": 16516.693163573455,
+            "main_skill": 0.0,
+            "augmented_skill": 0.0,
+            "gain_over_main_percent": 0.0
+          },
+          "physical_entry": {
+            "reference_nm2": 16516.69316357346,
+            "main_skill": 0.0,
+            "augmented_skill": 0.0,
+            "gain_over_main_percent": 0.0
+          }
+        }
+      },
+      "first_bracketed_crossing": {
+        "whole": {
+          "main_skill": {
+            "direct_root_ms": 358.6929347334144,
+            "bracket_ms": [
+              250,
+              500
+            ],
+            "v5_extended_grid_last_pass_ms": 250,
+            "v5_extended_grid_last_point_passing": false,
+            "logskill_linear_lead_interp_ms": 358.1272759158177,
+            "linear_skill_linear_lead_interp_ms": 418.525729674417
+          },
+          "augmented_skill": {
+            "direct_root_ms": 359.80664851379083,
+            "bracket_ms": [
+              250,
+              500
+            ],
+            "v5_extended_grid_last_pass_ms": 250,
+            "v5_extended_grid_last_point_passing": false,
+            "logskill_linear_lead_interp_ms": 359.22856296390074,
+            "linear_skill_linear_lead_interp_ms": 419.37342633888744
+          }
+        },
+        "physical_entry": {
+          "main_skill": {
+            "direct_root_ms": 336.2848313794573,
+            "bracket_ms": [
+              250,
+              500
+            ],
+            "v5_extended_grid_last_pass_ms": 250,
+            "v5_extended_grid_last_point_passing": false,
+            "logskill_linear_lead_interp_ms": 335.3772824848311,
+            "linear_skill_linear_lead_interp_ms": 399.46907145863236
+          },
+          "augmented_skill": {
+            "direct_root_ms": 344.6221936093295,
+            "bracket_ms": [
+              250,
+              500
+            ],
+            "v5_extended_grid_last_pass_ms": 250,
+            "v5_extended_grid_last_point_passing": false,
+            "logskill_linear_lead_interp_ms": 343.28219048733456,
+            "linear_skill_linear_lead_interp_ms": 407.31105522279177
+          }
+        }
+      }
+    }
+  }
+}

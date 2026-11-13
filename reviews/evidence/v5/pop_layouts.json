@@ -1,0 +1,486 @@
+{
+ "study": "layouts",
+ "table": {
+  "10": {
+   "main_only_mse_nm2": {
+    "whole": 1121.8061485257513,
+    "physical": 1528.3438916146788
+   },
+   "ground_null_65m": {
+    "whole": {
+     "mse_nm2": 1121.8061485252292,
+     "gain_vs_main_pct": 4.654054919228656e-11
+    },
+    "physical": {
+     "mse_nm2": 1528.3438915928236,
+     "gain_vs_main_pct": 1.4299894601776941e-09
+    }
+   },
+   "in_pupil_18p5_up": {
+    "whole": {
+     "mse_nm2": 1067.2921784977061,
+     "gain_vs_main_pct": 4.859482193040754
+    },
+    "physical": {
+     "mse_nm2": 1319.8678956444255,
+     "gain_vs_main_pct": 13.640647050318023
+    }
+   },
+   "in_pupil_18p5_down": {
+    "whole": {
+     "mse_nm2": 1104.9237364470664,
+     "gain_vs_main_pct": 1.5049313199853032
+    },
+    "physical": {
+     "mse_nm2": 1527.8859547939282,
+     "gain_vs_main_pct": 0.029962943763051086
+    }
+   },
+   "uniform_20p2": {
+    "whole": {
+     "mse_nm2": 1100.9481235421517,
+     "gain_vs_main_pct": 1.859325250713828
+    },
+    "physical": {
+     "mse_nm2": 1428.6757233113076,
+     "gain_vs_main_pct": 6.5213181961340405
+    }
+   },
+   "narrow_20p2_up": {
+    "whole": {
+     "mse_nm2": 1077.3569837686773,
+     "gain_vs_main_pct": 3.9622857135778733
+    },
+    "physical": {
+     "mse_nm2": 1262.6160298560208,
+     "gain_vs_main_pct": 17.386653829454534
+    }
+   },
+   "narrow_20p2_down": {
+    "whole": {
+     "mse_nm2": 1114.0446285777107,
+     "gain_vs_main_pct": 0.6918771089140963
+    },
+    "physical": {
+     "mse_nm2": 1527.988141956268,
+     "gain_vs_main_pct": 0.02327680703031465
+    }
+   },
+   "narrow_20p2_cross": {
+    "whole": {
+     "mse_nm2": 1110.9982255533705,
+     "gain_vs_main_pct": 0.9634394486591313
+    },
+    "physical": {
+     "mse_nm2": 1513.033770169568,
+     "gain_vs_main_pct": 1.001745845886548
+    }
+   },
+   "wide_20p2_up": {
+    "whole": {
+     "mse_nm2": 1083.7928329496717,
+     "gain_vs_main_pct": 3.388581496547838
+    },
+    "physical": {
+     "mse_nm2": 1229.9111933856311,
+     "gain_vs_main_pct": 19.526541105467878
+    }
+   },
+   "radius_23p6_up": {
+    "whole": {
+     "mse_nm2": 1088.5354362880898,
+     "gain_vs_main_pct": 2.965816534468535
+    },
+    "physical": {
+     "mse_nm2": 1351.7287887372077,
+     "gain_vs_main_pct": 11.555979243053683
+    }
+   }
+  },
+  "50": {
+   "main_only_mse_nm2": {
+    "whole": 1132.7753838366116,
+    "physical": 1726.8972458819007
+   },
+   "ground_null_65m": {
+    "whole": {
+     "mse_nm2": 1132.7753838353565,
+     "gain_vs_main_pct": 1.1080025785759062e-10
+    },
+    "physical": {
+     "mse_nm2": 1726.8972458327335,
+     "gain_vs_main_pct": 2.8471447421907214e-09
+    }
+   },
+   "in_pupil_18p5_up": {
+    "whole": {
+     "mse_nm2": 1075.3882228592938,
+     "gain_vs_main_pct": 5.066067094692017
+    },
+    "physical": {
+     "mse_nm2": 1503.8426755473847,
+     "gain_vs_main_pct": 12.9164934894899
+    }
+   },
+   "in_pupil_18p5_down": {
+    "whole": {
+     "mse_nm2": 1117.379472232129,
+     "gain_vs_main_pct": 1.359131900654298
+    },
+    "physical": {
+     "mse_nm2": 1726.4463819358098,
+     "gain_vs_main_pct": 0.026108325041696023
+    }
+   },
+   "uniform_20p2": {
+    "whole": {
+     "mse_nm2": 1110.7289663955435,
+     "gain_vs_main_pct": 1.9462302726246383
+    },
+    "physical": {
+     "mse_nm2": 1600.1609890359741,
+     "gain_vs_main_pct": 7.338957610138774
+    }
+   },
+   "narrow_20p2_up": {
+    "whole": {
+     "mse_nm2": 1083.7513172140207,
+     "gain_vs_main_pct": 4.327783541389351
+    },
+    "physical": {
+     "mse_nm2": 1388.8116401193183,
+     "gain_vs_main_pct": 19.577633039186825
+    }
+   },
+   "narrow_20p2_down": {
+    "whole": {
+     "mse_nm2": 1126.1355574005702,
+     "gain_vs_main_pct": 0.5861556077916275
+    },
+    "physical": {
+     "mse_nm2": 1726.5401264725533,
+     "gain_vs_main_pct": 0.02067982968870785
+    }
+   },
+   "narrow_20p2_cross": {
+    "whole": {
+     "mse_nm2": 1122.049420969768,
+     "gain_vs_main_pct": 0.9468746425717267
+    },
+    "physical": {
+     "mse_nm2": 1711.5348244592333,
+     "gain_vs_main_pct": 0.8895967295854956
+    }
+   },
+   "wide_20p2_up": {
+    "whole": {
+     "mse_nm2": 1089.8528370115146,
+     "gain_vs_main_pct": 3.789148973181433
+    },
+    "physical": {
+     "mse_nm2": 1349.84785608542,
+     "gain_vs_main_pct": 21.8339215431389
+    }
+   },
+   "radius_23p6_up": {
+    "whole": {
+     "mse_nm2": 1096.5749064383253,
+     "gain_vs_main_pct": 3.1957330565993036
+    },
+    "physical": {
+     "mse_nm2": 1510.4427262078207,
+     "gain_vs_main_pct": 12.534302211104631
+    }
+   }
+  },
+  "100": {
+   "main_only_mse_nm2": {
+    "whole": 1155.385081170578,
+    "physical": 2042.6310616836836
+   },
+   "ground_null_65m": {
+    "whole": {
+     "mse_nm2": 1155.3850811490993,
+     "gain_vs_main_pct": 1.8590018413533471e-09
+    },
+    "physical": {
+     "mse_nm2": 2042.6310610412038,
+     "gain_vs_main_pct": 3.1453539772741124e-08
+    }
+   },
+   "in_pupil_18p5_up": {
+    "whole": {
+     "mse_nm2": 1094.0413254927334,
+     "gain_vs_main_pct": 5.309377512101343
+    },
+    "physical": {
+     "mse_nm2": 1806.5725732683422,
+     "gain_vs_main_pct": 11.556589579165855
+    }
+   },
+   "in_pupil_18p5_down": {
+    "whole": {
+     "mse_nm2": 1142.229837343877,
+     "gain_vs_main_pct": 1.1386025353012696
+    },
+    "physical": {
+     "mse_nm2": 2042.2040668506907,
+     "gain_vs_main_pct": 0.020904158416201746
+    }
+   },
+   "uniform_20p2": {
+    "whole": {
+     "mse_nm2": 1130.3205449201396,
+     "gain_vs_main_pct": 2.169366444046883
+    },
+    "physical": {
+     "mse_nm2": 1869.857776322313,
+     "gain_vs_main_pct": 8.458369629362162
+    }
+   },
+   "narrow_20p2_up": {
+    "whole": {
+     "mse_nm2": 1097.0651179703455,
+     "gain_vs_main_pct": 5.047664553634846
+    },
+    "physical": {
+     "mse_nm2": 1586.2491680233707,
+     "gain_vs_main_pct": 22.342845079626372
+    }
+   },
+   "narrow_20p2_down": {
+    "whole": {
+     "mse_nm2": 1149.8900109045735,
+     "gain_vs_main_pct": 0.47560509093964587
+    },
+    "physical": {
+     "mse_nm2": 2042.2771340383078,
+     "gain_vs_main_pct": 0.017327047062720702
+    }
+   },
+   "narrow_20p2_cross": {
+    "whole": {
+     "mse_nm2": 1144.7585413384168,
+     "gain_vs_main_pct": 0.919740094046817
+    },
+    "physical": {
+     "mse_nm2": 2027.0397314545553,
+     "gain_vs_main_pct": 0.7632964425928535
+    }
+   },
+   "wide_20p2_up": {
+    "whole": {
+     "mse_nm2": 1102.475780765415,
+     "gain_vs_main_pct": 4.5793650331331754
+    },
+    "physical": {
+     "mse_nm2": 1538.34915030304,
+     "gain_vs_main_pct": 24.68786071259379
+    }
+   },
+   "radius_23p6_up": {
+    "whole": {
+     "mse_nm2": 1113.5290584484028,
+     "gain_vs_main_pct": 3.6226902531724448
+    },
+    "physical": {
+     "mse_nm2": 1760.3696659689067,
+     "gain_vs_main_pct": 13.818520681954027
+    }
+   }
+  },
+  "250": {
+   "main_only_mse_nm2": {
+    "whole": 1313.457913028662,
+    "physical": 3379.412975421292
+   },
+   "ground_null_65m": {
+    "whole": {
+     "mse_nm2": 1313.4576400711267,
+     "gain_vs_main_pct": 2.0781597387387052e-05
+    },
+    "physical": {
+     "mse_nm2": 3379.409646650074,
+     "gain_vs_main_pct": 9.850146288625794e-05
+    }
+   },
+   "in_pupil_18p5_up": {
+    "whole": {
+     "mse_nm2": 1242.7848531023828,
+     "gain_vs_main_pct": 5.380687057061184
+    },
+    "physical": {
+     "mse_nm2": 3164.857326955378,
+     "gain_vs_main_pct": 6.348902901965281
+    }
+   },
+   "in_pupil_18p5_down": {
+    "whole": {
+     "mse_nm2": 1307.3277458390003,
+     "gain_vs_main_pct": 0.466719727282805
+    },
+    "physical": {
+     "mse_nm2": 3379.0856575085218,
+     "gain_vs_main_pct": 0.009685644079326927
+    }
+   },
+   "uniform_20p2": {
+    "whole": {
+     "mse_nm2": 1264.6567969677217,
+     "gain_vs_main_pct": 3.71546857930235
+    },
+    "physical": {
+     "mse_nm2": 3006.5190807071012,
+     "gain_vs_main_pct": 11.034280137594132
+    }
+   },
+   "narrow_20p2_up": {
+    "whole": {
+     "mse_nm2": 1199.5291331437784,
+     "gain_vs_main_pct": 8.673957403186128
+    },
+    "physical": {
+     "mse_nm2": 2515.8613390310366,
+     "gain_vs_main_pct": 25.55330297512991
+    }
+   },
+   "narrow_20p2_down": {
+    "whole": {
+     "mse_nm2": 1309.7500845861268,
+     "gain_vs_main_pct": 0.2822951847756938
+    },
+    "physical": {
+     "mse_nm2": 3379.06075759512,
+     "gain_vs_main_pct": 0.010422455874248282
+    }
+   },
+   "narrow_20p2_cross": {
+    "whole": {
+     "mse_nm2": 1303.0977496068663,
+     "gain_vs_main_pct": 0.7887701097256006
+    },
+    "physical": {
+     "mse_nm2": 3362.5638019669022,
+     "gain_vs_main_pct": 0.49858284787727136
+    }
+   },
+   "wide_20p2_up": {
+    "whole": {
+     "mse_nm2": 1197.3315425179844,
+     "gain_vs_main_pct": 8.841270767702436
+    },
+    "physical": {
+     "mse_nm2": 2391.9593326727027,
+     "gain_vs_main_pct": 29.219679569511303
+    }
+   },
+   "radius_23p6_up": {
+    "whole": {
+     "mse_nm2": 1231.8809826835295,
+     "gain_vs_main_pct": 6.210852250075282
+    },
+    "physical": {
+     "mse_nm2": 2779.3612837749242,
+     "gain_vs_main_pct": 17.756092434117576
+    }
+   }
+  },
+  "500": {
+   "main_only_mse_nm2": {
+    "whole": 1969.4609760916755,
+    "physical": 6166.631436714082
+   },
+   "ground_null_65m": {
+    "whole": {
+     "mse_nm2": 1969.3647222399559,
+     "gain_vs_main_pct": 0.004887319570590076
+    },
+    "physical": {
+     "mse_nm2": 6166.048265228181,
+     "gain_vs_main_pct": 0.00945688893339014
+    }
+   },
+   "in_pupil_18p5_up": {
+    "whole": {
+     "mse_nm2": 1893.2561661890177,
+     "gain_vs_main_pct": 3.869323171555472
+    },
+    "physical": {
+     "mse_nm2": 6016.91021918761,
+     "gain_vs_main_pct": 2.4279255062185423
+    }
+   },
+   "in_pupil_18p5_down": {
+    "whole": {
+     "mse_nm2": 1966.781353006525,
+     "gain_vs_main_pct": 0.1360587042688266
+    },
+    "physical": {
+     "mse_nm2": 6166.377088553998,
+     "gain_vs_main_pct": 0.0041245883217522206
+    }
+   },
+   "uniform_20p2": {
+    "whole": {
+     "mse_nm2": 1854.0690748355828,
+     "gain_vs_main_pct": 5.859060050282583
+    },
+    "physical": {
+     "mse_nm2": 5572.788135349974,
+     "gain_vs_main_pct": 9.629946389021427
+    }
+   },
+   "narrow_20p2_up": {
+    "whole": {
+     "mse_nm2": 1740.4821903846314,
+     "gain_vs_main_pct": 11.626469805024742
+    },
+    "physical": {
+     "mse_nm2": 5043.5735141481855,
+     "gain_vs_main_pct": 18.211854139353644
+    }
+   },
+   "narrow_20p2_down": {
+    "whole": {
+     "mse_nm2": 1967.2077154347444,
+     "gain_vs_main_pct": 0.11441001798383477
+    },
+    "physical": {
+     "mse_nm2": 6166.120563134802,
+     "gain_vs_main_pct": 0.008284483749720906
+    }
+   },
+   "narrow_20p2_cross": {
+    "whole": {
+     "mse_nm2": 1959.5154601936592,
+     "gain_vs_main_pct": 0.5049866952811066
+    },
+    "physical": {
+     "mse_nm2": 6148.99041451385,
+     "gain_vs_main_pct": 0.28607226459494983
+    }
+   },
+   "wide_20p2_up": {
+    "whole": {
+     "mse_nm2": 1698.4138238268224,
+     "gain_vs_main_pct": 13.762504337747094
+    },
+    "physical": {
+     "mse_nm2": 4737.562354502335,
+     "gain_vs_main_pct": 23.174225618601795
+    }
+   },
+   "radius_23p6_up": {
+    "whole": {
+     "mse_nm2": 1679.9426153574314,
+     "gain_vs_main_pct": 14.700385752693768
+    },
+    "physical": {
+     "mse_nm2": 4595.703638948868,
+     "gain_vs_main_pct": 25.47465036441825
+    }
+   }
+  }
+ },
+ "seconds": 20.681598901748657
+}

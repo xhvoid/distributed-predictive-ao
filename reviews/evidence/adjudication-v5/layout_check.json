@@ -1,0 +1,1359 @@
+{
+  "versions": {
+    "python": "3.14.3",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1"
+  },
+  "geometry": {
+    "null_clearance_m": 10.25,
+    "entry_m2": 194.46448714057254,
+    "first_possible_aligned_age_plus_lead_including_exposure_s": 4.525,
+    "first_possible_end_age_for_half_second_lead_s": 4.024,
+    "narrow_coverage_in_entry_by_order": {
+      "6": {
+        "area_m2": 3.1369359457230024,
+        "pct_whole": 0.2625950621561948,
+        "pct_entry": 1.6131150688996523
+      },
+      "12": {
+        "area_m2": 3.13641291932506,
+        "pct_whole": 0.26255127925725985,
+        "pct_entry": 1.6128461116182315
+      },
+      "24": {
+        "area_m2": 3.1363198834878743,
+        "pct_whole": 0.26254349116344117,
+        "pct_entry": 1.6127982695476542
+      },
+      "48": {
+        "area_m2": 3.1363239401498006,
+        "pct_whole": 0.2625438307493967,
+        "pct_entry": 1.6128003556159052
+      }
+    }
+  },
+  "shutter": {
+    "exact_north_gradient_nm_per_m": -45.83767862015922,
+    "2": {
+      "estimate": -45.77981328018123,
+      "relative_error_pct": -0.1262396825491452
+    },
+    "4": {
+      "estimate": -45.84756980061165,
+      "relative_error_pct": 0.021578711553882357
+    },
+    "8": {
+      "estimate": -45.8392932793482,
+      "relative_error_pct": 0.003522558815327592
+    },
+    "16": {
+      "estimate": -45.83669000624242,
+      "relative_error_pct": -0.002156771343042596
+    },
+    "32": {
+      "estimate": -45.83787338927081,
+      "relative_error_pct": 0.000424910504759346
+    }
+  },
+  "helper_optic": {
+    "pitch_m": 0.5,
+    "lenslets": 1,
+    "retained_fill_min": 0.6049382716049383,
+    "active_pixel_fraction": 1.0,
+    "available_electrons": 400.0,
+    "retained_electrons": 400.0,
+    "electrons_per_lenslet_min_median_max": [
+      400.0,
+      400.0,
+      400.0
+    ],
+    "slope_noise_nm_per_m_min_median_max": [
+      48.4813681109536,
+      48.4813681109536,
+      48.4813681109536
+    ],
+    "asymmetric_valid_ids_symmetric_difference": 0,
+    "pupil_samples": 49,
+    "pupil_samples_with_reflection_mismatch": 0
+  },
+  "native_8": {
+    "optics": {
+      "pitch_m": 4.875,
+      "lenslets": 52,
+      "retained_fill_min": 0.609375,
+      "active_pixel_fraction": 0.9744468681832347,
+      "available_electrons": 2433600.0,
+      "retained_electrons": 2371413.8984107194,
+      "electrons_per_lenslet_min_median_max": [
+        29576.31660953568,
+        48535.493923340604,
+        49293.8610158928
+      ],
+      "slope_noise_nm_per_m_min_median_max": [
+        4.367253930472722,
+        4.401240854967624,
+        5.638100580459912
+      ],
+      "asymmetric_valid_ids_symmetric_difference": 0,
+      "pupil_samples": 3209,
+      "pupil_samples_with_reflection_mismatch": 383
+    },
+    "active_coefficients": 1065,
+    "results": {
+      "10": {
+        "whole": {
+          "area_m2": 1194.590606527519,
+          "main_mse_nm2": 1121.8065286510237,
+          "narrow": {
+            "delta_nm2": 44.44922108815172,
+            "gain_pct": 3.9622893924144
+          },
+          "internal": {
+            "delta_nm2": 54.5140390588174,
+            "gain_pct": 4.85948669993664
+          },
+          "wide": {
+            "delta_nm2": 38.01335465848497,
+            "gain_pct": 3.3885838322046644
+          },
+          "shifted": {
+            "delta_nm2": 33.270754195349305,
+            "gain_pct": 2.9658192696879295
+          },
+          "mirror": {
+            "delta_nm2": 7.761529746371834,
+            "gain_pct": 0.6918777479130115
+          },
+          "narrow_vs_internal_pct": -0.9430234044382038
+        },
+        "entry": {
+          "area_m2": 3.8999957264915377,
+          "main_mse_nm2": 1528.2031855404448,
+          "narrow": {
+            "delta_nm2": 265.72815276115324,
+            "gain_pct": 17.388273710945004
+          },
+          "internal": {
+            "delta_nm2": 208.4762249843822,
+            "gain_pct": 13.641917969870947
+          },
+          "wide": {
+            "delta_nm2": 298.4252063124759,
+            "gain_pct": 19.527848726930813
+          },
+          "shifted": {
+            "delta_nm2": 176.61529743369286,
+            "gain_pct": 11.55705596643115
+          },
+          "mirror": {
+            "delta_nm2": 0.3557500605262338,
+            "gain_pct": 0.0232789765060216
+          },
+          "narrow_vs_internal_pct": 4.338164596762358
+        },
+        "covered": {
+          "area_m2": 0.3035327774287384,
+          "main_mse_nm2": 1500.3336177473607,
+          "narrow": {
+            "delta_nm2": 630.5876696976509,
+            "gain_pct": 42.029830048361596
+          },
+          "internal": {
+            "delta_nm2": 488.6781516075166,
+            "gain_pct": 32.5712991981897
+          },
+          "wide": {
+            "delta_nm2": 345.5471698528894,
+            "gain_pct": 23.03135554422241
+          },
+          "shifted": {
+            "delta_nm2": 421.5252246889927,
+            "gain_pct": 28.09543288924509
+          },
+          "mirror": {
+            "delta_nm2": 0.7487123496817496,
+            "gain_pct": 0.04990305761500469
+          },
+          "narrow_vs_internal_pct": 14.027455278981085
+        },
+        "whole_registered": {
+          "area_m2": 1194.590606527519,
+          "main_mse_nm2": 1120.2014453803754,
+          "narrow": {
+            "delta_nm2": 43.84132487900271,
+            "gain_pct": 3.913700081338135
+          },
+          "internal": {
+            "delta_nm2": 54.30284417269542,
+            "gain_pct": 4.847596331591624
+          },
+          "wide": {
+            "delta_nm2": 37.46342199258708,
+            "gain_pct": 3.3443468714563216
+          },
+          "shifted": {
+            "delta_nm2": 32.900713261928445,
+            "gain_pct": 2.9370354231918245
+          },
+          "mirror": {
+            "delta_nm2": 7.692234412772392,
+            "gain_pct": 0.6866831358319144
+          },
+          "narrow_vs_internal_pct": -0.981474155406494
+        },
+        "entry_registered": {
+          "area_m2": 3.9001740300360153,
+          "main_mse_nm2": 1528.4925812698636,
+          "narrow": {
+            "delta_nm2": 265.74379094333915,
+            "gain_pct": 17.38600462964371
+          },
+          "internal": {
+            "delta_nm2": 208.48027719855716,
+            "gain_pct": 13.639600201746013
+          },
+          "wide": {
+            "delta_nm2": 298.46186216206513,
+            "gain_pct": 19.526549609688296
+          },
+          "shifted": {
+            "delta_nm2": 176.62286704157884,
+            "gain_pct": 11.555363055464847
+          },
+          "mirror": {
+            "delta_nm2": 0.3566782635920467,
+            "gain_pct": 0.023335295700010545
+          },
+          "narrow_vs_internal_pct": 4.338104544038298
+        },
+        "covered_fraction_of_entry_integrated_gain_pct": 18.469254708972787
+      },
+      "50": {
+        "whole": {
+          "area_m2": 1194.5906065275192,
+          "main_mse_nm2": 1132.7740686423115,
+          "narrow": {
+            "delta_nm2": 49.024128826398865,
+            "gain_pct": 4.327794057393707
+          },
+          "internal": {
+            "delta_nm2": 57.38723361361515,
+            "gain_pct": 5.066079388840242
+          },
+          "wide": {
+            "delta_nm2": 42.92260324845259,
+            "gain_pct": 3.789158353518593
+          },
+          "shifted": {
+            "delta_nm2": 36.2005233302944,
+            "gain_pct": 3.195740821793582
+          },
+          "mirror": {
+            "delta_nm2": 6.63983480352887,
+            "gain_pct": 0.5861570270130791
+          },
+          "narrow_vs_internal_pct": -0.7776833893445534
+        },
+        "entry": {
+          "area_m2": 19.499465798794724,
+          "main_mse_nm2": 1726.8655340217165,
+          "narrow": {
+            "delta_nm2": 338.0948636987147,
+            "gain_pct": 19.578528671617054
+          },
+          "internal": {
+            "delta_nm2": 223.0606741288368,
+            "gain_pct": 12.917084146635801
+          },
+          "wide": {
+            "delta_nm2": 377.05948213280226,
+            "gain_pct": 21.834906928431433
+          },
+          "shifted": {
+            "delta_nm2": 216.46044423252306,
+            "gain_pct": 12.534875470495141
+          },
+          "mirror": {
+            "delta_nm2": 0.3571282012010744,
+            "gain_pct": 0.02068071857160497
+          },
+          "narrow_vs_internal_pct": 7.649542346742521
+        },
+        "covered": {
+          "area_m2": 1.605424800017502,
+          "main_mse_nm2": 1715.778149721445,
+          "narrow": {
+            "delta_nm2": 777.6166417494203,
+            "gain_pct": 45.321514432134805
+          },
+          "internal": {
+            "delta_nm2": 509.8362459058696,
+            "gain_pct": 29.71457854202427
+          },
+          "wide": {
+            "delta_nm2": 429.3574732870128,
+            "gain_pct": 25.024066972569766
+          },
+          "shifted": {
+            "delta_nm2": 498.8742267624634,
+            "gain_pct": 29.07568363913803
+          },
+          "mirror": {
+            "delta_nm2": 0.730518155678279,
+            "gain_pct": 0.042576492525964266
+          },
+          "narrow_vs_internal_pct": 22.20508259944356
+        },
+        "whole_registered": {
+          "area_m2": 1194.590606527519,
+          "main_mse_nm2": 1131.173386259427,
+          "narrow": {
+            "delta_nm2": 48.043705401822194,
+            "gain_pct": 4.2472450276339595
+          },
+          "internal": {
+            "delta_nm2": 57.31416506752759,
+            "gain_pct": 5.066788678352355
+          },
+          "wide": {
+            "delta_nm2": 42.11883407103928,
+            "gain_pct": 3.723464022639197
+          },
+          "shifted": {
+            "delta_nm2": 35.708789947195974,
+            "gain_pct": 3.1567919101489896
+          },
+          "mirror": {
+            "delta_nm2": 6.574887708379607,
+            "gain_pct": 0.581244908008444
+          },
+          "narrow_vs_internal_pct": -0.8632844494659098
+        },
+        "entry_registered": {
+          "area_m2": 19.500870150180074,
+          "main_mse_nm2": 1727.0677259342497,
+          "narrow": {
+            "delta_nm2": 338.1259425715966,
+            "gain_pct": 19.5780360835988
+          },
+          "internal": {
+            "delta_nm2": 223.06125662435676,
+            "gain_pct": 12.915605640403752
+          },
+          "wide": {
+            "delta_nm2": 377.10193068457255,
+            "gain_pct": 21.834808503562357
+          },
+          "shifted": {
+            "delta_nm2": 216.46082095074314,
+            "gain_pct": 12.533429795502062
+          },
+          "mirror": {
+            "delta_nm2": 0.35779250104164884,
+            "gain_pct": 0.020716761460417107
+          },
+          "narrow_vs_internal_pct": 7.650544615013313
+        },
+        "covered_fraction_of_entry_integrated_gain_pct": 18.93626083373101
+      },
+      "100": {
+        "whole": {
+          "area_m2": 1194.590606527519,
+          "main_mse_nm2": 1155.3844532232458,
+          "narrow": {
+            "delta_nm2": 58.32003732044393,
+            "gain_pct": 5.047673712221504
+          },
+          "internal": {
+            "delta_nm2": 61.34383335407969,
+            "gain_pct": 5.309387120706453
+          },
+          "wide": {
+            "delta_nm2": 52.909368252715154,
+            "gain_pct": 4.579373394294055
+          },
+          "shifted": {
+            "delta_nm2": 41.85607594773844,
+            "gain_pct": 3.6226968288321704
+          },
+          "mirror": {
+            "delta_nm2": 5.495077187833418,
+            "gain_pct": 0.4756059485224567
+          },
+          "narrow_vs_internal_pct": -0.27638791272643704
+        },
+        "entry": {
+          "area_m2": 38.995726074177384,
+          "main_mse_nm2": 2042.6616977829462,
+          "narrow": {
+            "delta_nm2": 456.40454619870815,
+            "gain_pct": 22.34361895041544
+          },
+          "internal": {
+            "delta_nm2": 236.0701948219292,
+            "gain_pct": 11.556989347680718
+          },
+          "wide": {
+            "delta_nm2": 504.3070757342271,
+            "gain_pct": 24.68872238029378
+          },
+          "shifted": {
+            "delta_nm2": 282.2754035400451,
+            "gain_pct": 13.818999193376941
+          },
+          "mirror": {
+            "delta_nm2": 0.35394355411559275,
+            "gain_pct": 0.01732756601348888
+          },
+          "narrow_vs_internal_pct": 12.196135707250326
+        },
+        "covered": {
+          "area_m2": 3.1363323482535073,
+          "main_mse_nm2": 2101.0544892926637,
+          "narrow": {
+            "delta_nm2": 1055.3168514691565,
+            "gain_pct": 50.22796204702131
+          },
+          "internal": {
+            "delta_nm2": 539.2419781760248,
+            "gain_pct": 25.665301919778614
+          },
+          "wide": {
+            "delta_nm2": 569.9385659389474,
+            "gain_pct": 27.126310566596565
+          },
+          "shifted": {
+            "delta_nm2": 640.6485410713319,
+            "gain_pct": 30.49176231916818
+          },
+          "mirror": {
+            "delta_nm2": 0.7148670521823559,
+            "gain_pct": 0.0340242033619519
+          },
+          "narrow_vs_internal_pct": 33.04333072118606
+        },
+        "whole_registered": {
+          "area_m2": 1194.590606527519,
+          "main_mse_nm2": 1153.0491304122295,
+          "narrow": {
+            "delta_nm2": 57.15292433565867,
+            "gain_pct": 4.9566772853144405
+          },
+          "internal": {
+            "delta_nm2": 61.327948725831895,
+            "gain_pct": 5.318762844381695
+          },
+          "wide": {
+            "delta_nm2": 51.89016129356129,
+            "gain_pct": 4.500255880251166
+          },
+          "shifted": {
+            "delta_nm2": 41.16138513796304,
+            "gain_pct": 3.569785887895976
+          },
+          "mirror": {
+            "delta_nm2": 5.424417942109594,
+            "gain_pct": 0.4704411806086959
+          },
+          "narrow_vs_internal_pct": -0.3824258849428942
+        },
+        "entry_registered": {
+          "area_m2": 38.99418325456294,
+          "main_mse_nm2": 2042.843821892441,
+          "narrow": {
+            "delta_nm2": 456.4986746477986,
+            "gain_pct": 22.346234683026786
+          },
+          "internal": {
+            "delta_nm2": 236.08263511597238,
+            "gain_pct": 11.556567985567842
+          },
+          "wide": {
+            "delta_nm2": 504.4169057319421,
+            "gain_pct": 24.691897653960766
+          },
+          "shifted": {
+            "delta_nm2": 282.2817800798638,
+            "gain_pct": 13.818079338946468
+          },
+          "mirror": {
+            "delta_nm2": 0.3542547752345059,
+            "gain_pct": 0.01734125592167554
+          },
+          "narrow_vs_internal_pct": 12.199511542811107
+        },
+        "covered_fraction_of_entry_integrated_gain_pct": 18.596789606226366
+      },
+      "250": {
+        "whole": {
+          "area_m2": 1194.590606527519,
+          "main_mse_nm2": 1313.4587085075405,
+          "narrow": {
+            "delta_nm2": 113.92892440602378,
+            "gain_pct": 8.673963153015992
+          },
+          "internal": {
+            "delta_nm2": 70.67314942898541,
+            "gain_pct": 5.380690612595659
+          },
+          "wide": {
+            "delta_nm2": 116.12654650004994,
+            "gain_pct": 8.841278812030753
+          },
+          "shifted": {
+            "delta_nm2": 81.57703411378534,
+            "gain_pct": 6.210856388967101
+          },
+          "mirror": {
+            "delta_nm2": 3.707833128483256,
+            "gain_pct": 0.2822953705713673
+          },
+          "narrow_vs_internal_pct": 3.480550177064314
+        },
+        "entry": {
+          "area_m2": 97.43318527796646,
+          "main_mse_nm2": 3379.4493491993167,
+          "narrow": {
+            "delta_nm2": 863.5628009021369,
+            "gain_pct": 25.553358303971574
+          },
+          "internal": {
+            "delta_nm2": 214.5584220946883,
+            "gain_pct": 6.348916640680619
+          },
+          "wide": {
+            "delta_nm2": 987.4668372311949,
+            "gain_pct": 29.219755504403476
+          },
+          "shifted": {
+            "delta_nm2": 600.0594604195078,
+            "gain_pct": 17.75613120408738
+          },
+          "mirror": {
+            "delta_nm2": 0.3522221741374362,
+            "gain_pct": 0.010422472353991255
+          },
+          "narrow_vs_internal_pct": 20.50637427183579
+        },
+        "covered": {
+          "area_m2": 3.1364514176308327,
+          "main_mse_nm2": 2076.6281239349246,
+          "narrow": {
+            "delta_nm2": 1042.4869463700188,
+            "gain_pct": 50.20094519353082
+          },
+          "internal": {
+            "delta_nm2": 537.3323810438335,
+            "gain_pct": 25.875233743134643
+          },
+          "wide": {
+            "delta_nm2": 563.0776633058581,
+            "gain_pct": 27.114997471906687
+          },
+          "shifted": {
+            "delta_nm2": 637.3948348049124,
+            "gain_pct": 30.69373988815758
+          },
+          "mirror": {
+            "delta_nm2": 0.6983051714838989,
+            "gain_pct": 0.03362687634995074
+          },
+          "narrow_vs_internal_pct": 32.817252153079345
+        },
+        "whole_registered": {
+          "area_m2": 1194.590606527519,
+          "main_mse_nm2": 1309.7279711407161,
+          "narrow": {
+            "delta_nm2": 113.41657116984865,
+            "gain_pct": 8.659551728979855
+          },
+          "internal": {
+            "delta_nm2": 70.8074729722282,
+            "gain_pct": 5.406273251578949
+          },
+          "wide": {
+            "delta_nm2": 115.5110973073149,
+            "gain_pct": 8.819472428821213
+          },
+          "shifted": {
+            "delta_nm2": 80.18956622665787,
+            "gain_pct": 6.12261232817806
+          },
+          "mirror": {
+            "delta_nm2": 3.712634267478789,
+            "gain_pct": 0.2834660593104113
+          },
+          "narrow_vs_internal_pct": 3.439211657294397
+        },
+        "entry_registered": {
+          "area_m2": 97.42875059838521,
+          "main_mse_nm2": 3379.639561136709,
+          "narrow": {
+            "delta_nm2": 863.7009589928223,
+            "gain_pct": 25.556008070349517
+          },
+          "internal": {
+            "delta_nm2": 214.56721972174756,
+            "gain_pct": 6.348819625296964
+          },
+          "wide": {
+            "delta_nm2": 987.609571549139,
+            "gain_pct": 29.22233432540854
+          },
+          "shifted": {
+            "delta_nm2": 600.0173390978941,
+            "gain_pct": 17.753885532576856
+          },
+          "mirror": {
+            "delta_nm2": 0.35191764114186386,
+            "gain_pct": 0.010412874946448424
+          },
+          "narrow_vs_internal_pct": 20.509286020959518
+        },
+        "covered_fraction_of_entry_integrated_gain_pct": 3.8860498152844913
+      },
+      "500": {
+        "whole": {
+          "area_m2": 1194.590606527519,
+          "main_mse_nm2": 1969.4607023897393,
+          "narrow": {
+            "delta_nm2": 228.97907156752342,
+            "gain_pct": 11.626485935448255
+          },
+          "internal": {
+            "delta_nm2": 76.20490624131918,
+            "gain_pct": 3.8693286009135552
+          },
+          "wide": {
+            "delta_nm2": 271.04746590502396,
+            "gain_pct": 13.762522175544582
+          },
+          "shifted": {
+            "delta_nm2": 289.5187281229346,
+            "gain_pct": 14.700406449929831
+          },
+          "mirror": {
+            "delta_nm2": 2.2532635009439845,
+            "gain_pct": 0.11441017828941089
+          },
+          "narrow_vs_internal_pct": 8.069388491349303
+        },
+        "entry": {
+          "area_m2": 194.4644871405726,
+          "main_mse_nm2": 6166.65910752233,
+          "narrow": {
+            "delta_nm2": 1123.0659416077958,
+            "gain_pct": 18.211902458461445
+          },
+          "internal": {
+            "delta_nm2": 149.72229269330865,
+            "gain_pct": 2.427932046878862
+          },
+          "wide": {
+            "delta_nm2": 1429.0790790917752,
+            "gain_pct": 23.17428374382701
+          },
+          "shifted": {
+            "delta_nm2": 1570.939119625636,
+            "gain_pct": 25.474719653456177
+          },
+          "mirror": {
+            "delta_nm2": 0.510877191142212,
+            "gain_pct": 0.008284505146701301
+          },
+          "narrow_vs_internal_pct": 16.176730433925055
+        },
+        "covered": {
+          "area_m2": 3.136451417630833,
+          "main_mse_nm2": 2044.8460463705815,
+          "narrow": {
+            "delta_nm2": 1015.5108316625265,
+            "gain_pct": 49.66197007666994
+          },
+          "internal": {
+            "delta_nm2": 535.2311366250257,
+            "gain_pct": 26.17464222184418
+          },
+          "wide": {
+            "delta_nm2": 549.7546137109857,
+            "gain_pct": 26.88489016993484
+          },
+          "shifted": {
+            "delta_nm2": 637.1002138354995,
+            "gain_pct": 31.1563902312497
+          },
+          "mirror": {
+            "delta_nm2": 0.696366351938047,
+            "gain_pct": 0.03405470808787952
+          },
+          "narrow_vs_internal_pct": 31.814715921059065
+        },
+        "whole_registered": {
+          "area_m2": 1194.590606527519,
+          "main_mse_nm2": 1966.3680373502282,
+          "narrow": {
+            "delta_nm2": 229.19897082675638,
+            "gain_pct": 11.655954860597337
+          },
+          "internal": {
+            "delta_nm2": 76.24278447986435,
+            "gain_pct": 3.877340509592753
+          },
+          "wide": {
+            "delta_nm2": 271.38735381871345,
+            "gain_pct": 13.80145266114173
+          },
+          "shifted": {
+            "delta_nm2": 287.60728311858077,
+            "gain_pct": 14.626320081267435
+          },
+          "mirror": {
+            "delta_nm2": 2.252519588421945,
+            "gain_pct": 0.11455228856635195
+          },
+          "narrow_vs_internal_pct": 8.092383619266034
+        },
+        "entry_registered": {
+          "area_m2": 194.456082199055,
+          "main_mse_nm2": 6166.738068706474,
+          "narrow": {
+            "delta_nm2": 1123.1937014427347,
+            "gain_pct": 18.213741023677596
+          },
+          "internal": {
+            "delta_nm2": 149.74027727068818,
+            "gain_pct": 2.428192597161784
+          },
+          "wide": {
+            "delta_nm2": 1429.2241558804278,
+            "gain_pct": 23.17633958110077
+          },
+          "shifted": {
+            "delta_nm2": 1570.9402622298815,
+            "gain_pct": 25.47441199427171
+          },
+          "mirror": {
+            "delta_nm2": 0.5114436861743356,
+            "gain_pct": 0.008293585368408801
+          },
+          "narrow_vs_internal_pct": 16.178390917104846
+        },
+        "covered_fraction_of_entry_integrated_gain_pct": 1.4584030550918963
+      }
+    }
+  },
+  "native_16": {
+    "optics": {
+      "pitch_m": 2.4375,
+      "lenslets": 208,
+      "retained_fill_min": 0.484375,
+      "active_pixel_fraction": 0.9903524468995565,
+      "available_electrons": 2433600.0,
+      "retained_electrons": 2410121.7147747604,
+      "electrons_per_lenslet_min_median_max": [
+        5869.571306309811,
+        12117.824632381546,
+        12307.165642262507
+      ],
+      "slope_noise_nm_per_m_min_median_max": [
+        8.74028993878264,
+        8.808308785165773,
+        12.656151677638348
+      ],
+      "asymmetric_valid_ids_symmetric_difference": 0,
+      "pupil_samples": 12853,
+      "pupil_samples_with_reflection_mismatch": 1579
+    },
+    "active_coefficients": 1061,
+    "results": {
+      "10": {
+        "whole": {
+          "area_m2": 1194.590606527519,
+          "main_mse_nm2": 178.10258834255546,
+          "narrow": {
+            "delta_nm2": 2.7808180529826543,
+            "gain_pct": 1.5613574619331971
+          },
+          "internal": {
+            "delta_nm2": 2.2375823171083384,
+            "gain_pct": 1.256344637060895
+          },
+          "narrow_vs_internal_pct": 0.30889359296170116
+        },
+        "entry": {
+          "area_m2": 3.8999957264915377,
+          "main_mse_nm2": 461.14627415516725,
+          "narrow": {
+            "delta_nm2": 36.80773595488406,
+            "gain_pct": 7.9817918993960975
+          },
+          "internal": {
+            "delta_nm2": 13.734486195281692,
+            "gain_pct": 2.9783361516784783
+          },
+          "narrow_vs_internal_pct": 5.157050033217071
+        }
+      },
+      "500": {
+        "whole": {
+          "area_m2": 1194.590606527519,
+          "main_mse_nm2": 938.7413215935413,
+          "narrow": {
+            "delta_nm2": 120.39029749608679,
+            "gain_pct": 12.82465091573051
+          },
+          "internal": {
+            "delta_nm2": 3.437956411427907,
+            "gain_pct": 0.36623043349065254
+          },
+          "narrow_vs_internal_pct": 12.504214722020915
+        },
+        "entry": {
+          "area_m2": 194.4644871405726,
+          "main_mse_nm2": 4785.42006241121,
+          "narrow": {
+            "delta_nm2": 705.9997157335879,
+            "gain_pct": 14.75313988168175
+          },
+          "internal": {
+            "delta_nm2": 8.316101506603804,
+            "gain_pct": 0.17377996911756174
+          },
+          "narrow_vs_internal_pct": 14.6047400252698
+        }
+      }
+    }
+  },
+  "native_32": {
+    "optics": {
+      "pitch_m": 1.21875,
+      "lenslets": 814,
+      "retained_fill_min": 0.375,
+      "active_pixel_fraction": 0.9925534190111407,
+      "available_electrons": 2433600.0,
+      "retained_electrons": 2415478.0005055126,
+      "electrons_per_lenslet_min_median_max": [
+        1277.5299904730425,
+        3028.219236676842,
+        3075.5351622499174
+      ],
+      "slope_noise_nm_per_m_min_median_max": [
+        17.484149615165553,
+        17.62021508840995,
+        27.128095798593577
+      ],
+      "asymmetric_valid_ids_symmetric_difference": 4,
+      "pupil_samples": 51433,
+      "pupil_samples_with_reflection_mismatch": 6461
+    },
+    "active_coefficients": 1063,
+    "results": {
+      "10": {
+        "whole": {
+          "area_m2": 1194.590606527519,
+          "main_mse_nm2": 108.48443768108086,
+          "narrow": {
+            "delta_nm2": 0.4123630552052392,
+            "gain_pct": 0.3801126355261122
+          },
+          "internal": {
+            "delta_nm2": 0.29317857900203415,
+            "gain_pct": 0.27024943417590575
+          },
+          "narrow_vs_internal_pct": 0.11016091058775282
+        },
+        "entry": {
+          "area_m2": 3.8999957264915377,
+          "main_mse_nm2": 330.542943207696,
+          "narrow": {
+            "delta_nm2": 14.88016589279701,
+            "gain_pct": 4.5017345547888725
+          },
+          "internal": {
+            "delta_nm2": 4.146495390287821,
+            "gain_pct": 1.2544498303454565
+          },
+          "narrow_vs_internal_pct": 3.288537781058754
+        }
+      },
+      "500": {
+        "whole": {
+          "area_m2": 1194.590606527519,
+          "main_mse_nm2": 798.7416410192466,
+          "narrow": {
+            "delta_nm2": 98.98103566454726,
+            "gain_pct": 12.39212162999803
+          },
+          "internal": {
+            "delta_nm2": 0.9293391723672519,
+            "gain_pct": 0.11635040977472445
+          },
+          "narrow_vs_internal_pct": 12.290070767923387
+        },
+        "entry": {
+          "area_m2": 194.4644871405726,
+          "main_mse_nm2": 4296.822691092109,
+          "narrow": {
+            "delta_nm2": 591.0136793451541,
+            "gain_pct": 13.754667619178349
+          },
+          "internal": {
+            "delta_nm2": 3.9982547392107386,
+            "gain_pct": 0.0930514248935535
+          },
+          "narrow_vs_internal_pct": 13.674340362837208
+        }
+      }
+    }
+  },
+  "reverse_wind_actual_8": {
+    "optics": {
+      "pitch_m": 4.875,
+      "lenslets": 52,
+      "retained_fill_min": 0.609375,
+      "active_pixel_fraction": 0.9744468681832347,
+      "available_electrons": 2433600.0,
+      "retained_electrons": 2371413.8984107194,
+      "electrons_per_lenslet_min_median_max": [
+        29576.31660953568,
+        48535.493923340604,
+        49293.8610158928
+      ],
+      "slope_noise_nm_per_m_min_median_max": [
+        4.367253930472722,
+        4.401240854967624,
+        5.638100580459912
+      ],
+      "asymmetric_valid_ids_symmetric_difference": 0,
+      "pupil_samples": 3209,
+      "pupil_samples_with_reflection_mismatch": 383
+    },
+    "active_coefficients": 1065,
+    "results": {
+      "10": {
+        "whole": {
+          "area_m2": 1194.590606527519,
+          "main_mse_nm2": 1154.24968935886,
+          "narrow": {
+            "delta_nm2": 7.351844915970884,
+            "gain_pct": 0.6369371361975018
+          },
+          "mirror": {
+            "delta_nm2": 54.35599553417369,
+            "gain_pct": 4.709205992021214
+          }
+        },
+        "entry": {
+          "area_m2": 3.8999957264915377,
+          "main_mse_nm2": 1742.7931504817689,
+          "narrow": {
+            "delta_nm2": 0.43310005532549845,
+            "gain_pct": 0.024850915623909498
+          },
+          "mirror": {
+            "delta_nm2": 295.1003212921893,
+            "gain_pct": 16.932607361384985
+          }
+        }
+      },
+      "500": {
+        "whole": {
+          "area_m2": 1194.590606527519,
+          "main_mse_nm2": 2055.832996923348,
+          "narrow": {
+            "delta_nm2": 2.3517303053007015,
+            "gain_pct": 0.11439306153856746
+          },
+          "mirror": {
+            "delta_nm2": 243.5511320982423,
+            "gain_pct": 11.84683446869119
+          }
+        },
+        "entry": {
+          "area_m2": 194.4644871405726,
+          "main_mse_nm2": 6442.4320247037795,
+          "narrow": {
+            "delta_nm2": 0.5978604149187008,
+            "gain_pct": 0.009280042267053493
+          },
+          "mirror": {
+            "delta_nm2": 1150.8700612944513,
+            "gain_pct": 17.863906935787465
+          }
+        }
+      }
+    }
+  },
+  "symmetric_midpoints_8": {
+    "optics": {
+      "pitch_m": 4.875,
+      "lenslets": 52,
+      "retained_fill_min": 0.703125,
+      "active_pixel_fraction": 0.9752168525402726,
+      "available_electrons": 2433600.0,
+      "retained_electrons": 2373287.7323420076,
+      "electrons_per_lenslet_min_median_max": [
+        33925.650557620815,
+        48249.81412639405,
+        48249.81412639405
+      ],
+      "slope_noise_nm_per_m_min_median_max": [
+        4.414251163587757,
+        4.414251163587757,
+        5.264301691487877
+      ],
+      "asymmetric_valid_ids_symmetric_difference": 0,
+      "pupil_samples": 3228,
+      "pupil_samples_with_reflection_mismatch": 0
+    },
+    "active_coefficients": 1061,
+    "results": {
+      "10": {
+        "whole": {
+          "area_m2": 1194.590606527519,
+          "main_mse_nm2": 1144.329681518562,
+          "narrow": {
+            "delta_nm2": 51.04830745040404,
+            "gain_pct": 4.460979058295622
+          },
+          "mirror": {
+            "delta_nm2": 7.976865421941399,
+            "gain_pct": 0.6970775599699419
+          },
+          "internal": {
+            "delta_nm2": 61.54159947626705,
+            "gain_pct": 5.3779606061252725
+          },
+          "narrow_vs_internal_pct": -0.9690993279193789
+        },
+        "entry": {
+          "area_m2": 3.8999957264915377,
+          "main_mse_nm2": 1583.4821825285767,
+          "narrow": {
+            "delta_nm2": 258.4378549146476,
+            "gain_pct": 16.320856512699258
+          },
+          "mirror": {
+            "delta_nm2": 0.37678749590283783,
+            "gain_pct": 0.023794868048415067
+          },
+          "internal": {
+            "delta_nm2": 218.97721438974708,
+            "gain_pct": 13.828839806714733
+          },
+          "narrow_vs_internal_pct": 2.8919382080905427
+        }
+      },
+      "500": {
+        "whole": {
+          "area_m2": 1194.590606527519,
+          "main_mse_nm2": 2001.3148576424958,
+          "narrow": {
+            "delta_nm2": 226.30911382993816,
+            "gain_pct": 11.308021472269747
+          },
+          "mirror": {
+            "delta_nm2": 2.1641609560766093,
+            "gain_pct": 0.10813695545267388
+          },
+          "internal": {
+            "delta_nm2": 82.28945134317388,
+            "gain_pct": 4.111769371467567
+          },
+          "narrow_vs_internal_pct": 7.504833548008831
+        },
+        "entry": {
+          "area_m2": 194.4644871405726,
+          "main_mse_nm2": 6207.944298559041,
+          "narrow": {
+            "delta_nm2": 1067.2429162114386,
+            "gain_pct": 17.19156720621933
+          },
+          "mirror": {
+            "delta_nm2": 0.518421056788623,
+            "gain_pct": 0.008350929580810776
+          },
+          "internal": {
+            "delta_nm2": 144.40407334548775,
+            "gain_pct": 2.326117413440809
+          },
+          "narrow_vs_internal_pct": 15.21947259504573
+        }
+      }
+    }
+  },
+  "symmetric_midpoints_8_reversal": {
+    "optics": {
+      "pitch_m": 4.875,
+      "lenslets": 52,
+      "retained_fill_min": 0.703125,
+      "active_pixel_fraction": 0.9752168525402726,
+      "available_electrons": 2433600.0,
+      "retained_electrons": 2373287.7323420076,
+      "electrons_per_lenslet_min_median_max": [
+        33925.650557620815,
+        48249.81412639405,
+        48249.81412639405
+      ],
+      "slope_noise_nm_per_m_min_median_max": [
+        4.414251163587757,
+        4.414251163587757,
+        5.264301691487877
+      ],
+      "asymmetric_valid_ids_symmetric_difference": 0,
+      "pupil_samples": 3228,
+      "pupil_samples_with_reflection_mismatch": 0
+    },
+    "active_coefficients": 1061,
+    "results": {
+      "10": {
+        "whole": {
+          "area_m2": 1194.590606527519,
+          "main_mse_nm2": 1144.3296815185604,
+          "narrow": {
+            "delta_nm2": 7.976865421941403,
+            "gain_pct": 0.6970775599699433
+          },
+          "mirror": {
+            "delta_nm2": 51.04830745040421,
+            "gain_pct": 4.460979058295643
+          }
+        },
+        "entry": {
+          "area_m2": 3.8999957264915377,
+          "main_mse_nm2": 1583.482182528577,
+          "narrow": {
+            "delta_nm2": 0.37678749590283944,
+            "gain_pct": 0.023794868048415165
+          },
+          "mirror": {
+            "delta_nm2": 258.43785491464644,
+            "gain_pct": 16.320856512699187
+          }
+        }
+      },
+      "500": {
+        "whole": {
+          "area_m2": 1194.590606527519,
+          "main_mse_nm2": 2001.3148576424978,
+          "narrow": {
+            "delta_nm2": 2.1641609560766177,
+            "gain_pct": 0.10813695545267418
+          },
+          "mirror": {
+            "delta_nm2": 226.3091138299379,
+            "gain_pct": 11.308021472269722
+          }
+        },
+        "entry": {
+          "area_m2": 194.4644871405726,
+          "main_mse_nm2": 6207.94429855904,
+          "narrow": {
+            "delta_nm2": 0.5184210567886405,
+            "gain_pct": 0.008350929580811057
+          },
+          "mirror": {
+            "delta_nm2": 1067.2429162114363,
+            "gain_pct": 17.191567206219293
+          }
+        }
+      }
+    }
+  },
+  "symmetric_midpoints_16": {
+    "optics": {
+      "pitch_m": 2.4375,
+      "lenslets": 208,
+      "retained_fill_min": 0.609375,
+      "active_pixel_fraction": 0.9906919019547006,
+      "available_electrons": 2433600.0,
+      "retained_electrons": 2410947.8125969595,
+      "electrons_per_lenslet_min_median_max": [
+        7361.96090598821,
+        12081.166614955011,
+        12081.166614955011
+      ],
+      "slope_noise_nm_per_m_min_median_max": [
+        8.821662237570981,
+        8.821662237570981,
+        11.300771900754361
+      ],
+      "asymmetric_valid_ids_symmetric_difference": 0,
+      "pupil_samples": 12892,
+      "pupil_samples_with_reflection_mismatch": 0
+    },
+    "active_coefficients": 999,
+    "results": {
+      "10": {
+        "whole": {
+          "area_m2": 1194.590606527519,
+          "main_mse_nm2": 178.89537225784602,
+          "narrow": {
+            "delta_nm2": 2.844174502120409,
+            "gain_pct": 1.5898535921997101
+          },
+          "internal": {
+            "delta_nm2": 2.2875795886794132,
+            "gain_pct": 1.2787248545380323
+          },
+          "narrow_vs_internal_pct": 0.3151587509412148
+        },
+        "entry": {
+          "area_m2": 3.8999957264915377,
+          "main_mse_nm2": 472.9005878651416,
+          "narrow": {
+            "delta_nm2": 37.929599838298614,
+            "gain_pct": 8.020628608124104
+          },
+          "internal": {
+            "delta_nm2": 14.26741211024773,
+            "gain_pct": 3.0170002906226894
+          },
+          "narrow_vs_internal_pct": 5.15928392862199
+        }
+      }
+    }
+  },
+  "symmetric_midpoints_32": {
+    "optics": {
+      "pitch_m": 1.21875,
+      "lenslets": 820,
+      "retained_fill_min": 0.359375,
+      "active_pixel_fraction": 0.9952591901764203,
+      "available_electrons": 2433600.0,
+      "retained_electrons": 2422062.765213337,
+      "electrons_per_lenslet_min_median_max": [
+        1087.5262298904174,
+        3026.1599440429004,
+        3026.1599440429004
+      ],
+      "slope_noise_nm_per_m_min_median_max": [
+        17.62620932019575,
+        17.62620932019575,
+        29.402549667583727
+      ],
+      "asymmetric_valid_ids_symmetric_difference": 0,
+      "pupil_samples": 51468,
+      "pupil_samples_with_reflection_mismatch": 0
+    },
+    "active_coefficients": 999,
+    "results": {
+      "10": {
+        "whole": {
+          "area_m2": 1194.590606527519,
+          "main_mse_nm2": 108.17045448501631,
+          "narrow": {
+            "delta_nm2": 0.3715506619684877,
+            "gain_pct": 0.34348627241827356
+          },
+          "internal": {
+            "delta_nm2": 0.27925949335323974,
+            "gain_pct": 0.25816614590624887
+          },
+          "narrow_vs_internal_pct": 0.08554096432278782
+        },
+        "entry": {
+          "area_m2": 3.8999957264915377,
+          "main_mse_nm2": 323.88031948149853,
+          "narrow": {
+            "delta_nm2": 12.01380675604674,
+            "gain_pct": 3.7093352184163884
+          },
+          "internal": {
+            "delta_nm2": 3.703254835471065,
+            "gain_pct": 1.143402242346686
+          },
+          "narrow_vs_internal_pct": 2.5956112533430296
+        }
+      }
+    }
+  },
+  "prior_2m_only": {
+    "optics": {
+      "pitch_m": 4.875,
+      "lenslets": 52,
+      "retained_fill_min": 0.609375,
+      "active_pixel_fraction": 0.9744468681832347,
+      "available_electrons": 2433600.0,
+      "retained_electrons": 2371413.8984107194,
+      "electrons_per_lenslet_min_median_max": [
+        29576.31660953568,
+        48535.493923340604,
+        49293.8610158928
+      ],
+      "slope_noise_nm_per_m_min_median_max": [
+        4.367253930472722,
+        4.401240854967624,
+        5.638100580459912
+      ],
+      "asymmetric_valid_ids_symmetric_difference": 0,
+      "pupil_samples": 3209,
+      "pupil_samples_with_reflection_mismatch": 383
+    },
+    "active_coefficients": 863,
+    "results": {
+      "500": {
+        "whole": {
+          "area_m2": 1194.590606527519,
+          "main_mse_nm2": 1317.8681719955075,
+          "narrow": {
+            "delta_nm2": 84.49375502963217,
+            "gain_pct": 6.411396589212127
+          }
+        },
+        "entry": {
+          "area_m2": 194.46448714057263,
+          "main_mse_nm2": 2593.8546858671025,
+          "narrow": {
+            "delta_nm2": 284.87074222899184,
+            "gain_pct": 10.982525111415873
+          }
+        }
+      }
+    }
+  },
+  "prior_2m_10m": {
+    "optics": {
+      "pitch_m": 4.875,
+      "lenslets": 52,
+      "retained_fill_min": 0.609375,
+      "active_pixel_fraction": 0.9744468681832347,
+      "available_electrons": 2433600.0,
+      "retained_electrons": 2371413.8984107194,
+      "electrons_per_lenslet_min_median_max": [
+        29576.31660953568,
+        48535.493923340604,
+        49293.8610158928
+      ],
+      "slope_noise_nm_per_m_min_median_max": [
+        4.367253930472722,
+        4.401240854967624,
+        5.638100580459912
+      ],
+      "asymmetric_valid_ids_symmetric_difference": 0,
+      "pupil_samples": 3209,
+      "pupil_samples_with_reflection_mismatch": 383
+    },
+    "active_coefficients": 940,
+    "results": {
+      "500": {
+        "whole": {
+          "area_m2": 1194.590606527519,
+          "main_mse_nm2": 1579.4975419715947,
+          "narrow": {
+            "delta_nm2": 133.68479226760294,
+            "gain_pct": 8.463754372212065
+          }
+        },
+        "entry": {
+          "area_m2": 194.46448714057263,
+          "main_mse_nm2": 3963.061717594962,
+          "narrow": {
+            "delta_nm2": 565.6764242868749,
+            "gain_pct": 14.27372230352656
+          }
+        }
+      }
+    }
+  }
+}

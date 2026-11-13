@@ -1,0 +1,210 @@
+{
+  "edits": {
+    "R1": {
+      "path": "README.md",
+      "count": 1,
+      "line": 7
+    },
+    "R2": {
+      "path": "README.md",
+      "count": 1,
+      "line": 19
+    },
+    "R3": {
+      "path": "README.md",
+      "count": 1,
+      "line": 25
+    },
+    "R4": {
+      "path": "docs/p0-inflow-intervention.md",
+      "count": 1,
+      "line": 9
+    },
+    "E5": {
+      "path": "docs/p0-inflow-intervention.md",
+      "count": 1,
+      "line": 43
+    },
+    "R6": {
+      "path": "docs/p0-inflow-intervention.md",
+      "count": 1,
+      "line": 67
+    },
+    "R7": {
+      "path": "docs/p0-inflow-intervention.md",
+      "count": 1,
+      "line": 103
+    },
+    "R8": {
+      "path": "docs/p0-inflow-intervention.md",
+      "count": 1,
+      "line": 123
+    },
+    "R9": {
+      "path": "docs/simulation-roadmap.md",
+      "count": 1,
+      "line": 154
+    },
+    "E10": {
+      "path": "docs/distributed-predictive-ao-architecture.md",
+      "count": 1,
+      "line": 653
+    },
+    "R11": {
+      "path": "research/array-site-literature-index.md",
+      "count": 1,
+      "line": 37
+    },
+    "R12": {
+      "path": "research/array-site-literature-index.md",
+      "count": 1,
+      "line": 67
+    },
+    "R13": {
+      "path": "configs/examples/multi-ring.yaml",
+      "count": 1,
+      "line": 85
+    },
+    "R14": {
+      "path": "README.md",
+      "count": 1,
+      "line": 27
+    }
+  },
+  "yaml_semantic_equal_to_v4": true,
+  "pdfs": {
+    "project-overview": {
+      "old_hash_matches": true,
+      "new_hash_matches": true,
+      "new_text_probe": "spatial scoring rule",
+      "found": true
+    },
+    "simulation-roadmap": {
+      "old_hash_matches": true,
+      "new_hash_matches": true,
+      "new_text_probe": "spatial scoring rule",
+      "found": true
+    },
+    "p0-inflow-intervention": {
+      "old_hash_matches": true,
+      "new_hash_matches": true,
+      "new_text_probe": "oracle instrument",
+      "found": true
+    },
+    "distributed-predictive-ao-architecture": {
+      "old_hash_matches": true,
+      "new_hash_matches": true,
+      "new_text_probe": "\u00a72B, Eq. 14",
+      "found": true
+    },
+    "array-site-literature-index": {
+      "old_hash_matches": true,
+      "new_hash_matches": true,
+      "new_text_probe": "no performance simulation",
+      "found": true
+    }
+  },
+  "inputs_at_start": 97,
+  "inputs_at_close": 109,
+  "outside_review_differences": {
+    "README.md": {
+      "initial": "c37c988e534d85ef5f0fa803fe5a3af3ce045b29c8c91dda7c5ff11fa03739f8",
+      "closing": "69626b7ef5b73f1c3083ee2eb7c03abce8b5a5ec7010e8f6e3098c11a32361cc"
+    },
+    "output/pdf/array-site-literature-index.pdf": {
+      "initial": "11177253b220473b0d23dd62c9c81fa4558fecbbde8b4c81a4586c8da204d5d4",
+      "closing": "56b100c96833bd12fe4706e9b31c19000c907e1ad0073ea339f0b15040c9bb06"
+    },
+    "output/pdf/distributed-predictive-ao-architecture.pdf": {
+      "initial": "95c36f707544ac4f7eb23f5bc52ccd2f85aae794b928ea92c17693f6172b3150",
+      "closing": "0529e94841684aaef80e373565a2b30ef4248b7cd0c88442d605d731c8b1a778"
+    },
+    "output/pdf/p0-inflow-intervention.pdf": {
+      "initial": "f189de05c676db0c8b131f59d6cd3ca34a1fe65551aef7fed54f909646ef793d",
+      "closing": "2800eb97403f704c8198f3c46ab57cd813fb0b0832c7dfaee3d8b108959818ab"
+    },
+    "output/pdf/project-overview.pdf": {
+      "initial": "68daebd81416174ed382fd447b54e042b441580f357fb72db05d61b97e461d59",
+      "closing": "9143da1b457f8f7184b0772423c2ada828b3dd0102f6d6542a0f6d5b5b5fd720"
+    },
+    "output/pdf/simulation-roadmap.pdf": {
+      "initial": "c3034cb203bcb2a9764bac10304c220a22d2c3545bb1eb9d4929848c0f784d05",
+      "closing": "2d119c212902f8239211d175697f925ddfa399b3f05b6dd5affb9a9caebf88a9"
+    },
+    "reviews/adjudication-prompt-v5.md": {
+      "initial": "807ab475142637b75239ec2264c525639e122ca3440ba044a817ec2de6f85b84",
+      "closing": "67154f133574131ea19eea8af7a2d8594ccc6d2e4b2eea60ff65c8babeac99bb"
+    },
+    "reviews/evidence/coherence-scaling/README.md": {
+      "initial": null,
+      "closing": "d7168c67276e9cb6f37ed95e6d01c694ef1eba4b02cc557ead6ef47a867993c3"
+    },
+    "reviews/evidence/coherence-scaling/lifetime_scaling.json": {
+      "initial": null,
+      "closing": "72e4f8d19e8df89411e0c0fca405b84046abde815cff0e95cc1ee44e91ecfc7c"
+    },
+    "reviews/evidence/coherence-scaling/lifetime_scaling.py": {
+      "initial": null,
+      "closing": "db6734157e0b8edca444bc7b587507e0c5951aaab1f0a71ccd28eca317adf534"
+    },
+    "reviews/evidence/coherence-scaling/vk_lifetime_ratio.json": {
+      "initial": null,
+      "closing": "fe3c8628262a565de1931aa52a130c20a4e0a3f5618c90f915451db5505e7f9d"
+    },
+    "reviews/evidence/coherence-scaling/vk_lifetime_ratio.py": {
+      "initial": null,
+      "closing": "11065dbf9649cef8a08900e1842a18e5c5824a10cf9ecf41131a9e1783266bfd"
+    },
+    "reviews/evidence/v5/render_pdfs.py": {
+      "initial": null,
+      "closing": "1c53d7e0892b38a7a0d12b497329a92fbbe49fef9f55d91bfd00b2cffd581d43"
+    },
+    "reviews/evidence/v5/superseded-pdfs/array-site-literature-index.pdf": {
+      "initial": null,
+      "closing": "11177253b220473b0d23dd62c9c81fa4558fecbbde8b4c81a4586c8da204d5d4"
+    },
+    "reviews/evidence/v5/superseded-pdfs/distributed-predictive-ao-architecture.pdf": {
+      "initial": null,
+      "closing": "95c36f707544ac4f7eb23f5bc52ccd2f85aae794b928ea92c17693f6172b3150"
+    },
+    "reviews/evidence/v5/superseded-pdfs/manifest.json": {
+      "initial": null,
+      "closing": "5b40ae6d2b19e0ff806a657896f7392d364b145d4d94b6f639d7d0ecc8661a4e"
+    },
+    "reviews/evidence/v5/superseded-pdfs/p0-inflow-intervention.pdf": {
+      "initial": null,
+      "closing": "f189de05c676db0c8b131f59d6cd3ca34a1fe65551aef7fed54f909646ef793d"
+    },
+    "reviews/evidence/v5/superseded-pdfs/project-overview.pdf": {
+      "initial": null,
+      "closing": "68daebd81416174ed382fd447b54e042b441580f357fb72db05d61b97e461d59"
+    },
+    "reviews/evidence/v5/superseded-pdfs/simulation-roadmap.pdf": {
+      "initial": null,
+      "closing": "c3034cb203bcb2a9764bac10304c220a22d2c3545bb1eb9d4929848c0f784d05"
+    },
+    "reviews/evidence/v5/wording-edits-before-after.md": {
+      "initial": "168cb5017153ce8688c34f29e2df65a678edc2db29c64804d3ac56c71000d95d",
+      "closing": "39293f509f1b63d5fbe12e8e44520b33ac232482b2f7d3ecc29c736bb9b681fe"
+    },
+    "reviews/independent-v5-recommendations.md": {
+      "initial": "bb2b856dfc8de625f1c210406ffa4bbce19004207b922542ff057c7432ec5378",
+      "closing": "05009d8fe8e0caa01b75cf7b3c454b840549e7c6dda91feaa16383486a054415"
+    },
+    "reviews/independent-v5-review.md": {
+      "initial": "065dd78d720f11375862020b2b366c14b306eccb777b0672f6592067df8f223f",
+      "closing": "0eb5284aa96c5b3f2ff4f8bb0b471e07bbab8b4d847563019ec2e364356637f4"
+    },
+    "reviews/independent-v5-summary.md": {
+      "initial": "09d4d8e7fe66645e5be4592e2bdeac889feacdd067f215e0cd57214a6a3099e8",
+      "closing": "c5b56b106910d34c06f3c4d7ab16917c1e1f50a7831f0eaa83313a1d5c2ca88d"
+    }
+  },
+  "review_source_identity": {
+    "reviews/independent-v5-recommendations.md": "05009d8fe8e0caa01b75cf7b3c454b840549e7c6dda91feaa16383486a054415",
+    "reviews/independent-v5-conclusion.md": "856a8a352a5e500f894d8024cb7b71d1ccb93beaa354bb520c57a29d510ee08a",
+    "reviews/independent-v5-summary.md": "c5b56b106910d34c06f3c4d7ab16917c1e1f50a7831f0eaa83313a1d5c2ca88d",
+    "reviews/adjudication-prompt-v5.md": "67154f133574131ea19eea8af7a2d8594ccc6d2e4b2eea60ff65c8babeac99bb",
+    "reviews/independent-v5-review.md": "0eb5284aa96c5b3f2ff4f8bb0b471e07bbab8b4d847563019ec2e364356637f4"
+  }
+}

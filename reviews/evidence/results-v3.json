@@ -1,0 +1,182 @@
+{
+  "python": "3.14.3",
+  "numpy": "2.5.4",
+  "parsed_architecture_blocks": 5,
+  "architecture_sha256": "5ec6687c9c0150ecc7005927495aada0db588cd2ce22cd5d36d70b8d5ebab6a7",
+  "ground_first_contact_s": 4.525,
+  "ground_best_gap_m": 10.25,
+  "registered_leads_ms": [
+    10,
+    50,
+    100,
+    250,
+    500
+  ],
+  "coverage": {
+    "ground": {
+      "10": {
+        "all": 0.0,
+        "new": 0.0,
+        "incoming": 0.0032647132039888005,
+        "share_of_incoming": 0.0
+      },
+      "50": {
+        "all": 0.0,
+        "new": 0.0,
+        "incoming": 0.016323136723363718,
+        "share_of_incoming": 0.0
+      },
+      "100": {
+        "all": 0.0,
+        "new": 0.0,
+        "incoming": 0.032643590081066876,
+        "share_of_incoming": 0.0
+      },
+      "250": {
+        "all": 0.0,
+        "new": 0.0,
+        "incoming": 0.08156198847167306,
+        "share_of_incoming": 0.0
+      },
+      "500": {
+        "all": 0.0,
+        "new": 0.0,
+        "incoming": 0.16278755757660712,
+        "share_of_incoming": 0.0
+      }
+    },
+    "steered_high": {
+      "10": {
+        "all": 0.030092334513362698,
+        "new": 0.000251132060104969,
+        "incoming": 0.00652940494359322,
+        "share_of_incoming": 0.03846170704290361
+      },
+      "50": {
+        "all": 0.030092334513362698,
+        "new": 0.0012556603005248477,
+        "incoming": 0.032643590081066876,
+        "share_of_incoming": 0.03846575384038793
+      },
+      "100": {
+        "all": 0.030092334513362698,
+        "new": 0.0025113206010496953,
+        "incoming": 0.06526570528907694,
+        "share_of_incoming": 0.038478410520907946
+      },
+      "250": {
+        "all": 0.030092334513362698,
+        "new": 0.006278301502624238,
+        "incoming": 0.16278755757660712,
+        "share_of_incoming": 0.03856745316465417
+      },
+      "500": {
+        "all": 0.02799260535269658,
+        "new": 0.010456873844582357,
+        "incoming": 0.32285816256857525,
+        "share_of_incoming": 0.03238844501062076
+      }
+    },
+    "common_high": {
+      "10": {
+        "all": 0.006234695461336837,
+        "new": 8.37106867016562e-05,
+        "incoming": 0.00652940494359322,
+        "share_of_incoming": 0.012820569014301184
+      },
+      "50": {
+        "all": 0.006569538208143464,
+        "new": 0.00041855343350828255,
+        "incoming": 0.032643590081066876,
+        "share_of_incoming": 0.012821917946795979
+      },
+      "100": {
+        "all": 0.0069880916416517475,
+        "new": 0.0008371068670165651,
+        "incoming": 0.06526570528907694,
+        "share_of_incoming": 0.012826136840302649
+      },
+      "250": {
+        "all": 0.008243751942176594,
+        "new": 0.0020927671675414128,
+        "incoming": 0.16278755757660712,
+        "share_of_incoming": 0.012855817721551388
+      },
+      "500": {
+        "all": 0.010336519109718008,
+        "new": 0.0041855343350828255,
+        "incoming": 0.32285816256857525,
+        "share_of_incoming": 0.012964003455213296
+      }
+    }
+  },
+  "quadrature_max_abs_change_in_pupil_fraction": 1.8025424313450333e-06,
+  "sky_clear_contracted_and_expanded": {
+    "30": [
+      14,
+      14
+    ],
+    "80": [
+      17,
+      17
+    ]
+  },
+  "single_site_double_read_skills": [
+    0.045,
+    0.06
+  ],
+  "delay_noise_variances": [
+    0.3333333333333333,
+    0.6000000000000001
+  ],
+  "lost_unit_mode_after_first_two_qr_columns": 1.0,
+  "donor": {
+    "source_commit": "556c3273cc5206e9759ad4b43a2f068912163da2",
+    "pitch_m": {
+      "8.2": 0.20500000000000007,
+      "12.0": 0.2999999999999998,
+      "39.0": 0.9750000000000014
+    },
+    "tilt": {
+      "2.0": {
+        "rows": 240,
+        "all_valid": true,
+        "max_abs_error_rad": 1.3129010682441655e-20,
+        "noise_switch_equal": true
+      },
+      "0.5": {
+        "rows": 18,
+        "all_valid": true,
+        "max_abs_error_rad": 2.541098841762901e-21,
+        "noise_switch_equal": true
+      }
+    },
+    "sh_rows": {
+      "0.3": 18,
+      "0.5": 42,
+      "0.8": 104,
+      "1.0": 164
+    },
+    "photoelectrons_per_frame": {
+      "ab_flat_fnu": {
+        "0.5": 7203.543703313335,
+        "1.0": 28814.17481325334
+      },
+      "detected_electrons": {
+        "0.5": 3467.300832342453,
+        "1.0": 3467.300832342453
+      }
+    },
+    "actuators": 113,
+    "q": 35,
+    "mode_count": 35,
+    "fractional_fit_residual_range": [
+      0.296362136979813,
+      0.6248662137923042
+    ],
+    "first_two_fit_residuals": [
+      0.301297593326635,
+      0.3012975933266304
+    ]
+  }
+}

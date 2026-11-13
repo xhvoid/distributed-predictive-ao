@@ -1,0 +1,12 @@
+{
+  "README.md": "f4c3e8bc3ca1e1dd627c60687551a0a129965567dadd7fd56e220519fc3e98af",
+  "research/array-site-literature-index.md": "b5ecb685da2888aa11254a44fa5fe5a2fb55f04b043d5161c3d88f75c1eed6e1",
+  "research/distributed-sensing-weather-ocean.md": "8b3c502def0befa03a8312b36d7a8c24a9cbad6b024c5ce235ac95ce23c79702",
+  "docs/distributed-predictive-ao-architecture.md": "5ec6687c9c0150ecc7005927495aada0db588cd2ce22cd5d36d70b8d5ebab6a7",
+  "docs/simulation-roadmap.md": "c33490bab39eb8462cd4915373984dfb4707cb7714febfe163f651a5a6a6cb30",
+  "configs/examples/multi-ring.yaml": "7bff92667b3aa755e51b9411e399d1264a14346eb0aa48169283ba23c44bd675",
+  "docs/figures/multi-ring-visibility.png": "c3137c2fa6bf65182803a8a89ee14b58c7e28359d8ad16703138601598f858af",
+  "output/pdf/distributed-sensing-weather-ocean.pdf": "12e2cb72dc22b00458509077174e5cf082717049af6075a4a3ad97c8b7ddfb2a",
+  "output/pdf/distributed-predictive-ao-architecture.pdf": "33c9ffc33f7f70d2eecb1a5b0d421823c698ba6aabc85fd54041a5917ecbc3c2",
+  "output/pdf/array-site-literature-index.pdf": "c8241fa26fbd07f880a0e4869e8b74f964b8909d5601f329a4471b6ec89ea02f"
+}

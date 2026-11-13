@@ -1,0 +1,139 @@
+{
+  "source_sha256_verified_against_p0_manifest": 9,
+  "edits": {
+    "E1": {
+      "path": "README.md",
+      "after_exact_matches": 1,
+      "line": 7,
+      "archived_markdown_exact_before": [
+        "v4-review-candidate.zip",
+        "v4-reviewed-documents.zip"
+      ]
+    },
+    "E2": {
+      "path": "README.md",
+      "after_exact_matches": 1,
+      "line": 19,
+      "archived_markdown_exact_before": [
+        "v4-review-candidate.zip",
+        "v4-reviewed-documents.zip"
+      ]
+    },
+    "E3": {
+      "path": "README.md",
+      "after_exact_matches": 1,
+      "line": 25,
+      "archived_markdown_exact_before": []
+    },
+    "E4": {
+      "path": "docs/p0-inflow-intervention.md",
+      "after_exact_matches": 1,
+      "line": 7,
+      "archived_markdown_exact_before": []
+    },
+    "E5": {
+      "path": "docs/p0-inflow-intervention.md",
+      "after_exact_matches": 1,
+      "line": 43,
+      "archived_markdown_exact_before": []
+    },
+    "E6": {
+      "path": "docs/p0-inflow-intervention.md",
+      "after_exact_matches": 1,
+      "line": 67,
+      "archived_markdown_exact_before": []
+    },
+    "E7": {
+      "path": "docs/p0-inflow-intervention.md",
+      "after_exact_matches": 1,
+      "line": 103
+    },
+    "E8": {
+      "path": "docs/p0-inflow-intervention.md",
+      "after_exact_matches": 1,
+      "line": 123
+    },
+    "E9": {
+      "path": "docs/simulation-roadmap.md",
+      "after_exact_matches": 1,
+      "line": 154,
+      "archived_markdown_exact_before": [
+        "v4-review-candidate.zip",
+        "v4-reviewed-documents.zip"
+      ]
+    },
+    "E10": {
+      "path": "docs/distributed-predictive-ao-architecture.md",
+      "after_exact_matches": 1,
+      "line": 653,
+      "archived_markdown_exact_before": [
+        "v4-review-candidate.zip",
+        "v4-reviewed-documents.zip"
+      ]
+    },
+    "E11": {
+      "path": "research/array-site-literature-index.md",
+      "after_exact_matches": 1,
+      "line": 37,
+      "archived_markdown_exact_before": [
+        "v4-review-candidate.zip"
+      ]
+    },
+    "E12": {
+      "path": "research/array-site-literature-index.md",
+      "after_exact_matches": 1,
+      "line": 67,
+      "archived_markdown_exact_before": [
+        "v4-review-candidate.zip"
+      ]
+    },
+    "E13": {
+      "path": "configs/examples/multi-ring.yaml",
+      "after_exact_matches": 1,
+      "line": 85
+    }
+  },
+  "pdf_probes": {
+    "project-overview": {
+      "old_probe": "relative to the in-pupil control. The near-edge stations",
+      "new_probe": "That short-lead ordering reflects",
+      "old_present": true,
+      "new_present": false
+    },
+    "p0-inflow-intervention": {
+      "old_probe": "Share of array gain\u201d divides",
+      "new_probe": "Ratio to main-to-visible gain",
+      "old_present": true,
+      "new_present": false
+    },
+    "simulation-roadmap": {
+      "old_probe": "against that same control. This population Wiener estimator",
+      "new_probe": "That short-lead ordering reflects",
+      "old_present": true,
+      "new_present": false
+    },
+    "distributed-predictive-ao-architecture": {
+      "old_probe": "especially Eqs. 1\u20133, 7\u20138 and 14",
+      "new_probe": "\u00a72B, Eq. 14",
+      "old_present": true,
+      "new_present": false
+    },
+    "array-site-literature-index": {
+      "old_probe": "around an ELT for preview of a few milliseconds",
+      "new_probe": "It presented them as an alternative route",
+      "old_present": true,
+      "new_present": false
+    }
+  },
+  "yaml_semantic_match_v4": true,
+  "original_file_count": 81,
+  "changed_removed_or_added_outside_allowed_paths": {
+    "reviews/independent-v5-review.md": {
+      "start_sha256": "f35a45796fe346031323d2193428672226968d0a3a567239580a55db7cf07175",
+      "current_sha256": "ff67a6786956f57805d7cc7b7acf21653ee97195d388802983608a24106dbbdf"
+    }
+  },
+  "system_python": "3.14.3",
+  "pyyaml": "6.0.3",
+  "pypdf": "6.21.4"
+}

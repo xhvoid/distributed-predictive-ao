@@ -1,0 +1,236 @@
+{
+  "python": "3.14.3",
+  "input": "experiments/fixed_sector_pilot.json",
+  "input_sha256": "1397f7e9d89e4a4c1504c4c1d56c5fe6864ded5b3a1fb7114223795b9ee174d5",
+  "ground_geometry_500ms": {
+    "zero_case_min_gap_m": 10.25,
+    "null_overlap_area_m2": 0,
+    "aligned_first_contact_transport_s": 4.525,
+    "entry_pct_of_pupil": 16.278755757660715,
+    "narrow_convergence": [
+      {
+        "panels_per_helper": 512,
+        "whole_hit_pct": 0.5389183964328006,
+        "entry_hit_m2": 3.136325344817818,
+        "entry_hit_pct_of_pupil": 0.26254394833512107,
+        "entry_hit_pct_of_entry": 1.6128010779421456
+      },
+      {
+        "panels_per_helper": 2048,
+        "whole_hit_pct": 0.5389183557039879,
+        "entry_hit_m2": 3.1363243616850816,
+        "entry_hit_pct_of_pupil": 0.26254386603640456,
+        "entry_hit_pct_of_entry": 1.6128005723831353
+      },
+      {
+        "panels_per_helper": 8192,
+        "whole_hit_pct": 0.5389183516386811,
+        "entry_hit_m2": 3.136324315308772,
+        "entry_hit_pct_of_pupil": 0.2625438621542119,
+        "entry_hit_pct_of_entry": 1.6128005485349202
+      }
+    ]
+  },
+  "coarse_slodar": {
+    "zenith_axis_aligned": [
+      {
+        "D_m": 1.0,
+        "pair_arcmin": 1.0,
+        "height_step_m": 1718.8733853924698,
+        "bin_centres_m": [
+          0.0,
+          1718.8733853924698
+        ],
+        "pupil_contact_distance_m": 3437.7467707849396
+      },
+      {
+        "D_m": 1.0,
+        "pair_arcmin": 2.0,
+        "height_step_m": 859.4366926962349,
+        "bin_centres_m": [
+          0.0,
+          859.4366926962349
+        ],
+        "pupil_contact_distance_m": 1718.8733853924698
+      },
+      {
+        "D_m": 1.0,
+        "pair_arcmin": 5.0,
+        "height_step_m": 343.77467707849394,
+        "bin_centres_m": [
+          0.0,
+          343.77467707849394
+        ],
+        "pupil_contact_distance_m": 687.5493541569879
+      },
+      {
+        "D_m": 1.0,
+        "pair_arcmin": 15.0,
+        "height_step_m": 114.59155902616465,
+        "bin_centres_m": [
+          0.0,
+          114.59155902616465
+        ],
+        "pupil_contact_distance_m": 229.1831180523293
+      },
+      {
+        "D_m": 1.0,
+        "pair_arcmin": 30.0,
+        "height_step_m": 57.29577951308232,
+        "bin_centres_m": [
+          0.0,
+          57.29577951308232
+        ],
+        "pupil_contact_distance_m": 114.59155902616465
+      },
+      {
+        "D_m": 2.0,
+        "pair_arcmin": 1.0,
+        "height_step_m": 1718.8733853924698,
+        "bin_centres_m": [
+          0.0,
+          1718.8733853924698,
+          3437.7467707849396,
+          5156.62015617741
+        ],
+        "pupil_contact_distance_m": 6875.493541569879
+      },
+      {
+        "D_m": 2.0,
+        "pair_arcmin": 2.0,
+        "height_step_m": 859.4366926962349,
+        "bin_centres_m": [
+          0.0,
+          859.4366926962349,
+          1718.8733853924698,
+          2578.310078088705
+        ],
+        "pupil_contact_distance_m": 3437.7467707849396
+      },
+      {
+        "D_m": 2.0,
+        "pair_arcmin": 5.0,
+        "height_step_m": 343.77467707849394,
+        "bin_centres_m": [
+          0.0,
+          343.77467707849394,
+          687.5493541569879,
+          1031.324031235482
+        ],
+        "pupil_contact_distance_m": 1375.0987083139757
+      },
+      {
+        "D_m": 2.0,
+        "pair_arcmin": 15.0,
+        "height_step_m": 114.59155902616465,
+        "bin_centres_m": [
+          0.0,
+          114.59155902616465,
+          229.1831180523293,
+          343.77467707849394
+        ],
+        "pupil_contact_distance_m": 458.3662361046586
+      },
+      {
+        "D_m": 2.0,
+        "pair_arcmin": 30.0,
+        "height_step_m": 57.29577951308232,
+        "bin_centres_m": [
+          0.0,
+          57.29577951308232,
+          114.59155902616465,
+          171.88733853924697
+        ],
+        "pupil_contact_distance_m": 229.1831180523293
+      }
+    ],
+    "max_pair_arcmin_for_bin_centre_at_3km": {
+      "1.0": 0.5729577951308231,
+      "2.0": 1.7188733853924698
+    },
+    "pair_arcmin_for_20m_sampling_at_0p5m_pitch": 85.9436692696235,
+    "shear_at_100m_by_pair_arcmin": {
+      "5": 0.14544410433286079,
+      "15": 0.4363323129985824,
+      "30": 0.8726646259971648
+    },
+    "vertical_heights_for_other_elevations": "multiply slant heights by cos(zenith distance), then add the entrance pupil height; use projected pupil coordinates for general rays"
+  },
+  "photons": {
+    "assumed_V0_photons_per_m2_s": 30000000000.0,
+    "throughput_including_QE": 0.3,
+    "estimated_electrons_0p5m_obscuration_ratio_0p15_V13_10ms": 108.99063065189135,
+    "gaussian_0p8arcsec_FWHM_single_axis_shot_noise_arcsec": 0.03254150841760492,
+    "mag_penalty_halving_pitch_fixed_exposure": 1.505149978319906,
+    "mag_penalty_halving_pitch_with_half_crossing_exposure": 2.257724967479859,
+    "mag_penalty_at_35pct_lenslet_fill": 1.139829889124311,
+    "half_crossing_time_cases": [
+      {
+        "d_m": 0.25,
+        "fastest_wind_m_s": 20.0,
+        "shape": "unobstructed circular subaperture",
+        "exposure_ms": 6.25,
+        "V_equivalent_for_200_e": 10.350156074574164
+      },
+      {
+        "d_m": 0.25,
+        "fastest_wind_m_s": 20.0,
+        "shape": "fully illuminated square lenslet",
+        "exposure_ms": 6.25,
+        "V_equivalent_for_200_e": 10.612431371158735
+      },
+      {
+        "d_m": 0.25,
+        "fastest_wind_m_s": 40.0,
+        "shape": "unobstructed circular subaperture",
+        "exposure_ms": 3.125,
+        "V_equivalent_for_200_e": 9.59758108541421
+      },
+      {
+        "d_m": 0.25,
+        "fastest_wind_m_s": 40.0,
+        "shape": "fully illuminated square lenslet",
+        "exposure_ms": 3.125,
+        "V_equivalent_for_200_e": 9.859856381998783
+      },
+      {
+        "d_m": 0.5,
+        "fastest_wind_m_s": 20.0,
+        "shape": "unobstructed circular subaperture",
+        "exposure_ms": 12.5,
+        "V_equivalent_for_200_e": 12.607881042054023
+      },
+      {
+        "d_m": 0.5,
+        "fastest_wind_m_s": 20.0,
+        "shape": "fully illuminated square lenslet",
+        "exposure_ms": 12.5,
+        "V_equivalent_for_200_e": 12.870156338638594
+      },
+      {
+        "d_m": 0.5,
+        "fastest_wind_m_s": 40.0,
+        "shape": "unobstructed circular subaperture",
+        "exposure_ms": 6.25,
+        "V_equivalent_for_200_e": 11.85530605289407
+      },
+      {
+        "d_m": 0.5,
+        "fastest_wind_m_s": 40.0,
+        "shape": "fully illuminated square lenslet",
+        "exposure_ms": 6.25,
+        "V_equivalent_for_200_e": 12.117581349478641
+      }
+    ]
+  },
+  "footprints": {
+    "aligned_centre_match_height_at_5arcmin_m": 3437.746770784939,
+    "upwind_5arcmin_at_10km_offset_m": 14.54441043328608,
+    "current_vs_future_centre_distance_m": 9.54441043328608,
+    "current_4m_equal_discs_overlap": false,
+    "required_past_age_for_centre_match_s": 0.954441043328608,
+    "copointed_9m_pupil_height_difference_at_el80_horizontal_shift_m": 1.5869428263761853,
+    "crosswind_shift_at_65m_for_5deg_at_baseline_plane_m": 5.68676312918506,
+    "half_span_of_five_helpers_on_2m_pitch_m": 4.0
+  }
+}

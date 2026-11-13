@@ -1,0 +1,537 @@
+{
+ "centre_max_abs_diff_m": 0.0,
+ "hx": 0.005,
+ "hm": 0.002,
+ "leads": {
+  "10": {
+   "area_fraction": {
+    "whole": 1.0,
+    "physical": 0.003264715311766292,
+    "valid": 0.0160253603165419
+   },
+   "whole": {
+    "main": {
+     "mean_mse_mine": 1116.7095313012635,
+     "mean_mse_published": 1116.709222969252,
+     "per_episode_max_abs_diff_nm2": 0.0049440505281381775,
+     "per_episode_max_rel_diff": 5.297847285554566e-06,
+     "corr": 0.999999999983262,
+     "population_mine_nm2": 1121.8056349774033,
+     "population_published_nm2": 1121.805340677347
+    },
+    "blind": {
+     "mean_mse_mine": 1072.81545412876,
+     "mean_mse_published": 1072.8151261305961,
+     "per_episode_max_abs_diff_nm2": 0.0049968245593845495,
+     "per_episode_max_rel_diff": 5.476593698902406e-06,
+     "corr": 0.9999999999817106,
+     "population_mine_nm2": 1077.3564338223332,
+     "population_published_nm2": 1077.3561195575949
+    },
+    "visible": {
+     "mean_mse_mine": 1074.8128916972228,
+     "mean_mse_published": 1074.8129200706987,
+     "per_episode_max_abs_diff_nm2": 0.02078761388474959,
+     "per_episode_max_rel_diff": 2.3349878435540345e-05,
+     "corr": 0.9999999995241263,
+     "population_mine_nm2": 1079.5685905209448,
+     "population_published_nm2": 1079.568589279348
+    },
+    "blind_minus_visible_mine": -1.9974375684628285,
+    "blind_minus_visible_published": -1.9977939401026106,
+    "population_gain_mine": -2.2121566986115795,
+    "population_gain_published": -2.212469721752922
+   },
+   "physical": {
+    "main": {
+     "mean_mse_mine": 1524.8803759696953,
+     "mean_mse_published": 1524.8827388868863,
+     "per_episode_max_abs_diff_nm2": 0.039314426164310134,
+     "per_episode_max_rel_diff": 4.3435772746026516e-05,
+     "corr": 0.9999999998554735,
+     "population_mine_nm2": 1528.3500288374544,
+     "population_published_nm2": 1528.3520611797849
+    },
+    "blind": {
+     "mean_mse_mine": 1269.2819863598147,
+     "mean_mse_published": 1269.2840729012196,
+     "per_episode_max_abs_diff_nm2": 0.039396890606553825,
+     "per_episode_max_rel_diff": 4.8021319503915546e-05,
+     "corr": 0.9999999997965132,
+     "population_mine_nm2": 1262.6221662069129,
+     "population_published_nm2": 1262.6239071931032
+    },
+    "visible": {
+     "mean_mse_mine": 1321.646283071554,
+     "mean_mse_published": 1321.6491726299864,
+     "per_episode_max_abs_diff_nm2": 0.21559769442387733,
+     "per_episode_max_rel_diff": 0.00014845746703644332,
+     "corr": 0.9999999958256914,
+     "population_mine_nm2": 1317.2607715085378,
+     "population_published_nm2": 1317.2630315630067
+    },
+    "blind_minus_visible_mine": -52.36429671173937,
+    "blind_minus_visible_published": -52.365099728766836,
+    "population_gain_mine": -54.63860530162492,
+    "population_gain_published": -54.63912436990313
+   },
+   "valid": {
+    "main": {
+     "mean_mse_mine": 1359.4177174320519,
+     "mean_mse_published": 1359.4179314161893,
+     "per_episode_max_abs_diff_nm2": 0.00737615427988203,
+     "per_episode_max_rel_diff": 1.0796699069216165e-05,
+     "corr": 0.9999999999954737,
+     "population_mine_nm2": 1367.6964675840136,
+     "population_published_nm2": 1367.6966558017157
+    },
+    "blind": {
+     "mean_mse_mine": 1286.7663420845095,
+     "mean_mse_published": 1286.766590987229,
+     "per_episode_max_abs_diff_nm2": 0.007279085933646456,
+     "per_episode_max_rel_diff": 1.077106779996049e-05,
+     "corr": 0.9999999999952244,
+     "population_mine_nm2": 1296.458990162344,
+     "population_published_nm2": 1296.459207702148
+    },
+    "visible": {
+     "mean_mse_mine": 1299.3806801888195,
+     "mean_mse_published": 1299.3822634131952,
+     "per_episode_max_abs_diff_nm2": 0.0899914610331507,
+     "per_episode_max_rel_diff": 7.708489014183109e-05,
+     "corr": 0.9999999995597537,
+     "population_mine_nm2": 1308.7137776199525,
+     "population_published_nm2": 1308.7144015420818
+    },
+    "blind_minus_visible_mine": -12.614338104310036,
+    "blind_minus_visible_published": -12.615672425966295,
+    "population_gain_mine": -12.254787457608472,
+    "population_gain_published": -12.25519383993215
+   }
+  },
+  "50": {
+   "area_fraction": {
+    "whole": 1.0,
+    "physical": 0.016323576558829964,
+    "valid": 0.029084221563605295
+   },
+   "whole": {
+    "main": {
+     "mean_mse_mine": 1128.309025420516,
+     "mean_mse_published": 1128.3087827571721,
+     "per_episode_max_abs_diff_nm2": 0.004718843733371614,
+     "per_episode_max_rel_diff": 4.0726612580786e-06,
+     "corr": 0.9999999999868057,
+     "population_mine_nm2": 1133.0631336074202,
+     "population_published_nm2": 1133.062897543592
+    },
+    "blind": {
+     "mean_mse_mine": 1079.9202344943642,
+     "mean_mse_published": 1079.9199720263882,
+     "per_episode_max_abs_diff_nm2": 0.004779707119496379,
+     "per_episode_max_rel_diff": 4.22788693452315e-06,
+     "corr": 0.9999999999855903,
+     "population_mine_nm2": 1084.0390268049123,
+     "population_published_nm2": 1084.03876870782
+    },
+    "visible": {
+     "mean_mse_mine": 1082.5272889010694,
+     "mean_mse_published": 1082.527487517988,
+     "per_episode_max_abs_diff_nm2": 0.020817155792656195,
+     "per_episode_max_rel_diff": 2.4082763823603397e-05,
+     "corr": 0.9999999995216652,
+     "population_mine_nm2": 1086.873019144081,
+     "population_published_nm2": 1086.8731763347441
+    },
+    "blind_minus_visible_mine": -2.607054406705174,
+    "blind_minus_visible_published": -2.60751549159977,
+    "population_gain_mine": -2.833992339168617,
+    "population_gain_published": -2.8344076269239737
+   },
+   "physical": {
+    "main": {
+     "mean_mse_mine": 1746.994304469946,
+     "mean_mse_published": 1746.996589867082,
+     "per_episode_max_abs_diff_nm2": 0.2664570227216245,
+     "per_episode_max_rel_diff": 0.00037736702464953093,
+     "corr": 0.9999999970921044,
+     "population_mine_nm2": 1744.55576302806,
+     "population_published_nm2": 1744.5582371463697
+    },
+    "blind": {
+     "mean_mse_mine": 1416.2009511375354,
+     "mean_mse_published": 1416.1942987818693,
+     "per_episode_max_abs_diff_nm2": 0.2785613058092622,
+     "per_episode_max_rel_diff": 0.0003582175233429108,
+     "corr": 0.9999999957118353,
+     "population_mine_nm2": 1406.4701562636074,
+     "population_published_nm2": 1406.4633735878524
+    },
+    "visible": {
+     "mean_mse_mine": 1464.0060419918352,
+     "mean_mse_published": 1464.0072955896326,
+     "per_episode_max_abs_diff_nm2": 0.32026254623406203,
+     "per_episode_max_rel_diff": 0.0003603859163164142,
+     "corr": 0.9999999885137218,
+     "population_mine_nm2": 1455.5188155721025,
+     "population_published_nm2": 1455.5197182252014
+    },
+    "blind_minus_visible_mine": -47.805090854299806,
+    "blind_minus_visible_published": -47.812996807763284,
+    "population_gain_mine": -49.04865930849519,
+    "population_gain_published": -49.05634463734864
+   },
+   "valid": {
+    "main": {
+     "mean_mse_mine": 1557.3489713733488,
+     "mean_mse_published": 1557.3471333407342,
+     "per_episode_max_abs_diff_nm2": 0.1508490374694702,
+     "per_episode_max_rel_diff": 0.00019974189477431158,
+     "corr": 0.9999999990059315,
+     "population_mine_nm2": 1560.2833463527913,
+     "population_published_nm2": 1560.28172188586
+    },
+    "blind": {
+     "mean_mse_mine": 1360.3367339135639,
+     "mean_mse_published": 1360.3320084359825,
+     "per_episode_max_abs_diff_nm2": 0.1548269336192334,
+     "per_episode_max_rel_diff": 0.00021673705843876467,
+     "corr": 0.9999999988269686,
+     "population_mine_nm2": 1361.1032317001009,
+     "population_published_nm2": 1361.0986179117153
+    },
+    "visible": {
+     "mean_mse_mine": 1388.2404978244044,
+     "mean_mse_published": 1388.2405405919992,
+     "per_episode_max_abs_diff_nm2": 0.20344546237083705,
+     "per_episode_max_rel_diff": 0.00024792337649082164,
+     "corr": 0.9999999964636531,
+     "population_mine_nm2": 1389.2514519507858,
+     "population_published_nm2": 1389.250995056169
+    },
+    "blind_minus_visible_mine": -27.903763910840553,
+    "blind_minus_visible_published": -27.90853215601669,
+    "population_gain_mine": -28.14822025068497,
+    "population_gain_published": -28.152377144454206
+   }
+  },
+  "100": {
+   "area_fraction": {
+    "whole": 1.0,
+    "physical": 0.032644009613555604,
+    "valid": 0.04540465461833046
+   },
+   "whole": {
+    "main": {
+     "mean_mse_mine": 1152.5114472938437,
+     "mean_mse_published": 1152.5113530294411,
+     "per_episode_max_abs_diff_nm2": 0.003959334461342223,
+     "per_episode_max_rel_diff": 2.882204056374125e-06,
+     "corr": 0.9999999999913646,
+     "population_mine_nm2": 1156.6873302682034,
+     "population_published_nm2": 1156.6872252878456
+    },
+    "blind": {
+     "mean_mse_mine": 1094.7570728814094,
+     "mean_mse_published": 1094.756951989414,
+     "per_episode_max_abs_diff_nm2": 0.0040080096530346054,
+     "per_episode_max_rel_diff": 3.101159490348935e-06,
+     "corr": 0.9999999999904869,
+     "population_mine_nm2": 1098.3673192138995,
+     "population_published_nm2": 1098.3671880027596
+    },
+    "visible": {
+     "mean_mse_mine": 1097.9227402229799,
+     "mean_mse_published": 1097.923364273755,
+     "per_episode_max_abs_diff_nm2": 0.022357217935450535,
+     "per_episode_max_rel_diff": 2.558412143245259e-05,
+     "corr": 0.9999999993883549,
+     "population_mine_nm2": 1101.7355287171195,
+     "population_published_nm2": 1101.7360808387566
+    },
+    "blind_minus_visible_mine": -3.1656673415704972,
+    "blind_minus_visible_published": -3.1664122843410496,
+    "population_gain_mine": -3.368209503219987,
+    "population_gain_published": -3.368892835998503
+   },
+   "physical": {
+    "main": {
+     "mean_mse_mine": 2094.8972289277617,
+     "mean_mse_published": 2094.9071316755035,
+     "per_episode_max_abs_diff_nm2": 0.1022752732965273,
+     "per_episode_max_rel_diff": 8.086274006696603e-05,
+     "corr": 0.999999999678165,
+     "population_mine_nm2": 2082.5503111913604,
+     "population_published_nm2": 2082.559648121478
+    },
+    "blind": {
+     "mean_mse_mine": 1639.920613443723,
+     "mean_mse_published": 1639.9244447331562,
+     "per_episode_max_abs_diff_nm2": 0.1093931423279173,
+     "per_episode_max_rel_diff": 9.931441053039374e-05,
+     "corr": 0.99999999949158,
+     "population_mine_nm2": 1626.15183377617,
+     "population_published_nm2": 1626.1551020005081
+    },
+    "visible": {
+     "mean_mse_mine": 1680.9043357936303,
+     "mean_mse_published": 1680.9206861313269,
+     "per_episode_max_abs_diff_nm2": 0.4220074248378296,
+     "per_episode_max_rel_diff": 0.00022577066785937184,
+     "corr": 0.9999999879415019,
+     "population_mine_nm2": 1667.0450399473048,
+     "population_published_nm2": 1667.0601914126892
+    },
+    "blind_minus_visible_mine": -40.98372234990734,
+    "blind_minus_visible_published": -40.996241398170696,
+    "population_gain_mine": -40.89320617113481,
+    "population_gain_published": -40.905089412182065
+   },
+   "valid": {
+    "main": {
+     "mean_mse_mine": 1874.8371904402406,
+     "mean_mse_published": 1874.8420037052165,
+     "per_episode_max_abs_diff_nm2": 0.07509385820640091,
+     "per_episode_max_rel_diff": 6.092986768722383e-05,
+     "corr": 0.9999999997881042,
+     "population_mine_nm2": 1868.85338914989,
+     "population_published_nm2": 1868.8578739378754
+    },
+    "blind": {
+     "mean_mse_mine": 1540.4306445154898,
+     "mean_mse_published": 1540.4323227354198,
+     "per_episode_max_abs_diff_nm2": 0.07866029891079052,
+     "per_episode_max_rel_diff": 7.19509797105002e-05,
+     "corr": 0.999999999710733,
+     "population_mine_nm2": 1534.6574962393734,
+     "population_published_nm2": 1534.6588622039853
+    },
+    "visible": {
+     "mean_mse_mine": 1570.581636618425,
+     "mean_mse_published": 1570.5926107887544,
+     "per_episode_max_abs_diff_nm2": 0.30636306641144984,
+     "per_episode_max_rel_diff": 0.0001853359239627085,
+     "corr": 0.9999999928097147,
+     "population_mine_nm2": 1564.456460903346,
+     "population_published_nm2": 1564.466369933516
+    },
+    "blind_minus_visible_mine": -30.150992102935106,
+    "blind_minus_visible_published": -30.160288053334625,
+    "population_gain_mine": -29.798964663972583,
+    "population_gain_published": -29.807507729532396
+   }
+  },
+  "250": {
+   "area_fraction": {
+    "whole": 1.0,
+    "physical": 0.08156234784113005,
+    "valid": 0.09432299284590438
+   },
+   "whole": {
+    "main": {
+     "mean_mse_mine": 1314.9118044929803,
+     "mean_mse_published": 1314.9119468437764,
+     "per_episode_max_abs_diff_nm2": 0.0026481320405764563,
+     "per_episode_max_rel_diff": 2.0928421494707623e-06,
+     "corr": 0.999999999995718,
+     "population_mine_nm2": 1314.8920937669336,
+     "population_published_nm2": 1314.8922081939145
+    },
+    "blind": {
+     "mean_mse_mine": 1198.278386338377,
+     "mean_mse_published": 1198.2784761280748,
+     "per_episode_max_abs_diff_nm2": 0.002697603471688126,
+     "per_episode_max_rel_diff": 2.3577095196355587e-06,
+     "corr": 0.9999999999943379,
+     "population_mine_nm2": 1200.9632205468042,
+     "population_published_nm2": 1200.963283867295
+    },
+    "visible": {
+     "mean_mse_mine": 1210.0458396463173,
+     "mean_mse_published": 1210.0538117137205,
+     "per_episode_max_abs_diff_nm2": 0.12047742773756909,
+     "per_episode_max_rel_diff": 8.179100183779657e-05,
+     "corr": 0.9999999938265803,
+     "population_mine_nm2": 1212.3163150345154,
+     "population_published_nm2": 1212.3237822989358
+    },
+    "blind_minus_visible_mine": -11.767453307940286,
+    "blind_minus_visible_published": -11.775335585645735,
+    "population_gain_mine": -11.353094487711132,
+    "population_gain_published": -11.360498431640474
+   },
+   "physical": {
+    "main": {
+     "mean_mse_mine": 3459.0525483193187,
+     "mean_mse_published": 3459.064647713695,
+     "per_episode_max_abs_diff_nm2": 0.03630375688862841,
+     "per_episode_max_rel_diff": 1.1609550727924283e-05,
+     "corr": 0.9999999999885331,
+     "population_mine_nm2": 3397.0134554236865,
+     "population_published_nm2": 3397.0249215293097
+    },
+    "blind": {
+     "mean_mse_mine": 2556.0757080965736,
+     "mean_mse_published": 2556.0834192945026,
+     "per_episode_max_abs_diff_nm2": 0.028183034016365127,
+     "per_episode_max_rel_diff": 2.2935033593647862e-05,
+     "corr": 0.9999999999776673,
+     "population_mine_nm2": 2533.454841887875,
+     "population_published_nm2": 2533.4621216092837
+    },
+    "visible": {
+     "mean_mse_mine": 2677.4309649267766,
+     "mean_mse_published": 2677.530677261972,
+     "per_episode_max_abs_diff_nm2": 1.5299493427364723,
+     "per_episode_max_rel_diff": 0.0003999480576307372,
+     "corr": 0.9999999756525221,
+     "population_mine_nm2": 2647.2692146678437,
+     "population_published_nm2": 2647.3630567595646
+    },
+    "blind_minus_visible_mine": -121.35525683020296,
+    "blind_minus_visible_published": -121.44725796746934,
+    "population_gain_mine": -113.81437277996883,
+    "population_gain_published": -113.9009351502811
+   },
+   "valid": {
+    "main": {
+     "mean_mse_mine": 3167.566636705983,
+     "mean_mse_published": 3167.5756375234164,
+     "per_episode_max_abs_diff_nm2": 0.027267451686384447,
+     "per_episode_max_rel_diff": 1.1469987964116685e-05,
+     "corr": 0.9999999999890528,
+     "population_mine_nm2": 3115.6453165277326,
+     "population_published_nm2": 3115.6538242419592
+    },
+    "blind": {
+     "mean_mse_mine": 2383.1239964970746,
+     "mean_mse_published": 2383.129786315574,
+     "per_episode_max_abs_diff_nm2": 0.022059059263938252,
+     "per_episode_max_rel_diff": 2.13375026911507e-05,
+     "corr": 0.9999999999793421,
+     "population_mine_nm2": 2365.8434041241126,
+     "population_published_nm2": 2365.848851122266
+    },
+    "visible": {
+     "mean_mse_mine": 2488.3794105799598,
+     "mean_mse_published": 2488.4648641413573,
+     "per_episode_max_abs_diff_nm2": 1.329513301764564,
+     "per_episode_max_rel_diff": 0.0003701250205368872,
+     "corr": 0.9999999774283531,
+     "population_mine_nm2": 2464.4645021333836,
+     "population_published_nm2": 2464.5447963150837
+    },
+    "blind_minus_visible_mine": -105.25541408288518,
+    "blind_minus_visible_published": -105.33507782578317,
+    "population_gain_mine": -98.62109800927101,
+    "population_gain_published": -98.69594519281947
+   }
+  },
+  "500": {
+   "area_fraction": {
+    "whole": 1.0,
+    "physical": 0.1627879183687828,
+    "valid": 0.1755485633735554
+   },
+   "whole": {
+    "main": {
+     "mean_mse_mine": 1993.8227097634292,
+     "mean_mse_published": 1993.8226377292212,
+     "per_episode_max_abs_diff_nm2": 0.004973083182676419,
+     "per_episode_max_rel_diff": 3.999562574196876e-06,
+     "corr": 0.9999999999975228,
+     "population_mine_nm2": 1970.8948638560778,
+     "population_published_nm2": 1970.8948154522914
+    },
+    "blind": {
+     "mean_mse_mine": 1749.7829438789697,
+     "mean_mse_published": 1749.7827655377687,
+     "per_episode_max_abs_diff_nm2": 0.004936773332701705,
+     "per_episode_max_rel_diff": 4.050645446296912e-06,
+     "corr": 0.9999999999958857,
+     "population_mine_nm2": 1741.9158933904728,
+     "population_published_nm2": 1741.9157438744332
+    },
+    "visible": {
+     "mean_mse_mine": 1784.3914448733856,
+     "mean_mse_published": 1784.423303150701,
+     "per_episode_max_abs_diff_nm2": 0.5115290127782828,
+     "per_episode_max_rel_diff": 0.00019421308859800197,
+     "corr": 0.9999999789231415,
+     "population_mine_nm2": 1775.3399840421407,
+     "population_published_nm2": 1775.36957335216
+    },
+    "blind_minus_visible_mine": -34.60850099441586,
+    "blind_minus_visible_published": -34.64053761293235,
+    "population_gain_mine": -33.42409065166794,
+    "population_gain_published": -33.45382947772711
+   },
+   "physical": {
+    "main": {
+     "mean_mse_mine": 6341.342617816759,
+     "mean_mse_published": 6341.353592353384,
+     "per_episode_max_abs_diff_nm2": 0.04337231996032642,
+     "per_episode_max_rel_diff": 1.1925695626985763e-05,
+     "corr": 0.999999999996966,
+     "population_mine_nm2": 6175.458289981314,
+     "population_published_nm2": 6175.469052505503
+    },
+    "blind": {
+     "mean_mse_mine": 5125.504945053325,
+     "mean_mse_published": 5125.512728336812,
+     "per_episode_max_abs_diff_nm2": 0.03351621873844124,
+     "per_episode_max_rel_diff": 1.0933198778712329e-05,
+     "corr": 0.9999999999947451,
+     "population_mine_nm2": 5052.395309296187,
+     "population_published_nm2": 5052.40311084321
+    },
+    "visible": {
+     "mean_mse_mine": 5323.035193958,
+     "mean_mse_published": 5323.23300458956,
+     "per_episode_max_abs_diff_nm2": 3.114298754306219,
+     "per_episode_max_rel_diff": 0.0003744759394178248,
+     "corr": 0.9999999759783545,
+     "population_mine_nm2": 5241.5935971564595,
+     "population_published_nm2": 5241.7777644212965
+    },
+    "blind_minus_visible_mine": -197.5302489046744,
+    "blind_minus_visible_published": -197.72027625274768,
+    "population_gain_mine": -189.1982878602721,
+    "population_gain_published": -189.37465357808637
+   },
+   "valid": {
+    "main": {
+     "mean_mse_mine": 5975.442407687395,
+     "mean_mse_published": 5975.45139289319,
+     "per_episode_max_abs_diff_nm2": 0.036684803701064084,
+     "per_episode_max_rel_diff": 1.1408640588888334e-05,
+     "corr": 0.9999999999969899,
+     "population_mine_nm2": 5822.882225089539,
+     "population_published_nm2": 5822.891057943483
+    },
+    "blind": {
+     "mean_mse_mine": 4845.64624500977,
+     "mean_mse_published": 4845.65254892938,
+     "per_episode_max_abs_diff_nm2": 0.028232512499016593,
+     "per_episode_max_rel_diff": 1.0498345471205318e-05,
+     "corr": 0.9999999999947949,
+     "population_mine_nm2": 4779.362656106081,
+     "population_published_nm2": 4779.36900034793
+    },
+    "visible": {
+     "mean_mse_mine": 5028.99508769276,
+     "mean_mse_published": 5029.177711506793,
+     "per_episode_max_abs_diff_nm2": 2.8934101882859977,
+     "per_episode_max_rel_diff": 0.000365980324763397,
+     "corr": 0.9999999761547553,
+     "population_mine_nm2": 4954.976685733063,
+     "population_published_nm2": 4955.146644093085
+    },
+    "blind_minus_visible_mine": -183.34884268298993,
+    "blind_minus_visible_published": -183.52516257741263,
+    "population_gain_mine": -175.6140296269823,
+    "population_gain_published": -175.77764374515561
+   }
+  }
+ }
+}

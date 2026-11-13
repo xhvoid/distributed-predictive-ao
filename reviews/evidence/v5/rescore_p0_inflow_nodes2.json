@@ -1,0 +1,113 @@
+{
+ "centre_max_abs_diff_m": 0.0,
+ "hx": 0.005,
+ "hm": 0.002,
+ "leads": {
+  "500": {
+   "area_fraction": {
+    "whole": 1.0,
+    "physical": 0.1627879183687828,
+    "valid": 0.1755485633735554
+   },
+   "whole": {
+    "main": {
+     "mean_mse_mine": 1993.8227097634285,
+     "mean_mse_published": 1993.8226377292212,
+     "per_episode_max_abs_diff_nm2": 0.004973083204731665,
+     "per_episode_max_rel_diff": 3.999562576673407e-06,
+     "corr": 0.9999999999975231,
+     "population_mine_nm2": 1970.8948638560814,
+     "population_published_nm2": 1970.8948154522914
+    },
+    "blind": {
+     "mean_mse_mine": 1749.7829438065414,
+     "mean_mse_published": 1749.7827655377687,
+     "per_episode_max_abs_diff_nm2": 0.0049360628154317965,
+     "per_episode_max_rel_diff": 4.050695731300947e-06,
+     "corr": 0.999999999995886,
+     "population_mine_nm2": 1741.9158933283816,
+     "population_published_nm2": 1741.9157438744332
+    },
+    "visible": {
+     "mean_mse_mine": 1784.423499463633,
+     "mean_mse_published": 1784.423303150701,
+     "per_episode_max_abs_diff_nm2": 0.004989683895701091,
+     "per_episode_max_rel_diff": 3.967863208469791e-06,
+     "corr": 0.999999999996155,
+     "population_mine_nm2": 1775.3697405976272,
+     "population_published_nm2": 1775.36957335216
+    },
+    "blind_minus_visible_mine": -34.64055565709168,
+    "blind_minus_visible_published": -34.64053761293235,
+    "population_gain_mine": -33.45384726924567,
+    "population_gain_published": -33.45382947772711
+   },
+   "physical": {
+    "main": {
+     "mean_mse_mine": 6341.342617816755,
+     "mean_mse_published": 6341.353592353384,
+     "per_episode_max_abs_diff_nm2": 0.04337231986755796,
+     "per_episode_max_rel_diff": 1.1925695635565054e-05,
+     "corr": 0.999999999996966,
+     "population_mine_nm2": 6175.458289981314,
+     "population_published_nm2": 6175.469052505503
+    },
+    "blind": {
+     "mean_mse_mine": 5125.504945036977,
+     "mean_mse_published": 5125.512728336812,
+     "per_episode_max_abs_diff_nm2": 0.033516350707941456,
+     "per_episode_max_rel_diff": 1.0933374697282325e-05,
+     "corr": 0.9999999999947455,
+     "population_mine_nm2": 5052.395309292489,
+     "population_published_nm2": 5052.40311084321
+    },
+    "visible": {
+     "mean_mse_mine": 5323.224904557656,
+     "mean_mse_published": 5323.23300458956,
+     "per_episode_max_abs_diff_nm2": 0.03561207854181703,
+     "per_episode_max_rel_diff": 1.0052814311896703e-05,
+     "corr": 0.9999999999951649,
+     "population_mine_nm2": 5241.769662691442,
+     "population_published_nm2": 5241.7777644212965
+    },
+    "blind_minus_visible_mine": -197.71995952067937,
+    "blind_minus_visible_published": -197.72027625274768,
+    "population_gain_mine": -189.37435339895274,
+    "population_gain_published": -189.37465357808637
+   },
+   "valid": {
+    "main": {
+     "mean_mse_mine": 5975.442407687391,
+     "mean_mse_published": 5975.45139289319,
+     "per_episode_max_abs_diff_nm2": 0.036684803608295624,
+     "per_episode_max_rel_diff": 1.1408640605243116e-05,
+     "corr": 0.9999999999969901,
+     "population_mine_nm2": 5822.882225089539,
+     "population_published_nm2": 5822.891057943483
+    },
+    "blind": {
+     "mean_mse_mine": 4845.646244994077,
+     "mean_mse_published": 4845.65254892938,
+     "per_episode_max_abs_diff_nm2": 0.028232638132976717,
+     "per_episode_max_rel_diff": 1.049850395014821e-05,
+     "corr": 0.999999999994795,
+     "population_mine_nm2": 4779.362656102558,
+     "population_published_nm2": 4779.36900034793
+    },
+    "visible": {
+     "mean_mse_mine": 5029.171159725969,
+     "mean_mse_published": 5029.177711506793,
+     "per_episode_max_abs_diff_nm2": 0.030016791870366433,
+     "per_episode_max_rel_diff": 9.703356321000686e-06,
+     "corr": 0.9999999999952075,
+     "population_mine_nm2": 4955.140065328213,
+     "population_published_nm2": 4955.146644093085
+    },
+    "blind_minus_visible_mine": -183.52491473189184,
+    "blind_minus_visible_published": -183.52516257741263,
+    "population_gain_mine": -175.777409225655,
+    "population_gain_published": -175.77764374515561
+   }
+  }
+ }
+}

@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "distributed-upwind-wfs"
+version = "0.1.0"
+description = "Fixed circumferential auxiliary telescope layouts for predictive AO experiments"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+examples = ["PyYAML>=6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

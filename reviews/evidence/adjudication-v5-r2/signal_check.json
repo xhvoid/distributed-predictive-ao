@@ -1,0 +1,68 @@
+{
+  "archive": {
+    "paired_episodes": 1024,
+    "rmse_nm_500ms_physical": {
+      "main": 79.63261638520603,
+      "blind": 71.5926862768594,
+      "visible": 72.96048933902212
+    },
+    "blind_minus_visible_nm2": -197.7202762527474,
+    "gain_fraction": -0.19420123571709283,
+    "episodes_visible_worse": 646,
+    "simultaneous_bonferroni_95_nm2": [
+      -253.57999384628812,
+      -141.86055865920667
+    ],
+    "n_cells_with_negative_bonferroni_upper": 15
+  },
+  "optics": {
+    "independent_mark_responses": 16,
+    "first_support_contact_range_ms": [
+      25.025514968801588,
+      26.30396685014382
+    ],
+    "10ms_whole": {
+      "contrast_at_100_nm_per_m": -2.2124697259621255,
+      "large_amplitude_limit_nm2": -2.902245410279146,
+      "contrast_at_6400_nm_per_m": -2.902023324212149
+    },
+    "10ms_entry": {
+      "contrast_at_100_nm_per_m": -54.63912442675557,
+      "large_amplitude_limit_nm2": -72.51912863780369,
+      "contrast_at_6400_nm_per_m": -72.51331427754623
+    },
+    "10ms_valid_gap": {
+      "contrast_at_100_nm_per_m": -12.255193851659717,
+      "large_amplitude_limit_nm2": -16.222201669060976,
+      "contrast_at_6400_nm_per_m": -16.220914558761834
+    },
+    "100ms_entry": {
+      "contrast_at_100_nm_per_m": -40.90764163675354,
+      "root_nm_per_m": 153.35851908789238,
+      "bracket_and_contrasts": [
+        [
+          100,
+          -40.90764163675354
+        ],
+        [
+          200,
+          60.88880410822347
+        ]
+      ]
+    },
+    "500ms_entry": {
+      "contrast_at_100_nm_per_m": -189.37574254712683,
+      "root_nm_per_m": 531.6765236684171,
+      "bracket_and_contrasts": [
+        [
+          400,
+          -106.26506339507833
+        ],
+        [
+          800,
+          313.4039382390931
+        ]
+      ]
+    }
+  }
+}
