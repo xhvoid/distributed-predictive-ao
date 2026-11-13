@@ -1,5 +1,117 @@
 # Scale-dependent comoving lifetimes
 
+## Latest: main WFS sampling 8×8 → 16×16 → 32×32 (`vk_main_sampling.py`)
+
+Question: how does the 500 ms helper gain change when the main WFS is refined from the pilot's 8×8 (4.875 m lenslets) towards the ELT's sampling? Same model as `vk_layers.py` (ESO ten-layer profile, published fractions, heights and speeds, all layers sharing τ_L0 with the local closure, matched estimator). Only the main WFS changes: an overridden copy of the pilot profile sets `main_lenslets_across` = N and `main_pupil_samples` = 8N + 1 (65, 129, 257). `experiments/fixed_sector_pilot.json` and the existing scripts are untouched. `min_lenslet_fill_fraction` and the pilot noise rule (`instrument(profile, True)`, fixed photon flux density) are kept, so the main slope noise grows with N: 4.4–5.6, 8.7–12.7 and 17.5–27.1 nm/m at N = 8, 16, 32. The main WFS keeps the full ten-age history at every sampling; nothing was thinned.
+
+```bash
+python -B vk_main_sampling.py vk_main_sampling_8x8.json --lenslets 8 --nodes 6 --draws 16 --selfcheck --workers 1
+python -B vk_main_sampling.py vk_main_sampling_32x32.json --lenslets 32 --nodes 6 --draws 4 --workers 2
+python -B vk_main_sampling.py vk_main_sampling_check_32x32_nodes3.json --lenslets 32 --nodes 3 --draws 0 --workers 1
+```
+
+Environment: Python 3.13.18, numpy 2.5.4, scipy 1.18.1, donor at `556c3273`, Linux, 2 cores, 16 GB.
+
+**Status: the study was stopped before it was complete.** Finished: 8×8 (aligned + 16 sounding draws), 32×32 (aligned + 4 sounding draws), and the aligned case at 16×16. Not run: the 16×16 sounding draws, the target-panel convergence checks, and the finer chord-node checks (12 nodes at 8×8 and 16×16). See "What did not run" below.
+
+**Result: the gains hardly depend on the main WFS sampling. The exterior 65 m sector's entry-region gain falls slightly as the main WFS gets finer (by 0.0–0.2 pp) and stays below 5% in every case.**
+
+Aligned winds. Gains are entry / whole pupil in %, with the augmented residual in nm rms (entry / whole) in brackets:
+
+| τ_L0 | main WFS | main skill (entry / whole) | main-only residual, nm (entry / whole) | 65 m common | 65 m steered | 20.2 m common |
+|---|---|---|---|---|---|---|
+| frozen | 8×8 | 0.445 / 0.649 | 1357 / 1054 | 3.61 / 1.72 (1332 / 1045) | 2.65 / 1.46 (1339 / 1046) | 6.74 / 3.41 (1311 / 1036) |
+| frozen | 16×16 | 0.496 / 0.738 | 1293 / 911 | 3.42 / 1.83 (1271 / 903) | 2.53 / 1.50 (1277 / 905) | 6.63 / 3.35 (1250 / 896) |
+| frozen | 32×32 | 0.516 / 0.775 | 1268 / 845 | 3.48 / 2.03 (1246 / 836) | 2.64 / 1.67 (1251 / 838) | 6.31 / 3.44 (1227 / 830) |
+| 32 s | 8×8 | 0.418 / 0.593 | 1390 / 1136 | 1.63 / 0.69 (1379 / 1132) | 1.21 / 0.64 (1382 / 1132) | 5.85 / 2.40 (1349 / 1122) |
+| 32 s | 16×16 | 0.456 / 0.648 | 1344 / 1056 | 1.48 / 0.67 (1334 / 1052) | 1.10 / 0.62 (1337 / 1052) | 5.48 / 2.14 (1307 / 1044) |
+| 32 s | 32×32 | 0.467 / 0.664 | 1330 / 1031 | 1.46 / 0.67 (1321 / 1028) | 1.09 / 0.62 (1323 / 1028) | 5.16 / 2.03 (1296 / 1021) |
+| 8 s | 8×8 | 0.358 / 0.490 | 1459 / 1271 | 0.35 / 0.13 (1457 / 1270) | 0.30 / 0.19 (1457 / 1270) | 4.33 / 1.39 (1428 / 1262) |
+| 8 s | 16×16 | 0.385 / 0.519 | 1429 / 1234 | 0.32 / 0.13 (1426 / 1233) | 0.27 / 0.19 (1427 / 1233) | 3.93 / 1.21 (1400 / 1227) |
+| 8 s | 32×32 | 0.392 / 0.525 | 1420 / 1227 | 0.31 / 0.12 (1418 / 1226) | 0.27 / 0.19 (1418 / 1226) | 3.66 / 1.12 (1394 / 1220) |
+
+Sounding directions, ground wind from the north (`sounding_ground_north`), the same first 4 draws at both samplings. Gains are the median [min, max] entry gain / median whole-pupil gain in %; skill and residuals are medians:
+
+| τ_L0 | main WFS | main skill, entry | main-only residual, nm (entry / whole) | 65 m common | 65 m steered | 20.2 m common |
+|---|---|---|---|---|---|---|
+| frozen | 8×8 | 0.409 | 1400 / 1201 | 3.13 [2.54, 3.31] / 1.08 | 3.15 [2.76, 3.41] / 1.13 | 2.42 [1.97, 3.64] / 1.18 |
+| frozen | 32×32 | 0.489 | 1303 / 1015 | 3.01 [2.43, 3.31] / 1.12 | 3.12 [2.68, 3.36] / 1.20 | 2.27 [1.86, 3.46] / 0.98 |
+| 32 s | 8×8 | 0.373 | 1443 / 1269 | 1.50 [1.18, 1.60] / 0.49 | 1.51 [1.34, 1.70] / 0.51 | 2.12 [1.65, 3.25] / 0.85 |
+| 32 s | 32×32 | 0.426 | 1380 / 1176 | 1.38 [1.07, 1.48] / 0.45 | 1.40 [1.23, 1.58] / 0.49 | 1.91 [1.47, 2.98] / 0.67 |
+| 8 s | 8×8 | 0.313 | 1510 / 1386 | 0.34 [0.26, 0.37] / 0.11 | 0.38 [0.34, 0.46] / 0.13 | 1.56 [1.11, 2.49] / 0.48 |
+| 8 s | 32×32 | 0.339 | 1482 / 1350 | 0.32 [0.24, 0.34] / 0.10 | 0.35 [0.32, 0.44] / 0.12 | 1.39 [0.95, 2.21] / 0.40 |
+
+The per-draw residuals and augmented residuals are in the JSON files (`sounding_ground_north` → `per_draw`). The 16 draws at 8×8 give the medians already listed in the section below.
+
+Reading:
+- 65 m common, entry region: 8×8 → 32×32 changes the gain by −0.13 pp (aligned, frozen), −0.17 pp (aligned, 32 s) and between −0.15 and 0.00 pp per sounding draw. The steered set moves between −0.13 and +0.06 pp. The largest 65 m entry gain in any 32×32 case is 3.48%.
+- 16×16 is not monotone for the frozen aligned case (3.61 → 3.42 → 3.48%); the differences are at the level of the quadrature error below. With evolving turbulence the gain falls monotonically.
+- The whole-pupil 65 m gain under frozen aligned flow rises from 1.72% to 2.03%; with sounding directions it is flat (1.08 → 1.12%).
+- The narrow 20.2 m sector loses 0.4–0.7 pp with aligned winds (6.74 → 6.31% frozen, 4.33 → 3.66% at 8 s) and 0.0–0.3 pp per sounding draw. It still exceeds 5% only with aligned winds at τ_L0 ≥ 32 s.
+- The main-only entry residual falls by only 7% (1357 → 1268 nm, frozen aligned) for a 16-fold increase in lenslets; the whole-pupil residual falls by 20% (1054 → 845 nm). The earlier statement that the residual "is dominated by structure neither sensor resolves" is therefore not supported for the entry region: resolving it with the main WFS removes little, and the helper gains do not move in either direction by more than 0.7 pp.
+
+### 8×8 reproduction
+
+`vk_main_sampling_8x8.json` → `reproduction_of_stored_8x8` and `selfcheck_vs_vk_layers`:
+- `vk_layers.json`, `eso_ten_layer` → `scenarios` → `aligned` → `all_layers_same_tau`, all three τ_L0, sets and regions: maximum absolute difference in gain (pp) and main skill 2.1 × 10⁻¹³. Frozen entry gains: 3.6133% (`65m_common`), 2.6507% (`65m_steered`), 6.7376% (`20.2m_common`).
+- `vk_wind_draws.json`, `sounding_ground_north`, all 16 draws: maximum gain difference 2.0 × 10⁻¹³ pp.
+- Covariance blocks against `vk_layers.layer_blocks` (two layers, two lifetime models; both the lattice and the direct main–main assembly): 2.6 × 10⁻¹² of the largest covariance. Scores against `vk_layers.evaluate`: 1.8 × 10⁻¹⁴ pp.
+- `vk_layers.py /tmp/check.json --only validation` reproduced the stored `validation` section of `vk_layers.json` to 5.8 × 10⁻¹² in this environment.
+
+### How 32×32 was made to fit
+
+None of the approximating levers was needed (no thinned history, no reduced target panels, six chord nodes at every sampling). Three exact reorganisations, all recorded in the script docstring:
+- A main–main block depends on the two ages only through their difference: 40 distinct differences instead of 55 age pairs, summed over layers before the full matrix is built.
+- Lenslets whose square lies inside the pupil (732 of 814 at 32×32) are translated copies of one template, so their covariances are evaluated once per lattice offset. Edge lenslets are evaluated row by row. At 16×16 the lattice and direct assemblies agree to 5.7 × 10⁻¹³ in every reported number.
+- The main-only Cholesky factor is reused for the three helper sets through the Schur complement.
+
+Measured cost (one BLAS thread per process; "case" is one wind configuration with all three τ_L0):
+
+| main WFS | main rows | boundary points | time per case | peak memory per worker |
+|---|---:|---:|---:|---:|
+| 8×8, 6 nodes | 1,040 | 1,536 | 64 s | 1.3 GB |
+| 16×16, 6 nodes | 4,160 | 5,760 | 7 min (11 min with direct assembly) | 1.1–1.2 GB |
+| 32×32, 3 nodes | 16,280 | 10,452 | 15 min | 4.9 GB |
+| 32×32, 6 nodes | 16,280 | 20,904 | 41 min | 4.9 GB |
+
+The 32×32 production run (5 cases, 2 workers) took 125 min.
+
+### Convergence checks (aligned winds, entry region)
+
+| main WFS | chord nodes | main-only residual, nm (entry / whole) | 65 m common | 65 m steered | 20.2 m common |
+|---|---:|---|---:|---:|---:|
+| 16×16, frozen | 2 | 1309.4 / 952.4 | 3.368 | 2.501 | 6.581 |
+| | 3 | 1301.6 / 934.2 | 3.391 | 2.517 | 6.625 |
+| | 4 | 1297.2 / 922.2 | 3.406 | 2.521 | 6.609 |
+| | 6 | 1293.1 / 911.5 | 3.420 | 2.528 | 6.632 |
+| 16×16, 8 s | 2 | 1432.4 / 1237.8 | 0.323 | 0.277 | 4.003 |
+| | 6 | 1428.5 / 1234.2 | 0.320 | 0.274 | 3.932 |
+| 32×32, frozen | 3 | 1270.0 / 850.4 | 3.467 | 2.631 | 6.315 |
+| | 6 | 1268.0 / 844.8 | 3.476 | 2.640 | 6.310 |
+| 32×32, 8 s | 3 | 1420.8 / 1227.2 | 0.312 | 0.269 | 3.671 |
+| | 6 | 1420.4 / 1227.0 | 0.311 | 0.269 | 3.656 |
+
+- Gains change by at most 0.07 pp between 2 and 6 nodes at 16×16 and by at most 0.015 pp between 3 and 6 nodes at 32×32.
+- The residuals converge more slowly, and from above: at 16×16 the whole-pupil residual is still falling by 11 nm (1.2%) from 4 to 6 nodes, at 32×32 by 6 nm (0.7%) from 3 to 6. The 8×8 value uses the pilot's 6 nodes (0.06 pp against 8 nodes in `vk_layers.json`); its residual convergence was not checked beyond that. The decline of the main-only residual with sampling is therefore known to about 1%, which does not affect the reading above.
+
+### What did not run
+
+- 16×16 with sounding directions: the production run was stopped before its first case finished. The only 16×16 results are the aligned case.
+- Target-panel convergence (10 → 16 panels) at any sampling. The production value of 10 panels was validated only at 8×8 (`vk_layers.json`). A finer main WFS gives the residual map structure at the lenslet pitch, so this check matters most at 32×32 and is still open.
+- Chord-node checks with 12 nodes at 8×8 and 16×16.
+- More than 4 sounding draws at 32×32.
+
+The five `vk_main_sampling_early_16x16_*.json` files are the timing and convergence runs made while the script was being developed. They record the hash of earlier revisions of `vk_main_sampling.py` (`5e799b5f…` direct assembly for the `nodes2/3/4/6` files, `bc713c77…` for `nodes6_lattice`), not of the committed script (`d6972a67…`). The revisions differ in assembly speed only; the committed revision reproduces the 8×8 references above, but it was not rerun at 16×16.
+
+### Limitations
+
+- Matched estimator that knows every layer's wind, strength and lifetime; all layers share one τ_L0 closure.
+- Lenslet rows are exact mean gradients of a spectrum truncated at 8 cycles/m. Aliasing, spot shape and read noise of a real Shack–Hartmann are absent; noise follows the pilot photon rule only.
+- 32×32 has 1.22 m lenslets, still 2.4 times coarser than the ELT's roughly 0.5 m. The trend from 16×16 to 32×32 is small, but 64×64 or finer was not run.
+- Wind directions are synthetic (aligned) or four morning soundings from a coastal station; the helpers and the 4.2 s history are the pilot's.
+
+---
+
 ## Latest: wind directions from soundings (`igra_winds.py`, `vk_wind_draws.py`)
 
 ESO publishes no wind directions for its ten-layer profile. The Paranal Stereo-SCIDAR wind profiles (Osborn et al. 2018) and the ten-layer reference profiles of Farley et al. (2022) are available only on request. As a public measured substitute, `igra_winds.py` uses the NOAA IGRA v2 soundings from Antofagasta (CIM00085442, about 130 km north of Paranal; `data-igra/`, 19.7 MB zip, SHA-256 `16995fe2…49b5`). Winds are interpolated to Paranal's altitude plus each ESO layer height. 6,811 soundings from 2000–2026 span all nine upper layers; launches are at about 12 UTC (local morning).
