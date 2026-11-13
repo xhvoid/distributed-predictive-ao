@@ -1,0 +1,3234 @@
+{
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "executable": "/home/user/venv/bin/python",
+  "optics_donor": "/home/user/donor/Shack-Hartmann-AO-Simulation",
+  "donor_commit": "556c3273cc5206e9759ad4b43a2f068912163da2",
+  "platform": "Linux-6.18.44-fc-v445-x86_64-with-glibc2.39",
+  "cpu_count": 4
+ },
+ "source_sha256": {
+  "reviews/evidence/coherence-scaling/vk_main_sampling.py": "d6972a67449b9aefb05b759ffaafbb9f6f0ce4c53e3d877f5230809e6c584e61",
+  "reviews/evidence/coherence-scaling/vk_layers.py": "2c933f228f9c34689b27b68f21a7d11ac9ad1d50e803f1466189e1960a61064b",
+  "reviews/evidence/coherence-scaling/vk_fourier_lmmse.py": "7e6a1916b960a6c90960a037e2f0f400667d0e082e67202f1e6953faab9c8d60",
+  "reviews/evidence/adjudication-v5/coherence_check.py": "b324a5812cd305f3083217d01a3fe5bef4f918ec179852b03d3cc3c79aa63815",
+  "experiments/fixed_sector_pilot.json": "1397f7e9d89e4a4c1504c4c1d56c5fe6864ded5b3a1fb7114223795b9ee174d5",
+  "experiments/fixed_sector_pilot.py": "75fba00138ccbc928dc3a7b362d1c9b83ce30d07dbe3b55210b0e811d2318eba",
+  "reviews/evidence/coherence-scaling/igra_winds.json": "341391612d5b28eed73095bd5e47364ba269852da77a3fac13c1295e1621f163"
+ },
+ "random_draws": "none; wind directions are the stored sounding draws of igra_winds.json",
+ "native_threads_per_process": 1,
+ "workers": 1,
+ "runtime_s": 1202.4871275424957,
+ "peak_rss_mb": {
+  "parent": 1268.71875,
+  "largest_worker": 1268.71875
+ },
+ "main_wfs": {
+  "lenslets_across": 8,
+  "pupil_samples": 65,
+  "lenslet_pitch_m": 4.875,
+  "min_lenslet_fill_fraction": 0.35,
+  "valid_lenslets": 52,
+  "interior_lenslets": 32,
+  "edge_lenslets": 20,
+  "rows_per_age": 104,
+  "main_rows": 1040,
+  "geometry_hash": "4636d93dbd2ebe02af460e93d112d338be0283084777a340c78361e2ff59941e",
+  "slope_noise_rms_nm_per_m_range": [
+   4.367253930472722,
+   5.638100580459912
+  ],
+  "noise_rule": "fixed_sector_pilot.instrument(profile copy, True): fixed photon flux density, electrons per lenslet proportional to its illuminated area",
+  "profile_override": {
+   "main_lenslets_across": 8,
+   "main_pupil_samples": 65
+  }
+ },
+ "helper_noise_rms_nm_per_m": 48.4813681109536,
+ "quadrature": {
+  "main_chord_nodes_per_panel": 6,
+  "main_boundary_points": 1536,
+  "main_main_assembly": "lattice for interior lenslets, direct for edge lenslets",
+  "helper_boundary_points": 16,
+  "target_panels": 10,
+  "target_points": 3360,
+  "radial_table": {
+   "fmax_cycles_per_m": 8.0,
+   "df_cycles_per_m": 0.0005,
+   "rmax_m": 340.00000000000455
+  }
+ },
+ "ages_s": [
+  0,
+  0.05,
+  0.5,
+  1,
+  2,
+  2.999,
+  3.6,
+  3.8,
+  4,
+  4.2
+ ],
+ "main_history": "full: the main WFS and the helpers share all ten ages",
+ "lead_s": 0.5,
+ "profile": "donor eso_elt_drm_ten_layer; published fractions, heights and speeds; r0 = 0.13 m, L0 = 25 m",
+ "layers": [
+  {
+   "altitude_m": 0.0,
+   "cn2_fraction": 0.33466533466533466,
+   "wind_speed_mps": 12.1
+  },
+  {
+   "altitude_m": 600.0,
+   "cn2_fraction": 0.22277722277722276,
+   "wind_speed_mps": 8.6
+  },
+  {
+   "altitude_m": 1200.0,
+   "cn2_fraction": 0.11188811188811187,
+   "wind_speed_mps": 18.6
+  },
+  {
+   "altitude_m": 2500.0,
+   "cn2_fraction": 0.08991008991008989,
+   "wind_speed_mps": 12.4
+  },
+  {
+   "altitude_m": 5000.0,
+   "cn2_fraction": 0.0799200799200799,
+   "wind_speed_mps": 8.0
+  },
+  {
+   "altitude_m": 9000.0,
+   "cn2_fraction": 0.05194805194805194,
+   "wind_speed_mps": 33.7
+  },
+  {
+   "altitude_m": 11500.0,
+   "cn2_fraction": 0.044955044955044945,
+   "wind_speed_mps": 23.2
+  },
+  {
+   "altitude_m": 12800.0,
+   "cn2_fraction": 0.03396603396603397,
+   "wind_speed_mps": 22.2
+  },
+  {
+   "altitude_m": 14500.0,
+   "cn2_fraction": 0.01898101898101898,
+   "wind_speed_mps": 8.0
+  },
+  {
+   "altitude_m": 18500.0,
+   "cn2_fraction": 0.010989010989010986,
+   "wind_speed_mps": 10.0
+  }
+ ],
+ "lifetime": "all layers share tau_L0; local closure, capped, velocity outer scale 25 m",
+ "tau_L0_s": [
+  8.0,
+  32.0,
+  null
+ ],
+ "helper_sets": {
+  "65m_common": "eight 0.5 m helpers at 65 m, on axis",
+  "65m_steered": "same, pointed 4 mrad radially inward",
+  "20.2m_common": "eight 0.5 m helpers at 20.2 m, on axis"
+ },
+ "entry_region": "crescent entering in 500 ms under the 12.1 m/s ground wind",
+ "metric": "gain_over_main_percent = (main MSE - augmented MSE) / main MSE; rms values are piston-removed OPD in nm; main_skill = 1 - main MSE / reference variance",
+ "wind_directions_sim_deg_ccw_from_x": {
+  "aligned": [
+   90.0,
+   90.0,
+   90.0,
+   90.0,
+   90.0,
+   90.0,
+   90.0,
+   90.0,
+   90.0,
+   90.0
+  ],
+  "sounding_ground_north|0": [
+   90.0,
+   1.0,
+   172.9,
+   207.4,
+   224.9,
+   226.9,
+   217.2,
+   185.2,
+   178.3,
+   211.2
+  ],
+  "sounding_ground_north|1": [
+   90.0,
+   93.5,
+   93.9,
+   147.2,
+   165.0,
+   154.8,
+   161.3,
+   155.0,
+   169.2,
+   175.0
+  ],
+  "sounding_ground_north|2": [
+   90.0,
+   162.5,
+   136.4,
+   162.4,
+   156.5,
+   148.2,
+   165.8,
+   147.5,
+   169.5,
+   162.7
+  ],
+  "sounding_ground_north|3": [
+   90.0,
+   120.0,
+   163.8,
+   183.0,
+   199.6,
+   195.0,
+   197.7,
+   140.0,
+   207.9,
+   179.1
+  ],
+  "sounding_ground_north|4": [
+   90.0,
+   226.4,
+   204.0,
+   202.3,
+   161.5,
+   141.8,
+   175.0,
+   163.3,
+   188.6,
+   314.9
+  ],
+  "sounding_ground_north|5": [
+   90.0,
+   107.6,
+   110.6,
+   183.1,
+   188.6,
+   178.8,
+   165.8,
+   175.4,
+   173.7,
+   168.6
+  ],
+  "sounding_ground_north|6": [
+   90.0,
+   144.2,
+   130.5,
+   158.5,
+   170.0,
+   168.1,
+   175.0,
+   175.0,
+   190.0,
+   160.2
+  ],
+  "sounding_ground_north|7": [
+   90.0,
+   110.3,
+   116.0,
+   130.8,
+   151.3,
+   142.4,
+   155.0,
+   129.1,
+   118.6,
+   341.1
+  ],
+  "sounding_ground_north|8": [
+   90.0,
+   111.6,
+   139.5,
+   146.1,
+   150.7,
+   159.0,
+   153.9,
+   179.0,
+   165.5,
+   13.2
+  ],
+  "sounding_ground_north|9": [
+   90.0,
+   51.0,
+   339.3,
+   265.7,
+   197.0,
+   167.4,
+   168.5,
+   186.7,
+   148.1,
+   24.8
+  ],
+  "sounding_ground_north|10": [
+   90.0,
+   117.3,
+   145.3,
+   179.0,
+   175.0,
+   176.3,
+   174.9,
+   178.2,
+   194.8,
+   210.5
+  ],
+  "sounding_ground_north|11": [
+   90.0,
+   122.1,
+   180.8,
+   220.4,
+   195.0,
+   172.2,
+   186.2,
+   180.6,
+   156.2,
+   175.8
+  ],
+  "sounding_ground_north|12": [
+   90.0,
+   108.3,
+   104.8,
+   162.8,
+   147.6,
+   142.0,
+   137.1,
+   125.0,
+   83.5,
+   60.0
+  ],
+  "sounding_ground_north|13": [
+   90.0,
+   278.3,
+   246.7,
+   122.6,
+   163.0,
+   175.0,
+   174.9,
+   169.5,
+   167.5,
+   333.2
+  ],
+  "sounding_ground_north|14": [
+   90.0,
+   340.4,
+   353.3,
+   326.4,
+   102.5,
+   122.6,
+   126.6,
+   146.5,
+   22.0,
+   357.4
+  ],
+  "sounding_ground_north|15": [
+   90.0,
+   134.5,
+   151.9,
+   170.4,
+   185.0,
+   191.3,
+   199.1,
+   212.8,
+   209.5,
+   184.4
+  ]
+ },
+ "sounding_dates": [
+  "2001-08-28T12",
+  "2003-10-06T12",
+  "2004-06-20T12",
+  "2004-07-13T12",
+  "2005-11-10T12",
+  "2013-05-13T12",
+  "2014-05-16T12",
+  "2016-10-22T12",
+  "2017-10-11T12",
+  "2018-11-22T12",
+  "2019-07-15T12",
+  "2020-06-05T12",
+  "2021-04-10T12",
+  "2025-05-16T12",
+  "2025-12-25T12",
+  "2026-05-30T12"
+ ],
+ "selfcheck_vs_vk_layers": {
+  "scene": "ground layer + 5 km layer, aligned, models tau_L0 = 8 s and frozen; main-main blocks from the lattice assembly and from the direct assembly",
+  "operator_max_abs_difference": 0.0,
+  "block_max_abs_difference_over_max_covariance": 2.564157564794831e-12,
+  "gain_max_abs_difference_pp_vs_vk_layers_evaluate": 1.787459069646502e-14
+ },
+ "reproduction_of_stored_8x8": {
+  "reference": "vk_layers.json, eso_ten_layer / scenarios / aligned / all_layers_same_tau",
+  "rows": {
+   "8,65m_common,whole": {
+    "gain_stored": 0.13190246112841517,
+    "gain_this_script": 0.13190246112842446,
+    "main_skill_stored": 0.4897754616720456,
+    "main_skill_this_script": 0.4897754616720475
+   },
+   "8,65m_common,physical_entry": {
+    "gain_stored": 0.34942570906621057,
+    "gain_this_script": 0.3494257090661799,
+    "main_skill_stored": 0.35832515266184917,
+    "main_skill_this_script": 0.35832515266185117
+   },
+   "8,65m_steered,whole": {
+    "gain_stored": 0.1922156514999968,
+    "gain_this_script": 0.19221565150000908,
+    "main_skill_stored": 0.4897754616720456,
+    "main_skill_this_script": 0.4897754616720475
+   },
+   "8,65m_steered,physical_entry": {
+    "gain_stored": 0.2961394112780882,
+    "gain_this_script": 0.296139411278086,
+    "main_skill_stored": 0.35832515266184917,
+    "main_skill_this_script": 0.35832515266185117
+   },
+   "8,20.2m_common,whole": {
+    "gain_stored": 1.3896100527890536,
+    "gain_this_script": 1.3896100527889927,
+    "main_skill_stored": 0.4897754616720456,
+    "main_skill_this_script": 0.4897754616720475
+   },
+   "8,20.2m_common,physical_entry": {
+    "gain_stored": 4.3289632046237525,
+    "gain_this_script": 4.328963204623626,
+    "main_skill_stored": 0.35832515266184917,
+    "main_skill_this_script": 0.35832515266185117
+   },
+   "32,65m_common,whole": {
+    "gain_stored": 0.6851527750625985,
+    "gain_this_script": 0.6851527750625725,
+    "main_skill_stored": 0.5926632923060645,
+    "main_skill_this_script": 0.5926632923060661
+   },
+   "32,65m_common,physical_entry": {
+    "gain_stored": 1.6346376967081278,
+    "gain_this_script": 1.6346376967080598,
+    "main_skill_stored": 0.41795403554372607,
+    "main_skill_this_script": 0.4179540355437281
+   },
+   "32,65m_steered,whole": {
+    "gain_stored": 0.6387278103468713,
+    "gain_this_script": 0.6387278103468597,
+    "main_skill_stored": 0.5926632923060645,
+    "main_skill_this_script": 0.5926632923060661
+   },
+   "32,65m_steered,physical_entry": {
+    "gain_stored": 1.2075538990515886,
+    "gain_this_script": 1.2075538990515515,
+    "main_skill_stored": 0.41795403554372607,
+    "main_skill_this_script": 0.4179540355437281
+   },
+   "32,20.2m_common,whole": {
+    "gain_stored": 2.4023570071959766,
+    "gain_this_script": 2.402357007195948,
+    "main_skill_stored": 0.5926632923060645,
+    "main_skill_this_script": 0.5926632923060661
+   },
+   "32,20.2m_common,physical_entry": {
+    "gain_stored": 5.853088381469978,
+    "gain_this_script": 5.853088381469981,
+    "main_skill_stored": 0.41795403554372607,
+    "main_skill_this_script": 0.4179540355437281
+   },
+   "frozen,65m_common,whole": {
+    "gain_stored": 1.7226438123194832,
+    "gain_this_script": 1.722643812319407,
+    "main_skill_stored": 0.6491608559395373,
+    "main_skill_this_script": 0.6491608559395429
+   },
+   "frozen,65m_common,physical_entry": {
+    "gain_stored": 3.613301156478477,
+    "gain_this_script": 3.613301156478265,
+    "main_skill_stored": 0.4452099281750432,
+    "main_skill_this_script": 0.44520992817504657
+   },
+   "frozen,65m_steered,whole": {
+    "gain_stored": 1.464218491551457,
+    "gain_this_script": 1.4642184915513865,
+    "main_skill_stored": 0.6491608559395373,
+    "main_skill_this_script": 0.6491608559395429
+   },
+   "frozen,65m_steered,physical_entry": {
+    "gain_stored": 2.650714198502753,
+    "gain_this_script": 2.6507141985025813,
+    "main_skill_stored": 0.4452099281750432,
+    "main_skill_this_script": 0.44520992817504657
+   },
+   "frozen,20.2m_common,whole": {
+    "gain_stored": 3.408154711494792,
+    "gain_this_script": 3.4081547114946553,
+    "main_skill_stored": 0.6491608559395373,
+    "main_skill_this_script": 0.6491608559395429
+   },
+   "frozen,20.2m_common,physical_entry": {
+    "gain_stored": 6.737593754323539,
+    "gain_this_script": 6.737593754323418,
+    "main_skill_stored": 0.4452099281750432,
+    "main_skill_this_script": 0.44520992817504657
+   }
+  },
+  "max_abs_difference": 2.1227464230832993e-13,
+  "max_abs_gain_difference_pp_vs_vk_wind_draws_json": 1.98507876802978e-13
+ },
+ "timing": {
+  "aligned": {
+   "build_s": 62.627758502960205,
+   "score_s": 1.0018739700317383,
+   "worker_peak_rss_mb": 1268.71875
+  },
+  "sounding_ground_north|0": {
+   "build_s": 63.654775857925415,
+   "score_s": 1.003655195236206,
+   "worker_peak_rss_mb": 1268.71875
+  },
+  "sounding_ground_north|1": {
+   "build_s": 63.021178245544434,
+   "score_s": 0.9999420642852783,
+   "worker_peak_rss_mb": 1268.71875
+  },
+  "sounding_ground_north|2": {
+   "build_s": 64.457603931427,
+   "score_s": 1.0065593719482422,
+   "worker_peak_rss_mb": 1268.71875
+  },
+  "sounding_ground_north|3": {
+   "build_s": 64.26296758651733,
+   "score_s": 1.034327745437622,
+   "worker_peak_rss_mb": 1268.71875
+  },
+  "sounding_ground_north|4": {
+   "build_s": 64.29511976242065,
+   "score_s": 1.0917341709136963,
+   "worker_peak_rss_mb": 1268.71875
+  },
+  "sounding_ground_north|5": {
+   "build_s": 67.48765015602112,
+   "score_s": 0.9819645881652832,
+   "worker_peak_rss_mb": 1268.71875
+  },
+  "sounding_ground_north|6": {
+   "build_s": 66.17898559570312,
+   "score_s": 1.0122566223144531,
+   "worker_peak_rss_mb": 1268.71875
+  },
+  "sounding_ground_north|7": {
+   "build_s": 65.18679785728455,
+   "score_s": 0.9909286499023438,
+   "worker_peak_rss_mb": 1268.71875
+  },
+  "sounding_ground_north|8": {
+   "build_s": 65.95368552207947,
+   "score_s": 1.0219604969024658,
+   "worker_peak_rss_mb": 1268.71875
+  },
+  "sounding_ground_north|9": {
+   "build_s": 63.92045283317566,
+   "score_s": 0.924034595489502,
+   "worker_peak_rss_mb": 1268.71875
+  },
+  "sounding_ground_north|10": {
+   "build_s": 62.873860120773315,
+   "score_s": 1.003269910812378,
+   "worker_peak_rss_mb": 1268.71875
+  },
+  "sounding_ground_north|11": {
+   "build_s": 61.08686542510986,
+   "score_s": 0.9709506034851074,
+   "worker_peak_rss_mb": 1268.71875
+  },
+  "sounding_ground_north|12": {
+   "build_s": 63.30084848403931,
+   "score_s": 0.9272000789642334,
+   "worker_peak_rss_mb": 1268.71875
+  },
+  "sounding_ground_north|13": {
+   "build_s": 63.16953253746033,
+   "score_s": 1.0800564289093018,
+   "worker_peak_rss_mb": 1268.71875
+  },
+  "sounding_ground_north|14": {
+   "build_s": 65.34841871261597,
+   "score_s": 0.963188886642456,
+   "worker_peak_rss_mb": 1268.71875
+  },
+  "sounding_ground_north|15": {
+   "build_s": 63.23274850845337,
+   "score_s": 0.9764194488525391,
+   "worker_peak_rss_mb": 1268.71875
+  }
+ },
+ "aligned": {
+  "8": {
+   "main_only": {
+    "whole": {
+     "reference_rms_nm": 1779.7934816768397,
+     "main_skill": 0.4897754616720475,
+     "main_residual_rms_nm": 1271.3065441702033
+    },
+    "physical_entry": {
+     "reference_rms_nm": 1821.9693658959063,
+     "main_skill": 0.35832515266185117,
+     "main_residual_rms_nm": 1459.481446924397
+    }
+   },
+   "65m_common": {
+    "whole": {
+     "gain_over_main_percent": 0.13190246112842446,
+     "augmented_residual_rms_nm": 1270.4678251960759
+    },
+    "physical_entry": {
+     "gain_over_main_percent": 0.3494257090661799,
+     "augmented_residual_rms_nm": 1456.9293138238188
+    }
+   },
+   "65m_steered": {
+    "whole": {
+     "gain_over_main_percent": 0.19221565150000908,
+     "augmented_residual_rms_nm": 1270.084131392264
+    },
+    "physical_entry": {
+     "gain_over_main_percent": 0.296139411278086,
+     "augmented_residual_rms_nm": 1457.3187947385743
+    }
+   },
+   "20.2m_common": {
+    "whole": {
+     "gain_over_main_percent": 1.3896100527889927,
+     "augmented_residual_rms_nm": 1262.4425409021624
+    },
+    "physical_entry": {
+     "gain_over_main_percent": 4.328963204623626,
+     "augmented_residual_rms_nm": 1427.5417509425356
+    }
+   }
+  },
+  "32": {
+   "main_only": {
+    "whole": {
+     "reference_rms_nm": 1779.7934816768397,
+     "main_skill": 0.5926632923060661,
+     "main_residual_rms_nm": 1135.9164432088503
+    },
+    "physical_entry": {
+     "reference_rms_nm": 1821.9693658959063,
+     "main_skill": 0.4179540355437281,
+     "main_residual_rms_nm": 1390.0157199946325
+    }
+   },
+   "65m_common": {
+    "whole": {
+     "gain_over_main_percent": 0.6851527750625725,
+     "augmented_residual_rms_nm": 1132.018373282616
+    },
+    "physical_entry": {
+     "gain_over_main_percent": 1.6346376967080598,
+     "augmented_residual_rms_nm": 1378.608048912916
+    }
+   },
+   "65m_steered": {
+    "whole": {
+     "gain_over_main_percent": 0.6387278103468597,
+     "augmented_residual_rms_nm": 1132.2829247284833
+    },
+    "physical_entry": {
+     "gain_over_main_percent": 1.2075538990515515,
+     "augmented_residual_rms_nm": 1381.5976350679828
+    }
+   },
+   "20.2m_common": {
+    "whole": {
+     "gain_over_main_percent": 2.402357007195948,
+     "augmented_residual_rms_nm": 1122.1891130109086
+    },
+    "physical_entry": {
+     "gain_over_main_percent": 5.853088381469981,
+     "augmented_residual_rms_nm": 1348.7229601763856
+    }
+   }
+  },
+  "frozen": {
+   "main_only": {
+    "whole": {
+     "reference_rms_nm": 1779.7934816768397,
+     "main_skill": 0.6491608559395429,
+     "main_residual_rms_nm": 1054.201508361005
+    },
+    "physical_entry": {
+     "reference_rms_nm": 1821.9693658959063,
+     "main_skill": 0.44520992817504657,
+     "main_residual_rms_nm": 1357.0798774303646
+    }
+   },
+   "65m_common": {
+    "whole": {
+     "gain_over_main_percent": 1.722643812319407,
+     "augmented_residual_rms_nm": 1045.081995040167
+    },
+    "physical_entry": {
+     "gain_over_main_percent": 3.613301156478265,
+     "augmented_residual_rms_nm": 1332.3366174894513
+    }
+   },
+   "65m_steered": {
+    "whole": {
+     "gain_over_main_percent": 1.4642184915513865,
+     "augmented_residual_rms_nm": 1046.4551411487462
+    },
+    "physical_entry": {
+     "gain_over_main_percent": 2.6507141985025813,
+     "augmented_residual_rms_nm": 1338.9729261800412
+    }
+   },
+   "20.2m_common": {
+    "whole": {
+     "gain_over_main_percent": 3.4081547114946553,
+     "augmented_residual_rms_nm": 1036.0813702143114
+    },
+    "physical_entry": {
+     "gain_over_main_percent": 6.737593754323418,
+     "augmented_residual_rms_nm": 1310.5654635434248
+    }
+   }
+  }
+ },
+ "sounding_ground_north": {
+  "per_draw": [
+   {
+    "8": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.3403485059539198,
+       "main_residual_rms_nm": 1445.5292603890518
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.29150913584218946,
+       "main_residual_rms_nm": 1533.5862210003445
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.11618440655618838,
+       "augmented_residual_rms_nm": 1444.6892765391908
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.37066244805833637,
+       "augmented_residual_rms_nm": 1530.7413682378096
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.12667123121169685,
+       "augmented_residual_rms_nm": 1444.6134354196288
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.37823718099020753,
+       "augmented_residual_rms_nm": 1530.6831766562227
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.3420102950493098,
+       "augmented_residual_rms_nm": 1443.0552137594686
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.1063319506657288,
+       "augmented_residual_rms_nm": 1525.079349826451
+      }
+     }
+    },
+    "32": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.4506469182347075,
+       "main_residual_rms_nm": 1319.1536834030687
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.3713983287324244,
+       "main_residual_rms_nm": 1444.5375522433023
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.5073787925669203,
+       "augmented_residual_rms_nm": 1315.8028746593257
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.6009070438959578,
+       "augmented_residual_rms_nm": 1432.92804872428
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.5234494927644411,
+       "augmented_residual_rms_nm": 1315.696601815998
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.5895504222030086,
+       "augmented_residual_rms_nm": 1433.0107362357287
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.6016896235487733,
+       "augmented_residual_rms_nm": 1315.1790902882021
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.6454859000596882,
+       "augmented_residual_rms_nm": 1432.6034241369289
+      }
+     }
+    },
+    "frozen": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.5128040346081585,
+       "main_residual_rms_nm": 1242.2856066558604
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.4169213118554975,
+       "main_residual_rms_nm": 1391.2483253732107
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.0971164879819744,
+       "augmented_residual_rms_nm": 1235.4521521161544
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.3139675770922867,
+       "augmented_residual_rms_nm": 1368.0013441374542
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 1.1238753340202425,
+       "augmented_residual_rms_nm": 1235.2850108298876
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.297829252842982,
+       "augmented_residual_rms_nm": 1368.1155091700562
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.830484297108064,
+       "augmented_residual_rms_nm": 1237.1163583869811
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.97010347586629,
+       "augmented_residual_rms_nm": 1377.475638085026
+      }
+     }
+    }
+   },
+   {
+    "8": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.4137095430916183,
+       "main_residual_rms_nm": 1362.780857241257
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.31637060013536755,
+       "main_residual_rms_nm": 1506.438603890049
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.09199119295367425,
+       "augmented_residual_rms_nm": 1362.1538938363426
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.2638246791655236,
+       "augmented_residual_rms_nm": 1504.4501130847284
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.13679550188912307,
+       "augmented_residual_rms_nm": 1361.8484267947454
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.37330416152360035,
+       "augmented_residual_rms_nm": 1503.6241758403485
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.7370699771190168,
+       "augmented_residual_rms_nm": 1357.7492441897905
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.4866294503634623,
+       "augmented_residual_rms_nm": 1487.5909253379434
+      }
+     }
+    },
+    "32": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.512934556580291,
+       "main_residual_rms_nm": 1242.119188581629
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.3730766079094247,
+       "main_residual_rms_nm": 1442.6079060699458
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.4437041795996421,
+       "augmented_residual_rms_nm": 1239.3604576507887
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.1805050569363147,
+       "augmented_residual_rms_nm": 1434.0675969050883
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.5025928712441057,
+       "augmented_residual_rms_nm": 1238.993855462631
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.338203195569171,
+       "augmented_residual_rms_nm": 1432.9228830685377
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.2321877047706713,
+       "augmented_residual_rms_nm": 1234.442848596821
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.2502059660524147,
+       "augmented_residual_rms_nm": 1418.9703884202456
+      }
+     }
+    },
+    "frozen": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.565360086432357,
+       "main_residual_rms_nm": 1173.3684720271017
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.3991791227296634,
+       "main_residual_rms_nm": 1412.2564865008994
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.0559329911042081,
+       "augmented_residual_rms_nm": 1167.157038966938
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.544738572581283,
+       "augmented_residual_rms_nm": 1394.1715738698852
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 1.1285866985986968,
+       "augmented_residual_rms_nm": 1166.7284439988964
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.762429913746858,
+       "augmented_residual_rms_nm": 1392.6135833077715
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.712998361227451,
+       "augmented_residual_rms_nm": 1163.2751694401366
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.6425526758344593,
+       "augmented_residual_rms_nm": 1386.296801621516
+      }
+     }
+    }
+   },
+   {
+    "8": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.4142062911849543,
+       "main_residual_rms_nm": 1362.2034111669593
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.32369931221976844,
+       "main_residual_rms_nm": 1498.3421095147828
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.11907597795459027,
+       "augmented_residual_rms_nm": 1361.3921410712833
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.36426728960557975,
+       "augmented_residual_rms_nm": 1495.6106346823815
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.15913554148902806,
+       "augmented_residual_rms_nm": 1361.1191047287014
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.4595768346347831,
+       "augmented_residual_rms_nm": 1494.8951279524044
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.5015042511876547,
+       "augmented_residual_rms_nm": 1358.7833638483237
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.5262142206190488,
+       "augmented_residual_rms_nm": 1486.8641915497146
+      }
+     }
+    },
+    "32": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.5224477501853586,
+       "main_residual_rms_nm": 1229.9290507051003
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.3852663247763118,
+       "main_residual_rms_nm": 1428.5142363108828
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.5612710910048141,
+       "augmented_residual_rms_nm": 1226.472575731016
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.5830816673597348,
+       "augmented_residual_rms_nm": 1417.1618542068452
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.6200203860811073,
+       "augmented_residual_rms_nm": 1226.1102166894884
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.6975131334121842,
+       "augmented_residual_rms_nm": 1416.3377323088444
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.9034089718079588,
+       "augmented_residual_rms_nm": 1224.3608014615781
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.1374419241699756,
+       "augmented_residual_rms_nm": 1413.1649416230698
+      }
+     }
+    },
+    "frozen": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.5785451645189943,
+       "main_residual_rms_nm": 1155.4339716805741
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.41465507945314284,
+       "main_residual_rms_nm": 1393.9493625384011
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.2733747556668549,
+       "augmented_residual_rms_nm": 1148.0539001601082
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.278499366968058,
+       "augmented_residual_rms_nm": 1370.9086307166754
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 1.3503742717355456,
+       "augmented_residual_rms_nm": 1147.6061139750907
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.411130872194782,
+       "augmented_residual_rms_nm": 1369.9683638167212
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.2594626820031682,
+       "augmented_residual_rms_nm": 1148.1347863838682
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.5031679641100957,
+       "augmented_residual_rms_nm": 1376.3923489112738
+      }
+     }
+    }
+   },
+   {
+    "8": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.373009295696895,
+       "main_residual_rms_nm": 1409.2893270757959
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.3097470609083016,
+       "main_residual_rms_nm": 1513.71879327097
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.1030089203859182,
+       "augmented_residual_rms_nm": 1408.5632931972398
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.32398202851284164,
+       "augmented_residual_rms_nm": 1511.2647155395014
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.11833628955660747,
+       "augmented_residual_rms_nm": 1408.4552298934473
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.34024253675663496,
+       "augmented_residual_rms_nm": 1511.1414414804246
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.466921031233698,
+       "augmented_residual_rms_nm": 1405.9953433717255
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.600461165563681,
+       "augmented_residual_rms_nm": 1501.5566938507259
+      }
+     }
+    },
+    "32": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.47049146538197595,
+       "main_residual_rms_nm": 1295.10832219663
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.3728065571349595,
+       "main_residual_rms_nm": 1442.918578349103
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.4710513510330395,
+       "augmented_residual_rms_nm": 1292.0544089520088
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.4101762833214377,
+       "augmented_residual_rms_nm": 1432.7086081149641
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.4938961088497918,
+       "augmented_residual_rms_nm": 1291.9061186084205
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.4232591600758064,
+       "augmented_residual_rms_nm": 1432.6135446930489
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.7937170797534648,
+       "augmented_residual_rms_nm": 1289.9583347783769
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.1040792667561927,
+       "augmented_residual_rms_nm": 1427.6578015548478
+      }
+     }
+    },
+    "frozen": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.5229604354093974,
+       "main_residual_rms_nm": 1229.2686666516383
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.404291597070153,
+       "main_residual_rms_nm": 1406.23509951199
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.059423544076595,
+       "augmented_residual_rms_nm": 1222.7397475441535
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.976122381405002,
+       "augmented_residual_rms_nm": 1385.1514067692865
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 1.0918949067392851,
+       "augmented_residual_rms_nm": 1222.5390852609773
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.9923002570257626,
+       "augmented_residual_rms_nm": 1385.03592106659
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.095803961859088,
+       "augmented_residual_rms_nm": 1222.514926371847
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.341925544089779,
+       "augmented_residual_rms_nm": 1389.6710560742686
+      }
+     }
+    }
+   },
+   {
+    "8": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.3618692326885197,
+       "main_residual_rms_nm": 1421.753984797657
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.3113846818865241,
+       "main_residual_rms_nm": 1511.9220825655837
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.12074453140090595,
+       "augmented_residual_rms_nm": 1420.8953804466146
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.39740269785566745,
+       "augmented_residual_rms_nm": 1508.9148823448998
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.15954034461065839,
+       "augmented_residual_rms_nm": 1420.619396482062
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.4948966888076312,
+       "augmented_residual_rms_nm": 1508.1762161130573
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.3767643491659516,
+       "augmented_residual_rms_nm": 1419.073126211085
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.181625257480056,
+       "augmented_residual_rms_nm": 1502.9629113601618
+      }
+     }
+    },
+    "32": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.46625361797218345,
+       "main_residual_rms_nm": 1300.2806029658825
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.38731022191310294,
+       "main_residual_rms_nm": 1426.1374614250594
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.5106410666465216,
+       "augmented_residual_rms_nm": 1296.9564705681455
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.6323708064475073,
+       "augmented_residual_rms_nm": 1414.4496422443242
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.564404033865246,
+       "augmented_residual_rms_nm": 1296.605992629605
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.748397810759335,
+       "augmented_residual_rms_nm": 1413.6152072840484
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.6440729841731819,
+       "augmented_residual_rms_nm": 1296.0864606812047
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.6901593083798498,
+       "augmented_residual_rms_nm": 1414.0341044552601
+      }
+     }
+    },
+    "frozen": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.5228157702122533,
+       "main_residual_rms_nm": 1229.4550441840843
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.42958567545890236,
+       "main_residual_rms_nm": 1376.0565509269356
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.083795756773294,
+       "augmented_residual_rms_nm": 1222.7745032173943
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.2929218813501215,
+       "augmented_residual_rms_nm": 1353.210668717166
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 1.1518602074497024,
+       "augmented_residual_rms_nm": 1222.353733952752
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.4290077641779964,
+       "augmented_residual_rms_nm": 1352.2582167222401
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.8772857151329431,
+       "augmented_residual_rms_nm": 1224.050247455611
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.9837224398285334,
+       "augmented_residual_rms_nm": 1362.339612384744
+      }
+     }
+    }
+   },
+   {
+    "8": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.39521165460853375,
+       "main_residual_rms_nm": 1384.11226993246
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.31265818886498914,
+       "main_residual_rms_nm": 1510.5233812061306
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.09490951206465173,
+       "augmented_residual_rms_nm": 1383.4552869096997
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.28758230567663856,
+       "augmented_residual_rms_nm": 1508.3498184017676
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.1288047990235198,
+       "augmented_residual_rms_nm": 1383.2205811916938
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.37878441158500276,
+       "augmented_residual_rms_nm": 1507.659853433546
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.6004945467577313,
+       "augmented_residual_rms_nm": 1379.9502530020588
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.0796377784182303,
+       "augmented_residual_rms_nm": 1494.7341527841834
+      }
+     }
+    },
+    "32": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.4938129653665091,
+       "main_residual_rms_nm": 1266.2665085858066
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.37322503613974706,
+       "main_residual_rms_nm": 1442.4371225128561
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.4540942386066214,
+       "augmented_residual_rms_nm": 1263.3882156969407
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.2896200039339716,
+       "augmented_residual_rms_nm": 1433.1059619231773
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.5100979807936971,
+       "augmented_residual_rms_nm": 1263.0327795710164
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.4405390945953762,
+       "augmented_residual_rms_nm": 1432.0099992641228
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.0044264161277352,
+       "augmented_residual_rms_nm": 1259.8911014590772
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.6733302256732405,
+       "augmented_residual_rms_nm": 1423.025958772715
+      }
+     }
+    },
+    "frozen": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.5456388652370974,
+       "main_residual_rms_nm": 1199.693206648437
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.4020862758015199,
+       "main_residual_rms_nm": 1408.835646429492
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.055974249934836,
+       "augmented_residual_rms_nm": 1193.3421701534496
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.7533672415873545,
+       "augmented_residual_rms_nm": 1389.305061307442
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 1.1339406894022197,
+       "augmented_residual_rms_nm": 1192.871909441612
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.9650629840908818,
+       "augmented_residual_rms_nm": 1387.7920515801075
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.3927063213146167,
+       "augmented_residual_rms_nm": 1191.3098137317575
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.9452622671723367,
+       "augmented_residual_rms_nm": 1387.933639119113
+      }
+     }
+    }
+   },
+   {
+    "8": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.3972980010689335,
+       "main_residual_rms_nm": 1381.7228120923185
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.3161024815604924,
+       "main_residual_rms_nm": 1506.7339865760346
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.11070593348599146,
+       "augmented_residual_rms_nm": 1380.9577757298655
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.34014290986235746,
+       "augmented_residual_rms_nm": 1504.1692793879874
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.13810366404931265,
+       "augmented_residual_rms_nm": 1380.768377535942
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.4050609051367959,
+       "augmented_residual_rms_nm": 1503.679294934779
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.48945726375884335,
+       "augmented_residual_rms_nm": 1378.337192886397
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.5406943813024354,
+       "augmented_residual_rms_nm": 1495.0818484663055
+      }
+     }
+    },
+    "32": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.49754671731740185,
+       "main_residual_rms_nm": 1261.5877282217039
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.3733869638672337,
+       "main_residual_rms_nm": 1442.2507831833632
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.5167616952760593,
+       "augmented_residual_rms_nm": 1258.323805017944
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.4858761376160718,
+       "augmented_residual_rms_nm": 1431.4956515616443
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.5544574612747165,
+       "augmented_residual_rms_nm": 1258.0853830752756
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.55125103427128,
+       "augmented_residual_rms_nm": 1431.0205957648081
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.8568392774540453,
+       "augmented_residual_rms_nm": 1256.1712109611906
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.096475605806872,
+       "augmented_residual_rms_nm": 1427.0524861813406
+      }
+     }
+    },
+    "frozen": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.5511215767428519,
+       "main_residual_rms_nm": 1192.432974060981
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.40117051961239036,
+       "main_residual_rms_nm": 1409.9141100059026
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.1758052420717386,
+       "augmented_residual_rms_nm": 1185.4019003054525
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.1095018093130227,
+       "augmented_residual_rms_nm": 1387.8203498331436
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 1.2244322199777393,
+       "augmented_residual_rms_nm": 1185.1102227221977
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.175902741963029,
+       "augmented_residual_rms_nm": 1387.3447182635005
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.1908386177069583,
+       "augmented_residual_rms_nm": 1185.3117337735162
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.4453736218352984,
+       "augmented_residual_rms_nm": 1392.5685790551872
+      }
+     }
+    }
+   },
+   {
+    "8": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.42082643388811775,
+       "main_residual_rms_nm": 1354.4843078217593
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.32656623780907895,
+       "main_residual_rms_nm": 1495.1629042252666
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.09367446404165676,
+       "augmented_residual_rms_nm": 1353.8497562258003
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.2756936858798909,
+       "augmented_residual_rms_nm": 1493.1004468676952
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.15617125963951414,
+       "augmented_residual_rms_nm": 1353.4262369571254
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.40037247804972637,
+       "augmented_residual_rms_nm": 1492.166791930024
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.7846862026899601,
+       "augmented_residual_rms_nm": 1349.159615978712
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.6493198319239117,
+       "augmented_residual_rms_nm": 1475.2241336459704
+      }
+     }
+    },
+    "32": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.5122667944501997,
+       "main_residual_rms_nm": 1242.9703637906798
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.37927460155502246,
+       "main_residual_rms_nm": 1435.459118957597
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.4601575203403871,
+       "augmented_residual_rms_nm": 1240.107255488548
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.2389727838976172,
+       "augmented_residual_rms_nm": 1426.5389292576426
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.5537823848417845,
+       "augmented_residual_rms_nm": 1239.523910241542
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.419972549341002,
+       "augmented_residual_rms_nm": 1425.2311177152644
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.2705284377876302,
+       "augmented_residual_rms_nm": 1235.0489765178058
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.35091696094626,
+       "augmented_residual_rms_nm": 1411.203671080599
+      }
+     }
+    },
+    "frozen": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.5592929002426832,
+       "main_residual_rms_nm": 1181.5296794843207
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.4021647026667383,
+       "main_residual_rms_nm": 1408.7432466548116
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.0759888384372125,
+       "augmented_residual_rms_nm": 1175.1559241533166
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.6442440437846844,
+       "augmented_residual_rms_nm": 1389.9931620626555
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 1.194400120696765,
+       "augmented_residual_rms_nm": 1174.4523872464258
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.8730380340356487,
+       "augmented_residual_rms_nm": 1388.3589025204533
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.7154573262082409,
+       "augmented_residual_rms_nm": 1171.3515214463832
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.694361673979592,
+       "augmented_residual_rms_nm": 1382.4763296435096
+      }
+     }
+    }
+   },
+   {
+    "8": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.40013756323774713,
+       "main_residual_rms_nm": 1378.464054018271
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.31980222787101165,
+       "main_residual_rms_nm": 1502.6528976027455
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.09515677737115638,
+       "augmented_residual_rms_nm": 1377.808046936817
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.28765046577222814,
+       "augmented_residual_rms_nm": 1500.4901471628084
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.13982026619822743,
+       "augmented_residual_rms_nm": 1377.5000308705783
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.3978850488374654,
+       "augmented_residual_rms_nm": 1499.6605024550395
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.6158090853929944,
+       "augmented_residual_rms_nm": 1374.2131461008717
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.108748235259316,
+       "augmented_residual_rms_nm": 1486.7248966017823
+      }
+     }
+    },
+    "32": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.49074577140358966,
+       "main_residual_rms_nm": 1270.0971274796166
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.3737659399778115,
+       "main_residual_rms_nm": 1441.8145799538026
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.45637487407303284,
+       "augmented_residual_rms_nm": 1267.1956111630311
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.29431007074772,
+       "augmented_residual_rms_nm": 1432.4534150206287
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.5225879669246567,
+       "augmented_residual_rms_nm": 1266.7740929699276
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.4449386805055728,
+       "augmented_residual_rms_nm": 1431.3600087176142
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.0157147821772028,
+       "augmented_residual_rms_nm": 1263.6303825120187
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.6876223453729944,
+       "augmented_residual_rms_nm": 1422.3073516776085
+      }
+     }
+    },
+    "frozen": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.5379469001120296,
+       "main_residual_rms_nm": 1209.8055040111788
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.3982181078985939,
+       "main_residual_rms_nm": 1413.3854895054274
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.0535328211515913,
+       "augmented_residual_rms_nm": 1203.4157809643734
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.7738607218069276,
+       "augmented_residual_rms_nm": 1393.6449606315366
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 1.1383283377152245,
+       "augmented_residual_rms_nm": 1202.9000165432676
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.953313142725582,
+       "augmented_residual_rms_nm": 1392.3582260605456
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.3954582329463945,
+       "augmented_residual_rms_nm": 1201.3346832445109
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.9722451428870635,
+       "augmented_residual_rms_nm": 1392.2224078645204
+      }
+     }
+    }
+   },
+   {
+    "8": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.32885349406041564,
+       "main_residual_rms_nm": 1458.0696785893633
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.283682189100621,
+       "main_residual_rms_nm": 1542.0339858086622
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.10388202569184136,
+       "augmented_residual_rms_nm": 1457.3121456440429
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.31443356819252893,
+       "augmented_residual_rms_nm": 1539.6077408327333
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.14280692246981033,
+       "augmented_residual_rms_nm": 1457.0281944109142
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.4114565019911199,
+       "augmented_residual_rms_nm": 1538.8583162680836
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.42058680693860956,
+       "augmented_residual_rms_nm": 1455.0002234057247
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.4495732304649602,
+       "augmented_residual_rms_nm": 1530.8167309036337
+      }
+     }
+    },
+    "32": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.4290442534969988,
+       "main_residual_rms_nm": 1344.8406752920891
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.35481227395987425,
+       "main_residual_rms_nm": 1463.4709935614371
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.46387882927046087,
+       "augmented_residual_rms_nm": 1341.7178339423965
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.3686993094270996,
+       "augmented_residual_rms_nm": 1453.4212286258664
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.516502795899087,
+       "augmented_residual_rms_nm": 1341.3631092031098
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.4745325342394777,
+       "augmented_residual_rms_nm": 1452.6412452954607
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.7345358674989282,
+       "augmented_residual_rms_nm": 1339.8924032756772
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.004382566200802,
+       "augmented_residual_rms_nm": 1448.729974329365
+      }
+     }
+    },
+    "frozen": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.4850778066216013,
+       "main_residual_rms_nm": 1277.1456165886523
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.39217174649309217,
+       "main_residual_rms_nm": 1420.4681890865509
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.0189859798830574,
+       "augmented_residual_rms_nm": 1270.6219879327666
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.8771012472220976,
+       "augmented_residual_rms_nm": 1399.8849041163726
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 1.0835832247962975,
+       "augmented_residual_rms_nm": 1270.2073019622756
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.9871410404072027,
+       "augmented_residual_rms_nm": 1399.0916478165732
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.0273716030458577,
+       "augmented_residual_rms_nm": 1270.5681635556427
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.3070624164346216,
+       "augmented_residual_rms_nm": 1403.987032905819
+      }
+     }
+    }
+   },
+   {
+    "8": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.38449578901234266,
+       "main_residual_rms_nm": 1396.320538568832
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.31273248486685373,
+       "main_residual_rms_nm": 1510.4417414171892
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.1023057253170123,
+       "augmented_residual_rms_nm": 1395.6060978662704
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.3166851527761572,
+       "augmented_residual_rms_nm": 1508.0481725269724
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.12654927900333712,
+       "augmented_residual_rms_nm": 1395.436742083728
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.3807473468088542,
+       "augmented_residual_rms_nm": 1507.5635156845888
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.4904846878575029,
+       "augmented_residual_rms_nm": 1392.8919600202134
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.6686212090139458,
+       "augmented_residual_rms_nm": 1497.7869536018277
+      }
+     }
+    },
+    "32": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.4817098454441292,
+       "main_residual_rms_nm": 1281.315534194166
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.371670178533368,
+       "main_residual_rms_nm": 1444.2251606840941
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.4780386324893863,
+       "augmented_residual_rms_nm": 1278.2492736980587
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.3947637441667664,
+       "augmented_residual_rms_nm": 1434.1180298197323
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.5154630004626434,
+       "augmented_residual_rms_nm": 1278.008913838768
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.4775051207690777,
+       "augmented_residual_rms_nm": 1433.5162067951035
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.8321235523205821,
+       "augmented_residual_rms_nm": 1275.9733333805277
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.160136103423734,
+       "augmented_residual_rms_nm": 1428.5413860045312
+      }
+     }
+    },
+    "frozen": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.5344603120824891,
+       "main_residual_rms_nm": 1214.3614370686698
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.4005155411615117,
+       "main_residual_rms_nm": 1410.684956311079
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.0946873047303185,
+       "augmented_residual_rms_nm": 1207.696416348556
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.9724175765611585,
+       "augmented_residual_rms_nm": 1389.5610758973517
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 1.1452963594948513,
+       "augmented_residual_rms_nm": 1207.3873925301668
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.0685871023905293,
+       "augmented_residual_rms_nm": 1388.8722688809619
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.1587175953375786,
+       "augmented_residual_rms_nm": 1207.3054278870898
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.4032534012114084,
+       "augmented_residual_rms_nm": 1393.6307018477323
+      }
+     }
+    }
+   },
+   {
+    "8": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.3710456593669771,
+       "main_residual_rms_nm": 1411.494438233998
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.3131297099644635,
+       "main_residual_rms_nm": 1510.0051777250933
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.10567639880266466,
+       "augmented_residual_rms_nm": 1410.7484328481821
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.33243158280633855,
+       "augmented_residual_rms_nm": 1507.4932212967014
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.12154410337902737,
+       "augmented_residual_rms_nm": 1410.6363832963314
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.36947168891224424,
+       "augmented_residual_rms_nm": 1507.213075515308
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.4404457703890717,
+       "augmented_residual_rms_nm": 1408.3825741580122
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.502315861568312,
+       "augmented_residual_rms_nm": 1498.619730913582
+      }
+     }
+    },
+    "32": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.4709244457767069,
+       "main_residual_rms_nm": 1294.5787073219183
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.37997999791681375,
+       "main_residual_rms_nm": 1434.6432545848581
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.478834610964566,
+       "augmented_residual_rms_nm": 1291.4755426493152
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.4464859720533192,
+       "augmented_residual_rms_nm": 1424.229502330528
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.49853929237309136,
+       "augmented_residual_rms_nm": 1291.3476835462334
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.4742943359906455,
+       "augmented_residual_rms_nm": 1424.0285542114373
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.7597808019136763,
+       "augmented_residual_rms_nm": 1289.6513499557855
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.000634277780911,
+       "augmented_residual_rms_nm": 1420.2197674493862
+      }
+     }
+    },
+    "frozen": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.5261477324039934,
+       "main_residual_rms_nm": 1225.1551600492498
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.4146996153365424,
+       "main_residual_rms_nm": 1393.8963323121259
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.077839823077136,
+       "augmented_residual_rms_nm": 1218.534667035618
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.070549109144229,
+       "augmented_residual_rms_nm": 1372.329349641322
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 1.1005631824457498,
+       "augmented_residual_rms_nm": 1218.3947045065274
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.0850288195329565,
+       "augmented_residual_rms_nm": 1372.226843780031
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.0690133737012955,
+       "augmented_residual_rms_nm": 1218.589028437696
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.2585405620361123,
+       "augmented_residual_rms_nm": 1378.0655787998069
+      }
+     }
+    }
+   },
+   {
+    "8": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.41736252281353864,
+       "main_residual_rms_nm": 1358.528707626851
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.3215932166845725,
+       "main_residual_rms_nm": 1500.6733201110028
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.09514573809509759,
+       "augmented_residual_rms_nm": 1357.882262741016
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.27416482383198737,
+       "augmented_residual_rms_nm": 1498.6147489909201
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.1516631833981256,
+       "augmented_residual_rms_nm": 1357.4981227814528
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.3683280572474319,
+       "augmented_residual_rms_nm": 1497.9070700996137
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.7614941028750701,
+       "augmented_residual_rms_nm": 1353.346264776351
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.5499948587229384,
+       "augmented_residual_rms_nm": 1481.4162173158556
+      }
+     }
+    },
+    "32": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.5092875358594567,
+       "main_residual_rms_nm": 1246.7608503403574
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.3743509905197889,
+       "main_residual_rms_nm": 1441.1409248761915
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.46224741465278046,
+       "augmented_residual_rms_nm": 1243.8759527388331
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.2267316117723535,
+       "augmented_residual_rms_nm": 1432.2741825344674
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.5480801733120424,
+       "augmented_residual_rms_nm": 1243.3395314921074
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.385070319014642,
+       "augmented_residual_rms_nm": 1431.1257169327494
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.250540748621884,
+       "augmented_residual_rms_nm": 1238.9406986423253
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.2541261767946565,
+       "augmented_residual_rms_nm": 1417.4987253760632
+      }
+     }
+    },
+    "frozen": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.5569342606884612,
+       "main_residual_rms_nm": 1184.6872005227276
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.3974392756925613,
+       "main_residual_rms_nm": 1414.2998026644539
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.0835411737608789,
+       "augmented_residual_rms_nm": 1178.2514326926707
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.60969273941233,
+       "augmented_residual_rms_nm": 1395.7233648390202
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 1.1911964674278888,
+       "augmented_residual_rms_nm": 1177.6100857565784
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.829013905809249,
+       "augmented_residual_rms_nm": 1394.1509074829428
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.7141168217638056,
+       "augmented_residual_rms_nm": 1174.4898517265522
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.607886960650316,
+       "augmented_residual_rms_nm": 1388.5522647057614
+      }
+     }
+    }
+   },
+   {
+    "8": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.3458869425843219,
+       "main_residual_rms_nm": 1439.4481344155888
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.30805105997357246,
+       "main_residual_rms_nm": 1515.5773101180255
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.1070245184341863,
+       "augmented_residual_rms_nm": 1438.6776469908027
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.35574470963449156,
+       "augmented_residual_rms_nm": 1512.8791152580948
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.13131848361650428,
+       "augmented_residual_rms_nm": 1438.5026931975758
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.40668848901646215,
+       "augmented_residual_rms_nm": 1512.4923311277053
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.4375310927687486,
+       "augmented_residual_rms_nm": 1436.2956658017472
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.5452640037258325,
+       "augmented_residual_rms_nm": 1503.8218849117789
+      }
+     }
+    },
+    "32": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.455763561360085,
+       "main_residual_rms_nm": 1312.9960509925388
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.39809994620641526,
+       "main_residual_rms_nm": 1413.524243949525
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.4568904966694971,
+       "augmented_residual_rms_nm": 1309.993139972639
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.5079496781318353,
+       "augmented_residual_rms_nm": 1402.8261431136095
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.4932801923703806,
+       "augmented_residual_rms_nm": 1309.753672823992
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.5602044971312714,
+       "augmented_residual_rms_nm": 1402.4539600215392
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.7431603035254318,
+       "augmented_residual_rms_nm": 1308.1081200478882
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.2290999304661403,
+       "augmented_residual_rms_nm": 1397.6810220869047
+      }
+     }
+    },
+    "frozen": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.5173315222914217,
+       "main_residual_rms_nm": 1236.4998847424924
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.4497977120584463,
+       "main_residual_rms_nm": 1351.4571073868165
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.9933964413974589,
+       "augmented_residual_rms_nm": 1230.3428827919536
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.1497313609600304,
+       "augmented_residual_rms_nm": 1330.003186373803
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 1.0479828490272418,
+       "augmented_residual_rms_nm": 1230.0036667433294
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.2115341716993244,
+       "augmented_residual_rms_nm": 1329.5787629120007
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.013638073951327,
+       "augmented_residual_rms_nm": 1230.217106224128
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.633979681881535,
+       "augmented_residual_rms_nm": 1333.539782577413
+      }
+     }
+    }
+   },
+   {
+    "8": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.3619339397383681,
+       "main_residual_rms_nm": 1421.6818993858922
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.3006452990781032,
+       "main_residual_rms_nm": 1523.6661518173737
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.11455320557851872,
+       "augmented_residual_rms_nm": 1420.8673749586521
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.3560551449768217,
+       "augmented_residual_rms_nm": 1520.951187106553
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.2571075174737102,
+       "augmented_residual_rms_nm": 1419.8530976136956
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.5689794255015777,
+       "augmented_residual_rms_nm": 1519.3252949049147
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.4332100273976531,
+       "augmented_residual_rms_nm": 1418.5991227648367
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.3448590234299436,
+       "augmented_residual_rms_nm": 1513.385890199542
+      }
+     }
+    },
+    "32": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.46627081431905637,
+       "main_residual_rms_nm": 1300.2596564478947
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.37103822038004775,
+       "main_residual_rms_nm": 1444.9512606236663
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.5077361752616902,
+       "augmented_residual_rms_nm": 1296.9545114307157
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.4961488822530633,
+       "augmented_residual_rms_nm": 1434.1012133985241
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.7435704948454885,
+       "augmented_residual_rms_nm": 1295.4164629288423
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.8554813143312048,
+       "augmented_residual_rms_nm": 1431.4830929465568
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.7380995306979048,
+       "augmented_residual_rms_nm": 1295.4521637867238
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.819498383070025,
+       "augmented_residual_rms_nm": 1431.7454827268555
+      }
+     }
+    },
+    "frozen": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.5213797964383483,
+       "main_residual_rms_nm": 1231.30353256244
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.4074296238672669,
+       "main_residual_rms_nm": 1402.526380517191
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.104824807623804,
+       "augmented_residual_rms_nm": 1224.4827674186695
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.0367697560125557,
+       "augmented_residual_rms_nm": 1381.066453867255
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 1.4352261242849702,
+       "augmented_residual_rms_nm": 1222.4356038765493
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.5374604966042846,
+       "augmented_residual_rms_nm": 1377.496120261504
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.010450670711949,
+       "augmented_residual_rms_nm": 1225.0668805874782
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.054105063468881,
+       "augmented_residual_rms_nm": 1388.046956363159
+      }
+     }
+    }
+   },
+   {
+    "8": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.37108705897768934,
+       "main_residual_rms_nm": 1411.4479831273889
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.30840856556883206,
+       "main_residual_rms_nm": 1515.1857368812416
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.10907529300834973,
+       "augmented_residual_rms_nm": 1410.6780025938435
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.34004275005551554,
+       "augmented_residual_rms_nm": 1512.6074035317758
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.1207783780700148,
+       "augmented_residual_rms_nm": 1410.595363613941
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.36351104452317656,
+       "augmented_residual_rms_nm": 1512.4292958594249
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.43430635738706325,
+       "augmented_residual_rms_nm": 1408.379643843174
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.3968169331828524,
+       "augmented_residual_rms_nm": 1504.5663376093048
+      }
+     }
+    },
+    "32": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.4707270671621852,
+       "main_residual_rms_nm": 1294.8201646360656
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.3695908578439031,
+       "main_residual_rms_nm": 1446.6128612253735
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.5028193740920957,
+       "augmented_residual_rms_nm": 1291.5607589180802
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.4954024644490285,
+       "augmented_residual_rms_nm": 1435.7557768711592
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.5187872266709745,
+       "augmented_residual_rms_nm": 1291.4571163868404
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.5061934307573492,
+       "augmented_residual_rms_nm": 1435.6771327421666
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.7664439417329031,
+       "augmented_residual_rms_nm": 1289.8485848656542
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.894640029533473,
+       "augmented_residual_rms_nm": 1432.8432751448129
+      }
+     }
+    },
+    "frozen": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.5255401907629034,
+       "main_residual_rms_nm": 1225.9403144072926
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.40066829614595545,
+       "main_residual_rms_nm": 1410.5052161323658
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.1303200904683508,
+       "augmented_residual_rms_nm": 1218.992099506291
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.1397432596608006,
+       "augmented_residual_rms_nm": 1388.1855022859968
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 1.1540903293618334,
+       "augmented_residual_rms_nm": 1218.8455557163436
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.147773909911587,
+       "augmented_residual_rms_nm": 1388.1279541041795
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.0724292972024316,
+       "augmented_residual_rms_nm": 1219.3489232200798
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.182927911441262,
+       "augmented_residual_rms_nm": 1395.0251141023534
+      }
+     }
+    }
+   }
+  ],
+  "summary": {
+   "8": {
+    "65m_common": {
+     "whole": {
+      "gain_over_main_percent": {
+       "median": 0.104779212247253,
+       "mean": 0.10519466382140025,
+       "min": 0.09199119295367425,
+       "max": 0.12074453140090595
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1402.0846955317552,
+       "mean": 1399.096050908479,
+       "min": 1353.8497562258003,
+       "max": 1457.3121456440429
+      }
+     },
+     "physical_entry": {
+      "gain_over_main_percent": {
+       "median": 0.3282068056595901,
+       "mean": 0.3250478901664316,
+       "min": 0.2638246791655236,
+       "max": 0.39740269785566745
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1508.19899546437,
+       "mean": 1509.8308122033332,
+       "min": 1493.1004468676952,
+       "max": 1539.6077408327333
+      }
+     }
+    },
+    "65m_steered": {
+     "whole": {
+      "gain_over_main_percent": {
+       "median": 0.13744958296921786,
+       "mean": 0.1446966728173886,
+       "min": 0.11833628955660747,
+       "max": 0.2571075174737102
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1401.9459859885876,
+       "mean": 1398.8200885544725,
+       "min": 1353.4262369571254,
+       "max": 1457.0281944109142
+      }
+     },
+     "physical_entry": {
+      "gain_over_main_percent": {
+       "median": 0.3893161978231598,
+       "mean": 0.4060964250201696,
+       "min": 0.34024253675663496,
+       "max": 0.5689794255015777
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1507.6116845590673,
+       "mean": 1509.2172175159678,
+       "min": 1492.166791930024,
+       "max": 1538.8583162680836
+      }
+     }
+    },
+    "20.2m_common": {
+     "whole": {
+      "gain_over_main_percent": {
+       "median": 0.4781891474962707,
+       "mean": 0.5207984904980549,
+       "min": 0.3420102950493098,
+       "max": 0.7846862026899601
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1399.4436516959695,
+       "mean": 1396.2007471324057,
+       "min": 1349.159615978712,
+       "max": 1455.0002234057247
+      }
+     },
+     "physical_entry": {
+      "gain_over_main_percent": {
+       "median": 1.5429791925141338,
+       "mean": 1.733569211981541,
+       "min": 1.1063319506657288,
+       "max": 2.6493198319239117
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1498.203342257705,
+       "mean": 1499.1395530549225,
+       "min": 1475.2241336459704,
+       "max": 1530.8167309036337
+      }
+     }
+    },
+    "main_only": {
+     "whole": {
+      "main_skill": {
+       "median": 0.37875254235461886,
+       "mean": 0.38108012049830575,
+       "min": 0.32885349406041564,
+       "max": 0.42082643388811775
+      },
+      "main_residual_rms_nm": {
+       "median": 1402.804932822314,
+       "mean": 1399.8332290302153,
+       "min": 1354.4843078217593,
+       "max": 1458.0696785893633
+      }
+     },
+     "physical_entry": {
+      "main_skill": {
+       "median": 0.31269533686592144,
+       "mean": 0.3110051532709214,
+       "min": 0.283682189100621,
+       "max": 0.32656623780907895
+      },
+      "main_residual_rms_nm": {
+       "median": 1510.48256131166,
+       "mean": 1512.2915252331559,
+       "min": 1495.1629042252666,
+       "max": 1542.0339858086622
+      }
+     }
+    }
+   },
+   "32": {
+    "65m_common": {
+     "whole": {
+      "gain_over_main_percent": {
+       "median": 0.4745449917612129,
+       "mean": 0.48324252140921964,
+       "min": 0.4437041795996421,
+       "max": 0.5612710910048141
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1284.862408173687,
+       "mean": 1278.3430430173617,
+       "min": 1226.472575731016,
+       "max": 1341.7178339423965
+      }
+     },
+     "physical_entry": {
+      "gain_over_main_percent": {
+       "median": 1.4283311276873785,
+       "mean": 1.4157500947756123,
+       "min": 1.1805050569363147,
+       "max": 1.6323708064475073
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1432.5810115677964,
+       "mean": 1429.4772365407803,
+       "min": 1402.8261431136095,
+       "max": 1453.4212286258664
+      }
+     }
+    },
+    "65m_steered": {
+     "whole": {
+      "gain_over_main_percent": {
+       "median": 0.5206875967978156,
+       "mean": 0.5424694914108283,
+       "min": 0.4932801923703806,
+       "max": 0.7435704948454885
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1284.6782986925007,
+       "mean": 1277.9634650802373,
+       "min": 1226.1102166894884,
+       "max": 1341.3631092031098
+      }
+     },
+     "physical_entry": {
+      "gain_over_main_percent": {
+       "median": 1.4760188275042778,
+       "mean": 1.5241816645604005,
+       "min": 1.338203195569171,
+       "max": 1.8554813143312048
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1431.4215508320854,
+       "mean": 1428.6904833748144,
+       "min": 1402.4539600215392,
+       "max": 1452.6412452954607
+      }
+     }
+    },
+    "20.2m_common": {
+     "whole": {
+      "gain_over_main_percent": {
+       "median": 0.8129203160370235,
+       "mean": 0.8842043764944985,
+       "min": 0.6016896235487733,
+       "max": 1.2705284377876302
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1282.8123416681565,
+       "mean": 1275.7897413256787,
+       "min": 1224.3608014615781,
+       "max": 1339.8924032756772
+      }
+     },
+     "physical_entry": {
+      "gain_over_main_percent": {
+       "median": 2.120760595463084,
+       "mean": 2.312389685655452,
+       "min": 1.6454859000596882,
+       "max": 3.35091696094626
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1422.6666552251618,
+       "mean": 1422.9549850637834,
+       "min": 1397.6810220869047,
+       "max": 1448.729974329365
+      }
+     }
+    },
+    "main_only": {
+     "whole": {
+      "main_skill": {
+       "median": 0.47631714561041805,
+       "mean": 0.4813046300194272,
+       "min": 0.4290442534969988,
+       "max": 0.5224477501853586
+      },
+      "main_residual_rms_nm": {
+       "median": 1287.9471207580423,
+       "mean": 1281.4427634471967,
+       "min": 1229.9290507051003,
+       "max": 1344.8406752920891
+      }
+     },
+     "physical_entry": {
+      "main_skill": {
+       "median": 0.37330600000349035,
+       "mean": 0.3755658154603906,
+       "min": 0.35481227395987425,
+       "max": 0.39809994620641526
+      },
+      "main_residual_rms_nm": {
+       "median": 1442.3439528481097,
+       "mean": 1439.7028774069413,
+       "min": 1413.524243949525,
+       "max": 1463.4709935614371
+      }
+     }
+    }
+   },
+   "frozen": {
+    "65m_common": {
+     "whole": {
+      "gain_over_main_percent": {
+       "median": 1.0806904984190076,
+       "mean": 1.0896587692587067,
+       "min": 0.9933964413974589,
+       "max": 1.2733747556668549
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1213.115541692087,
+       "mean": 1206.4009607067417,
+       "min": 1148.0539001601082,
+       "max": 1270.6219879327666
+      }
+     },
+     "physical_entry": {
+      "gain_over_main_percent": {
+       "median": 3.0064460687087786,
+       "mean": 2.9714517903038713,
+       "min": 2.544738572581283,
+       "max": 3.3139675770922867
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1388.0029260595702,
+       "mean": 1380.5600621916478,
+       "min": 1330.003186373803,
+       "max": 1399.8849041163726
+      }
+     }
+    },
+    "65m_steered": {
+     "whole": {
+      "gain_over_main_percent": {
+       "median": 1.141812348605038,
+       "mean": 1.1684769576983909,
+       "min": 1.0479828490272418,
+       "max": 1.4352261242849702
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1212.8910485183471,
+       "mean": 1205.9207021914299,
+       "min": 1147.6061139750907,
+       "max": 1270.2073019622756
+      }
+     },
+     "physical_entry": {
+      "gain_over_main_percent": {
+       "median": 3.0768079609617427,
+       "mean": 3.1079096505724157,
+       "min": 2.762429913746858,
+       "max": 3.5374604966042846
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1387.568384921804,
+       "mean": 1379.586874859136,
+       "min": 1329.5787629120007,
+       "max": 1399.0916478165732
+      }
+     }
+    },
+    "20.2m_common": {
+     "whole": {
+      "gain_over_main_percent": {
+       "median": 1.1272607785983333,
+       "mean": 1.221014559451323,
+       "min": 0.830484297108064,
+       "max": 1.7154573262082409
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1212.947228162393,
+       "mean": 1205.62403886708,
+       "min": 1148.1347863838682,
+       "max": 1270.5681635556427
+      }
+     },
+     "physical_entry": {
+      "gain_over_main_percent": {
+       "median": 2.424313511523353,
+       "mean": 2.6216544251704743,
+       "min": 1.97010347586629,
+       "max": 3.694361673979592
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1387.9902977411361,
+       "mean": 1383.0139902538253,
+       "min": 1333.539782577413,
+       "max": 1403.987032905819
+      }
+     }
+    },
+    "main_only": {
+     "whole": {
+      "main_skill": {
+       "median": 0.5303040222432412,
+       "mean": 0.5352098346753151,
+       "min": 0.4850778066216013,
+       "max": 0.5785451645189943
+      },
+      "main_residual_rms_nm": {
+       "median": 1219.7582985589597,
+       "mean": 1213.0228919591063,
+       "min": 1155.4339716805741,
+       "max": 1277.1456165886523
+      }
+     },
+     "physical_entry": {
+      "main_skill": {
+       "median": 0.4021254892341291,
+       "mean": 0.4081871377063736,
+       "min": 0.39217174649309217,
+       "max": 0.4497977120584463
+      },
+      "main_residual_rms_nm": {
+       "median": 1408.7894465421518,
+       "mean": 1401.5288938661033,
+       "min": 1351.4571073868165,
+       "max": 1420.4681890865509
+      }
+     }
+    }
+   }
+  }
+ },
+ "limitations": [
+  "Matched estimator: the predictor knows the true spectrum, winds and lifetimes of every layer.",
+  "The spectrum is truncated at 8 cycles/m (cosine taper from 6); the lenslet rows are exact mean gradients, so no aliasing or spot-shape effects of a real Shack-Hartmann are modelled.",
+  "Main slope noise follows the pilot photon rule only (no read noise, no spot elongation); it grows with the lenslet count.",
+  "Wind directions are synthetic (aligned) or morning soundings from a coastal station 130 km away; few draws.",
+  "History stops at 4.2 s and is shared by main WFS and helpers; all layers share one tau_L0 closure.",
+  "The helpers are unchanged: eight 0.5 m apertures with the pilot noise."
+ ]
+}
