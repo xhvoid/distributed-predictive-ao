@@ -1,0 +1,1291 @@
+{
+ "versions": {
+  "python": "3.13.18",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "executable": "/home/user/venv/bin/python",
+  "optics_donor": "/home/user/donor/Shack-Hartmann-AO-Simulation",
+  "donor_commit": "556c3273cc5206e9759ad4b43a2f068912163da2",
+  "platform": "Linux-6.18.44-fc-v445-x86_64-with-glibc2.39",
+  "cpu_count": 4
+ },
+ "source_sha256": {
+  "reviews/evidence/coherence-scaling/vk_main_sampling.py": "d6972a67449b9aefb05b759ffaafbb9f6f0ce4c53e3d877f5230809e6c584e61",
+  "reviews/evidence/coherence-scaling/vk_layers.py": "2c933f228f9c34689b27b68f21a7d11ac9ad1d50e803f1466189e1960a61064b",
+  "reviews/evidence/coherence-scaling/vk_fourier_lmmse.py": "7e6a1916b960a6c90960a037e2f0f400667d0e082e67202f1e6953faab9c8d60",
+  "reviews/evidence/adjudication-v5/coherence_check.py": "b324a5812cd305f3083217d01a3fe5bef4f918ec179852b03d3cc3c79aa63815",
+  "experiments/fixed_sector_pilot.json": "1397f7e9d89e4a4c1504c4c1d56c5fe6864ded5b3a1fb7114223795b9ee174d5",
+  "experiments/fixed_sector_pilot.py": "75fba00138ccbc928dc3a7b362d1c9b83ce30d07dbe3b55210b0e811d2318eba",
+  "reviews/evidence/coherence-scaling/igra_winds.json": "341391612d5b28eed73095bd5e47364ba269852da77a3fac13c1295e1621f163"
+ },
+ "random_draws": "none; wind directions are the stored sounding draws of igra_winds.json",
+ "native_threads_per_process": 1,
+ "workers": 2,
+ "runtime_s": 7494.554304122925,
+ "peak_rss_mb": {
+  "parent": 852.87890625,
+  "largest_worker": 4932.3984375
+ },
+ "main_wfs": {
+  "lenslets_across": 32,
+  "pupil_samples": 257,
+  "lenslet_pitch_m": 1.21875,
+  "min_lenslet_fill_fraction": 0.35,
+  "valid_lenslets": 814,
+  "interior_lenslets": 732,
+  "edge_lenslets": 82,
+  "rows_per_age": 1628,
+  "main_rows": 16280,
+  "geometry_hash": "c46ec4ac1dc5dfc8fecf0205b0c55ac02e3b83b6924644393f18213573314cd8",
+  "slope_noise_rms_nm_per_m_range": [
+   17.484149615165553,
+   27.128095798593577
+  ],
+  "noise_rule": "fixed_sector_pilot.instrument(profile copy, True): fixed photon flux density, electrons per lenslet proportional to its illuminated area",
+  "profile_override": {
+   "main_lenslets_across": 32,
+   "main_pupil_samples": 257
+  }
+ },
+ "helper_noise_rms_nm_per_m": 48.4813681109536,
+ "quadrature": {
+  "main_chord_nodes_per_panel": 6,
+  "main_boundary_points": 20904,
+  "main_main_assembly": "lattice for interior lenslets, direct for edge lenslets",
+  "helper_boundary_points": 16,
+  "target_panels": 10,
+  "target_points": 3360,
+  "radial_table": {
+   "fmax_cycles_per_m": 8.0,
+   "df_cycles_per_m": 0.0005,
+   "rmax_m": 340.00000000000455
+  }
+ },
+ "ages_s": [
+  0,
+  0.05,
+  0.5,
+  1,
+  2,
+  2.999,
+  3.6,
+  3.8,
+  4,
+  4.2
+ ],
+ "main_history": "full: the main WFS and the helpers share all ten ages",
+ "lead_s": 0.5,
+ "profile": "donor eso_elt_drm_ten_layer; published fractions, heights and speeds; r0 = 0.13 m, L0 = 25 m",
+ "layers": [
+  {
+   "altitude_m": 0.0,
+   "cn2_fraction": 0.33466533466533466,
+   "wind_speed_mps": 12.1
+  },
+  {
+   "altitude_m": 600.0,
+   "cn2_fraction": 0.22277722277722276,
+   "wind_speed_mps": 8.6
+  },
+  {
+   "altitude_m": 1200.0,
+   "cn2_fraction": 0.11188811188811187,
+   "wind_speed_mps": 18.6
+  },
+  {
+   "altitude_m": 2500.0,
+   "cn2_fraction": 0.08991008991008989,
+   "wind_speed_mps": 12.4
+  },
+  {
+   "altitude_m": 5000.0,
+   "cn2_fraction": 0.0799200799200799,
+   "wind_speed_mps": 8.0
+  },
+  {
+   "altitude_m": 9000.0,
+   "cn2_fraction": 0.05194805194805194,
+   "wind_speed_mps": 33.7
+  },
+  {
+   "altitude_m": 11500.0,
+   "cn2_fraction": 0.044955044955044945,
+   "wind_speed_mps": 23.2
+  },
+  {
+   "altitude_m": 12800.0,
+   "cn2_fraction": 0.03396603396603397,
+   "wind_speed_mps": 22.2
+  },
+  {
+   "altitude_m": 14500.0,
+   "cn2_fraction": 0.01898101898101898,
+   "wind_speed_mps": 8.0
+  },
+  {
+   "altitude_m": 18500.0,
+   "cn2_fraction": 0.010989010989010986,
+   "wind_speed_mps": 10.0
+  }
+ ],
+ "lifetime": "all layers share tau_L0; local closure, capped, velocity outer scale 25 m",
+ "tau_L0_s": [
+  8.0,
+  32.0,
+  null
+ ],
+ "helper_sets": {
+  "65m_common": "eight 0.5 m helpers at 65 m, on axis",
+  "65m_steered": "same, pointed 4 mrad radially inward",
+  "20.2m_common": "eight 0.5 m helpers at 20.2 m, on axis"
+ },
+ "entry_region": "crescent entering in 500 ms under the 12.1 m/s ground wind",
+ "metric": "gain_over_main_percent = (main MSE - augmented MSE) / main MSE; rms values are piston-removed OPD in nm; main_skill = 1 - main MSE / reference variance",
+ "wind_directions_sim_deg_ccw_from_x": {
+  "aligned": [
+   90.0,
+   90.0,
+   90.0,
+   90.0,
+   90.0,
+   90.0,
+   90.0,
+   90.0,
+   90.0,
+   90.0
+  ],
+  "sounding_ground_north|0": [
+   90.0,
+   1.0,
+   172.9,
+   207.4,
+   224.9,
+   226.9,
+   217.2,
+   185.2,
+   178.3,
+   211.2
+  ],
+  "sounding_ground_north|1": [
+   90.0,
+   93.5,
+   93.9,
+   147.2,
+   165.0,
+   154.8,
+   161.3,
+   155.0,
+   169.2,
+   175.0
+  ],
+  "sounding_ground_north|2": [
+   90.0,
+   162.5,
+   136.4,
+   162.4,
+   156.5,
+   148.2,
+   165.8,
+   147.5,
+   169.5,
+   162.7
+  ],
+  "sounding_ground_north|3": [
+   90.0,
+   120.0,
+   163.8,
+   183.0,
+   199.6,
+   195.0,
+   197.7,
+   140.0,
+   207.9,
+   179.1
+  ]
+ },
+ "sounding_dates": [
+  "2001-08-28T12",
+  "2003-10-06T12",
+  "2004-06-20T12",
+  "2004-07-13T12"
+ ],
+ "selfcheck_vs_vk_layers": null,
+ "reproduction_of_stored_8x8": null,
+ "timing": {
+  "aligned": {
+   "build_s": 2310.3392782211304,
+   "score_s": 156.51190996170044,
+   "worker_peak_rss_mb": 4931.8671875
+  },
+  "sounding_ground_north|0": {
+   "build_s": 2314.003315925598,
+   "score_s": 153.41950464248657,
+   "worker_peak_rss_mb": 4931.77734375
+  },
+  "sounding_ground_north|1": {
+   "build_s": 2296.6337163448334,
+   "score_s": 162.1410412788391,
+   "worker_peak_rss_mb": 4931.76171875
+  },
+  "sounding_ground_north|2": {
+   "build_s": 2319.2760725021362,
+   "score_s": 168.0894000530243,
+   "worker_peak_rss_mb": 4932.3984375
+  },
+  "sounding_ground_north|3": {
+   "build_s": 2399.8367664813995,
+   "score_s": 158.31558680534363,
+   "worker_peak_rss_mb": 4931.94140625
+  }
+ },
+ "aligned": {
+  "8": {
+   "main_only": {
+    "whole": {
+     "reference_rms_nm": 1779.7934816768397,
+     "main_skill": 0.5247435245505109,
+     "main_residual_rms_nm": 1226.9691218760183
+    },
+    "physical_entry": {
+     "reference_rms_nm": 1821.9693658959063,
+     "main_skill": 0.3922346765461797,
+     "main_residual_rms_nm": 1420.3946547848373
+    }
+   },
+   "65m_common": {
+    "whole": {
+     "gain_over_main_percent": 0.12380054373325322,
+     "augmented_residual_rms_nm": 1226.209389442816
+    },
+    "physical_entry": {
+     "gain_over_main_percent": 0.3111990325865411,
+     "augmented_residual_rms_nm": 1418.1828054182029
+    }
+   },
+   "65m_steered": {
+    "whole": {
+     "gain_over_main_percent": 0.18632960084568584,
+     "augmented_residual_rms_nm": 1225.8254855607358
+    },
+    "physical_entry": {
+     "gain_over_main_percent": 0.268962717896972,
+     "augmented_residual_rms_nm": 1418.483202611831
+    }
+   },
+   "20.2m_common": {
+    "whole": {
+     "gain_over_main_percent": 1.1246050812820532,
+     "augmented_residual_rms_nm": 1220.0503360766998
+    },
+    "physical_entry": {
+     "gain_over_main_percent": 3.655742751691048,
+     "augmented_residual_rms_nm": 1394.1899434874178
+    }
+   }
+  },
+  "32": {
+   "main_only": {
+    "whole": {
+     "reference_rms_nm": 1779.7934816768397,
+     "main_skill": 0.6641239867455826,
+     "main_residual_rms_nm": 1031.4759507223712
+    },
+    "physical_entry": {
+     "reference_rms_nm": 1821.9693658959063,
+     "main_skill": 0.46677407454004627,
+     "main_residual_rms_nm": 1330.4443052096733
+    }
+   },
+   "65m_common": {
+    "whole": {
+     "gain_over_main_percent": 0.6736074993109628,
+     "augmented_residual_rms_nm": 1027.996030891155
+    },
+    "physical_entry": {
+     "gain_over_main_percent": 1.4574787731756582,
+     "augmented_residual_rms_nm": 1320.71324636691
+    }
+   },
+   "65m_steered": {
+    "whole": {
+     "gain_over_main_percent": 0.6241798203908426,
+     "augmented_residual_rms_nm": 1028.2517793217958
+    },
+    "physical_entry": {
+     "gain_over_main_percent": 1.094955994694563,
+     "augmented_residual_rms_nm": 1323.1403666109702
+    }
+   },
+   "20.2m_common": {
+    "whole": {
+     "gain_over_main_percent": 2.0340797416029996,
+     "augmented_residual_rms_nm": 1020.9315331004234
+    },
+    "physical_entry": {
+     "gain_over_main_percent": 5.155099045727743,
+     "augmented_residual_rms_nm": 1295.697714142693
+    }
+   }
+  },
+  "frozen": {
+   "main_only": {
+    "whole": {
+     "reference_rms_nm": 1779.7934816768397,
+     "main_skill": 0.7747070767026604,
+     "main_residual_rms_nm": 844.7795400271016
+    },
+    "physical_entry": {
+     "reference_rms_nm": 1821.9693658959063,
+     "main_skill": 0.5156524283212497,
+     "main_residual_rms_nm": 1268.0011106260204
+    }
+   },
+   "65m_common": {
+    "whole": {
+     "gain_over_main_percent": 2.031026321750795,
+     "augmented_residual_rms_nm": 836.1566849051206
+    },
+    "physical_entry": {
+     "gain_over_main_percent": 3.4758861957059444,
+     "augmented_residual_rms_nm": 1245.7690741792967
+    }
+   },
+   "65m_steered": {
+    "whole": {
+     "gain_over_main_percent": 1.6733333987299845,
+     "augmented_residual_rms_nm": 837.6817331756375
+    },
+    "physical_entry": {
+     "gain_over_main_percent": 2.6403164534195,
+     "augmented_residual_rms_nm": 1251.1495116767587
+    }
+   },
+   "20.2m_common": {
+    "whole": {
+     "gain_over_main_percent": 3.4356457528764013,
+     "augmented_residual_rms_nm": 830.1408919151364
+    },
+    "physical_entry": {
+     "gain_over_main_percent": 6.309949787696923,
+     "augmented_residual_rms_nm": 1227.3441863436126
+    }
+   }
+  }
+ },
+ "sounding_ground_north": {
+  "per_draw": [
+   {
+    "8": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.37365716191944376,
+       "main_residual_rms_nm": 1408.5610332382585
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.32056886435544324,
+       "main_residual_rms_nm": 1501.805854756923
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.10757730901376188,
+       "augmented_residual_rms_nm": 1407.8031833370935
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.34201646286956927,
+       "augmented_residual_rms_nm": 1499.235443435212
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.1187987726490531,
+       "augmented_residual_rms_nm": 1407.724107990411
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.35035203707813156,
+       "augmented_residual_rms_nm": 1499.172742740396
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.27144032639861926,
+       "augmented_residual_rms_nm": 1406.648032859435
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.9459933737881255,
+       "augmented_residual_rms_nm": 1494.685483244893
+      }
+     }
+    },
+    "32": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.5265655287856865,
+       "main_residual_rms_nm": 1224.6149302077827
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.4320543436062887,
+       "main_residual_rms_nm": 1373.0756384028966
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.4700796103720508,
+       "augmented_residual_rms_nm": 1221.7332070740144
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.479290089715842,
+       "augmented_residual_rms_nm": 1362.8819133310233
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.4926529892531576,
+       "augmented_residual_rms_nm": 1221.5946547153214
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.482922699006597,
+       "augmented_residual_rms_nm": 1362.8567873288764
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.46474248596672113,
+       "augmented_residual_rms_nm": 1221.7659633280125
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.4739822958925468,
+       "augmented_residual_rms_nm": 1362.9186254029285
+      }
+     }
+    },
+    "frozen": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.6481157934292514,
+       "main_residual_rms_nm": 1055.7704428507996
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.5269970282127253,
+       "main_residual_rms_nm": 1253.0632849929762
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.0901606356186797,
+       "augmented_residual_rms_nm": 1049.9998757549001
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.312482935190004,
+       "augmented_residual_rms_nm": 1232.1347582628562
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 1.1437864103299726,
+       "augmented_residual_rms_nm": 1049.71519886537
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.35885149407792,
+       "augmented_residual_rms_nm": 1231.8392745942895
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.6491318001242544,
+       "augmented_residual_rms_nm": 1052.3381929854902
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.859771137573319,
+       "augmented_residual_rms_nm": 1241.3565452486973
+      }
+     }
+    }
+   },
+   {
+    "8": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.445259918272135,
+       "main_residual_rms_nm": 1325.6057674876433
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.34304006627884276,
+       "main_residual_rms_nm": 1476.762013443822
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.08560360365374999,
+       "augmented_residual_rms_nm": 1325.0382628569312
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.24159226586177335,
+       "augmented_residual_rms_nm": 1474.9770633116982
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.13028167535702864,
+       "augmented_residual_rms_nm": 1324.7419753539778
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.35054229317082986,
+       "augmented_residual_rms_nm": 1474.1714034415122
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.6242881741346323,
+       "augmented_residual_rms_nm": 1321.4614892804527
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.2078143663278755,
+       "augmented_residual_rms_nm": 1460.3689443557946
+      }
+     }
+    },
+    "32": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.5848837633521735,
+       "main_residual_rms_nm": 1146.7123031829635
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.41729139522964875,
+       "main_residual_rms_nm": 1390.8067386629377
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.4202374333320309,
+       "augmented_residual_rms_nm": 1144.3003093145437
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.0736519503946362,
+       "augmented_residual_rms_nm": 1383.320378233929
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.48272202595025826,
+       "augmented_residual_rms_nm": 1143.9412385717937
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.2314175044244027,
+       "augmented_residual_rms_nm": 1382.2168937182635
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.0458349279629542,
+       "augmented_residual_rms_nm": 1140.700183761209
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.977863194133984,
+       "augmented_residual_rms_nm": 1369.942073454457
+      }
+     }
+    },
+    "frozen": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.6952680561649718,
+       "main_residual_rms_nm": 982.4910499972365
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.46347561507459095,
+       "main_residual_rms_nm": 1334.552930449298
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.143038993738332,
+       "augmented_residual_rms_nm": 976.8597839509699
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.4321407373145707,
+       "augmented_residual_rms_nm": 1318.2239304939947
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 1.2507316016193384,
+       "augmented_residual_rms_nm": 976.3275541362241
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.679083450572723,
+       "augmented_residual_rms_nm": 1316.554671617273
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.5884084150955553,
+       "augmented_residual_rms_nm": 974.6568303595167
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.4558871726369644,
+       "augmented_residual_rms_nm": 1311.2898551374403
+      }
+     }
+    }
+   },
+   {
+    "8": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.4494276352701167,
+       "main_residual_rms_nm": 1320.6167953686195
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.35040015593977686,
+       "main_residual_rms_nm": 1468.4664429497718
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.11178383335491278,
+       "augmented_residual_rms_nm": 1319.8784709401928
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.3432618873464945,
+       "augmented_residual_rms_nm": 1465.943933572042
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.15269239369569265,
+       "augmented_residual_rms_nm": 1319.608169499588
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.4400448447911007,
+       "augmented_residual_rms_nm": 1465.2319252546342
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.4103685186869881,
+       "augmented_residual_rms_nm": 1317.9043119229416
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.3478993502014633,
+       "augmented_residual_rms_nm": 1458.5361419860005
+      }
+     }
+    },
+    "32": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.6000764191935851,
+       "main_residual_rms_nm": 1125.5327025792378
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.43446215481276484,
+       "main_residual_rms_nm": 1370.161963134904
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.5287078551465217,
+       "augmented_residual_rms_nm": 1122.55336946287
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.4659422493524157,
+       "augmented_residual_rms_nm": 1360.081993563384
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.5916482298869219,
+       "augmented_residual_rms_nm": 1122.1981659247078
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.5831481799739677,
+       "augmented_residual_rms_nm": 1359.2728463915819
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.6852558803860512,
+       "augmented_residual_rms_nm": 1121.6696837969666
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.8362845119479831,
+       "augmented_residual_rms_nm": 1357.5236394591416
+      }
+     }
+    },
+    "frozen": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.711476122478529,
+       "main_residual_rms_nm": 956.0057225668976
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.4903849335522738,
+       "main_residual_rms_nm": 1300.6552556498905
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.336103422983942,
+       "augmented_residual_rms_nm": 949.5976333215768
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.124042926540259,
+       "augmented_residual_rms_nm": 1280.1775392349027
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 1.4365688133984864,
+       "augmented_residual_rms_nm": 949.1140420660201
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 3.279224033476492,
+       "augmented_residual_rms_nm": 1279.151799757284
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.0306900898705438,
+       "augmented_residual_rms_nm": 951.0662337750769
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.2057378521859388,
+       "augmented_residual_rms_nm": 1286.2307477666084
+      }
+     }
+    }
+   },
+   {
+    "8": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.4028856514459874,
+       "main_residual_rms_nm": 1375.302921480616
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.33420828360318106,
+       "main_residual_rms_nm": 1486.6552344444044
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.09528415579261852,
+       "augmented_residual_rms_nm": 1374.64754243615
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.29913603176571457,
+       "augmented_residual_rms_nm": 1484.430008347611
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.11113049016862701,
+       "augmented_residual_rms_nm": 1374.5385186114447
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 0.3171371998271835,
+       "augmented_residual_rms_nm": 1484.2959940610067
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.39426453725202704,
+       "augmented_residual_rms_nm": 1372.589078058683
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.4349882201443798,
+       "augmented_residual_rms_nm": 1475.9500273119497
+      }
+     }
+    },
+    "32": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.541498763668161,
+       "main_residual_rms_nm": 1205.1465654606802
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.4204347371299551,
+       "main_residual_rms_nm": 1387.0504076592492
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.438833488393869,
+       "augmented_residual_rms_nm": 1202.4993647099336
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.2968317528752882,
+       "augmented_residual_rms_nm": 1378.0272031930087
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 0.46497649046495915,
+       "augmented_residual_rms_nm": 1202.3414768081996
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.3188955298276537,
+       "augmented_residual_rms_nm": 1377.8731747828535
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.6617522890803407,
+       "augmented_residual_rms_nm": 1201.1524041370851
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 1.9892338871221107,
+       "augmented_residual_rms_nm": 1373.1852704266114
+      }
+     }
+    },
+    "frozen": {
+     "main_only": {
+      "whole": {
+       "reference_rms_nm": 1779.7934816768397,
+       "main_skill": 0.6529701381754467,
+       "main_residual_rms_nm": 1048.4628228202175
+      },
+      "physical_entry": {
+       "reference_rms_nm": 1821.9693658959063,
+       "main_skill": 0.4870949704909842,
+       "main_residual_rms_nm": 1304.8468739768375
+      }
+     },
+     "65m_common": {
+      "whole": {
+       "gain_over_main_percent": 1.0768957471954466,
+       "augmented_residual_rms_nm": 1042.8021158149381
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.8993780569936205,
+       "augmented_residual_rms_nm": 1285.7915143269604
+      }
+     },
+     "65m_steered": {
+      "whole": {
+       "gain_over_main_percent": 1.1272180185532084,
+       "augmented_residual_rms_nm": 1042.53684489159
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.962704034642125,
+       "augmented_residual_rms_nm": 1285.3721695125655
+      }
+     },
+     "20.2m_common": {
+      "whole": {
+       "gain_over_main_percent": 0.924880608922642,
+       "augmented_residual_rms_nm": 1043.6030452625766
+      },
+      "physical_entry": {
+       "gain_over_main_percent": 2.3289426754553295,
+       "augmented_residual_rms_nm": 1289.5627925035392
+      }
+     }
+    }
+   }
+  ],
+  "summary": {
+   "8": {
+    "65m_common": {
+     "whole": {
+      "gain_over_main_percent": {
+       "median": 0.1014307324031902,
+       "mean": 0.10006222545376078,
+       "min": 0.08560360365374999,
+       "max": 0.11178383335491278
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1349.8429026465406,
+       "mean": 1356.8418648925917,
+       "min": 1319.8784709401928,
+       "max": 1407.8031833370935
+      }
+     },
+     "physical_entry": {
+      "gain_over_main_percent": {
+       "median": 0.3205762473176419,
+       "mean": 0.3065016619608879,
+       "min": 0.24159226586177335,
+       "max": 0.3432618873464945
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1479.7035358296546,
+       "mean": 1481.1466121666408,
+       "min": 1465.943933572042,
+       "max": 1499.235443435212
+      }
+     }
+    },
+    "65m_steered": {
+     "whole": {
+      "gain_over_main_percent": {
+       "median": 0.12454022400304088,
+       "mean": 0.12822583296760034,
+       "min": 0.11113049016862701,
+       "max": 0.15269239369569265
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1349.6402469827112,
+       "mean": 1356.6531928638553,
+       "min": 1319.608169499588,
+       "max": 1407.724107990411
+      }
+     },
+     "physical_entry": {
+      "gain_over_main_percent": {
+       "median": 0.3504471651244807,
+       "mean": 0.3645190937168114,
+       "min": 0.3171371998271835,
+       "max": 0.4400448447911007
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1479.2336987512595,
+       "mean": 1480.7180163743874,
+       "min": 1465.2319252546342,
+       "max": 1499.172742740396
+      }
+     }
+    },
+    "20.2m_common": {
+     "whole": {
+      "gain_over_main_percent": {
+       "median": 0.40231652796950756,
+       "mean": 0.4250903891180667,
+       "min": 0.27144032639861926,
+       "max": 0.6242881741346323
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1347.025283669568,
+       "mean": 1354.650728030378,
+       "min": 1317.9043119229416,
+       "max": 1406.648032859435
+      }
+     },
+     "physical_entry": {
+      "gain_over_main_percent": {
+       "median": 1.3914437851729216,
+       "mean": 1.484173827615461,
+       "min": 0.9459933737881255,
+       "max": 2.2078143663278755
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1468.1594858338722,
+       "mean": 1472.3851492246595,
+       "min": 1458.5361419860005,
+       "max": 1494.685483244893
+      }
+     }
+    },
+    "main_only": {
+     "whole": {
+      "main_skill": {
+       "median": 0.4240727848590612,
+       "mean": 0.4178075917269207,
+       "min": 0.37365716191944376,
+       "max": 0.4494276352701167
+      },
+      "main_residual_rms_nm": {
+       "median": 1350.4543444841297,
+       "mean": 1357.5216293937842,
+       "min": 1320.6167953686195,
+       "max": 1408.5610332382585
+      }
+     },
+     "physical_entry": {
+      "main_skill": {
+       "median": 0.33862417494101194,
+       "mean": 0.337054342544311,
+       "min": 0.32056886435544324,
+       "max": 0.35040015593977686
+      },
+      "main_residual_rms_nm": {
+       "median": 1481.7086239441132,
+       "mean": 1483.4223863987304,
+       "min": 1468.4664429497718,
+       "max": 1501.805854756923
+      }
+     }
+    }
+   },
+   "32": {
+    "65m_common": {
+     "whole": {
+      "gain_over_main_percent": {
+       "median": 0.4544565493829599,
+       "mean": 0.4644645968111181,
+       "min": 0.4202374333320309,
+       "max": 0.5287078551465217
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1173.3998370122385,
+       "mean": 1172.7715626403406,
+       "min": 1122.55336946287,
+       "max": 1221.7332070740144
+      }
+     },
+     "physical_entry": {
+      "gain_over_main_percent": {
+       "median": 1.3813870011138518,
+       "mean": 1.3289290105845457,
+       "min": 1.0736519503946362,
+       "max": 1.479290089715842
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1370.454558262016,
+       "mean": 1371.0778720803364,
+       "min": 1360.081993563384,
+       "max": 1383.320378233929
+      }
+     }
+    },
+    "65m_steered": {
+     "whole": {
+      "gain_over_main_percent": {
+       "median": 0.4876875076017079,
+       "mean": 0.5079999338888241,
+       "min": 0.46497649046495915,
+       "max": 0.5916482298869219
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1173.1413576899968,
+       "mean": 1172.5188840050055,
+       "min": 1122.1981659247078,
+       "max": 1221.5946547153214
+      }
+     },
+     "physical_entry": {
+      "gain_over_main_percent": {
+       "median": 1.4009091144171253,
+       "mean": 1.4040959783081552,
+       "min": 1.2314175044244027,
+       "max": 1.5831481799739677
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1370.364981055865,
+       "mean": 1370.5549255553938,
+       "min": 1359.2728463915819,
+       "max": 1382.2168937182635
+      }
+     }
+    },
+    "20.2m_common": {
+     "whole": {
+      "gain_over_main_percent": {
+       "median": 0.6735040847331959,
+       "mean": 0.7143963958490167,
+       "min": 0.46474248596672113,
+       "max": 1.0458349279629542
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1170.926293949147,
+       "mean": 1171.3220587558183,
+       "min": 1121.6696837969666,
+       "max": 1221.7659633280125
+      }
+     },
+     "physical_entry": {
+      "gain_over_main_percent": {
+       "median": 1.912759199535047,
+       "mean": 2.0693409722741563,
+       "min": 1.4739822958925468,
+       "max": 2.977863194133984
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1366.4303494286928,
+       "mean": 1365.8924021857847,
+       "min": 1357.5236394591416,
+       "max": 1373.1852704266114
+      }
+     }
+    },
+    "main_only": {
+     "whole": {
+      "main_skill": {
+       "median": 0.5631912635101672,
+       "mean": 0.5632561187499016,
+       "min": 0.5265655287856865,
+       "max": 0.6000764191935851
+      },
+      "main_residual_rms_nm": {
+       "median": 1175.9294343218219,
+       "mean": 1175.501625357666,
+       "min": 1125.5327025792378,
+       "max": 1224.6149302077827
+      }
+     },
+     "physical_entry": {
+      "main_skill": {
+       "median": 0.42624454036812187,
+       "mean": 0.42606065769466434,
+       "min": 0.41729139522964875,
+       "max": 0.43446215481276484
+      },
+      "main_residual_rms_nm": {
+       "median": 1380.063023031073,
+       "mean": 1380.273686964997,
+       "min": 1370.161963134904,
+       "max": 1390.8067386629377
+      }
+     }
+    }
+   },
+   "frozen": {
+    "65m_common": {
+     "whole": {
+      "gain_over_main_percent": {
+       "median": 1.1165998146785059,
+       "mean": 1.1615496998841,
+       "min": 1.0768957471954466,
+       "max": 1.336103422983942
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1009.830949882954,
+       "mean": 1004.8148522105962,
+       "min": 949.5976333215768,
+       "max": 1049.9998757549001
+      }
+     },
+     "physical_entry": {
+      "gain_over_main_percent": {
+       "median": 3.01171049176694,
+       "mean": 2.9420111640096134,
+       "min": 2.4321407373145707,
+       "max": 3.312482935190004
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1282.9845267809314,
+       "mean": 1279.0819355796784,
+       "min": 1232.1347582628562,
+       "max": 1318.2239304939947
+      }
+     }
+    },
+    "65m_steered": {
+     "whole": {
+      "gain_over_main_percent": {
+       "median": 1.1972590059746555,
+       "mean": 1.2395762109752515,
+       "min": 1.1272180185532084,
+       "max": 1.4365688133984864
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1009.432199513907,
+       "mean": 1004.423409989801,
+       "min": 949.1140420660201,
+       "max": 1049.71519886537
+      }
+     },
+     "physical_entry": {
+      "gain_over_main_percent": {
+       "median": 3.1209640340593086,
+       "mean": 3.0699657531923155,
+       "min": 2.679083450572723,
+       "max": 3.35885149407792
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1282.2619846349248,
+       "mean": 1278.229478870353,
+       "min": 1231.8392745942895,
+       "max": 1316.554671617273
+      }
+     }
+    },
+    "20.2m_common": {
+     "whole": {
+      "gain_over_main_percent": {
+       "median": 0.9777853493965929,
+       "mean": 1.048277728503249,
+       "min": 0.6491318001242544,
+       "max": 1.5884084150955553
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1009.1299378110466,
+       "mean": 1005.416075595665,
+       "min": 951.0662337750769,
+       "max": 1052.3381929854902
+      }
+     },
+     "physical_entry": {
+      "gain_over_main_percent": {
+       "median": 2.267340263820634,
+       "mean": 2.462584709462888,
+       "min": 1.859771137573319,
+       "max": 3.4558871726369644
+      },
+      "augmented_residual_rms_nm": {
+       "median": 1287.896770135074,
+       "mean": 1282.109985164071,
+       "min": 1241.3565452486973,
+       "max": 1311.2898551374403
+      }
+     }
+    },
+    "main_only": {
+     "whole": {
+      "main_skill": {
+       "median": 0.6741190971702092,
+       "mean": 0.6769575275620496,
+       "min": 0.6481157934292514,
+       "max": 0.711476122478529
+      },
+      "main_residual_rms_nm": {
+       "median": 1015.4769364087269,
+       "mean": 1010.6825095587878,
+       "min": 956.0057225668976,
+       "max": 1055.7704428507996
+      }
+     },
+     "physical_entry": {
+      "main_skill": {
+       "median": 0.488739952021629,
+       "mean": 0.4919881368326436,
+       "min": 0.46347561507459095,
+       "max": 0.5269970282127253
+      },
+      "main_residual_rms_nm": {
+       "median": 1302.7510648133639,
+       "mean": 1298.2795862672506,
+       "min": 1253.0632849929762,
+       "max": 1334.552930449298
+      }
+     }
+    }
+   }
+  }
+ },
+ "limitations": [
+  "Matched estimator: the predictor knows the true spectrum, winds and lifetimes of every layer.",
+  "The spectrum is truncated at 8 cycles/m (cosine taper from 6); the lenslet rows are exact mean gradients, so no aliasing or spot-shape effects of a real Shack-Hartmann are modelled.",
+  "Main slope noise follows the pilot photon rule only (no read noise, no spot elongation); it grows with the lenslet count.",
+  "Wind directions are synthetic (aligned) or morning soundings from a coastal station 130 km away; few draws.",
+  "History stops at 4.2 s and is shared by main WFS and helpers; all layers share one tau_L0 closure.",
+  "The helpers are unchanged: eight 0.5 m apertures with the pilot noise."
+ ]
+}
