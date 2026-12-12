@@ -50,15 +50,15 @@ The [ten-layer study](reviews/evidence/coherence-scaling/README.md) tested a dif
 
 ## Next steps
 
-Can we shorten the distance turbulence has to travel by changing where each helper looks? In the three proposed designs below, each helper would generate its own laser guide star (LGS) and measure the returning wavefront.
+Can we sample turbulence closer to where it will enter the science beam? Each proposed helper would launch a laser from the centre of its aperture and measure the returning wavefront. We can vary station placement, pointing and laser guide star (LGS) type independently.
 
-| Design | How it works | What to test |
-| --- | --- | --- |
-| C · Vertical Rayleigh | Each station points a 532 nm laser straight up. | When does a vertical beam sample low-altitude turbulence just before it enters the science beam? |
-| D · Steerable Rayleigh | Each station steers its beam and selects the return altitude by timing the detector gate. | Can several range gates help distinguish low and intermediate layers? |
-| F · Steerable sodium | Each telescope launches a 589 nm laser from the centre of its aperture and tracks its own beacon near 90 km. | How much do measurements of higher layers improve the forecast? |
+| Beacon type | Vertical (C) | Steerable (D) | What to test |
+| --- | --- | --- | --- |
+| Rayleigh (532 nm) | C-R | D-R | Can returns from different ranges help distinguish low and intermediate layers? |
+| Sodium (589 nm) | C-S | D-S (formerly F) | Does a beacon near 90 km improve the forecast by sampling higher layers? |
+| Hybrid (pulsed 589 nm) | C-H | D-H | Does combining lower-altitude Rayleigh returns with sodium fluorescence add useful information? |
 
-The first comparison will measure the gain over the main WFS alone at 3 and 10 ms, excluding absolute tip and tilt from the laser measurements. A separate test will ask whether the helpers improve predictions by refining estimates of wind and turbulence decay.
+For each combination, we can compare fixed stations with helpers that move along one or more rings. The first test will compare forecast errors at 3 and 10 ms against the main WFS alone, excluding absolute tip and tilt from the laser measurements. A separate test will ask whether the helpers improve estimates of wind and turbulence decay.
 
 ## Explore the repository
 
