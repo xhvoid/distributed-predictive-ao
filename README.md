@@ -48,11 +48,17 @@ The pilot compared two placements of the same sensors. The table above asks how 
 
 The [ten-layer study](reviews/evidence/coherence-scaling/README.md) tested a different atmosphere and a 500 ms lead. Even with frozen flow and aligned winds, the 65 m sector reduced error variance in the newly entering region by only 3.61% with a common guide star. In separate tests, an incorrect wind estimate sometimes made the forecast worse.
 
-## What I would test next
+## Next steps
 
-The predictors in the short-lead study already know the wind. That leaves a different question unanswered. **Can external measurements improve the wind and turbulence estimates that drive a main-telescope predictor?**
+Can we shorten the distance turbulence has to travel by changing where each helper looks? In the three proposed designs below, each helper would generate its own laser guide star (LGS) and measure the returning wavefront.
 
-A useful comparison would let one predictor estimate the atmospheric state from main WFS telemetry alone and give the other access to auxiliary data for that estimate. Both would use the same main WFS history to forecast the wavefront at the time the mirror responds. This would separate the value of a better atmospheric model from the value of seeing a particular patch of air upstream.
+| Design | How it works | What to test |
+| --- | --- | --- |
+| C · Vertical Rayleigh | Each station points a 532 nm laser straight up. | When does a vertical beam sample low-altitude turbulence just before it enters the science beam? |
+| D · Steerable Rayleigh | Each station steers its beam and selects the return altitude by timing the detector gate. | Can several range gates help distinguish low and intermediate layers? |
+| F · Steerable sodium | Each telescope launches a 589 nm laser from the centre of its aperture and tracks its own beacon near 90 km. | How much do measurements of higher layers improve the forecast? |
+
+The first comparison will measure the gain over the main WFS alone at 3 and 10 ms, excluding absolute tip and tilt from the laser measurements. A separate test will ask whether the helpers improve predictions by refining estimates of wind and turbulence decay.
 
 ## Explore the repository
 
